@@ -1,14 +1,14 @@
 {
   "version": 1,
-  "week": "2026-W47",
-  "generatedAtISO": "2026-11-22T16:13:01.369Z",
+  "week": "2026-W48",
+  "generatedAtISO": "2026-11-29T16:57:58.988Z",
   "siteUrl": "https://luxury-intel.com",
   "inputs": {
     "gscAvailable": true,
     "liveChecked": true,
-    "urlsAudited": 56,
-    "urlsMetaChecked": 46,
-    "urlsFetched": 56,
+    "urlsAudited": 57,
+    "urlsMetaChecked": 47,
+    "urlsFetched": 57,
     "llmUsed": false,
     "coveredCategories": [
       "technical",
@@ -19,43 +19,43 @@
       "performance"
     ],
     "indexing": {
-      "indexed": 20,
-      "inspected": 56
+      "indexed": 21,
+      "inspected": 57
     },
     "traffic": {
       "window": {
-        "start": "2026-10-23",
-        "end": "2026-11-19"
+        "start": "2026-10-30",
+        "end": "2026-11-26"
       },
       "current": {
-        "impressions": 186,
-        "clicks": 6,
-        "position": 28.263440860215052
+        "impressions": 185,
+        "clicks": 5,
+        "position": 30.978378378378377
       },
       "previous": {
-        "impressions": 314,
-        "clicks": 3,
-        "position": 6.738853503184713
+        "impressions": 277,
+        "clicks": 5,
+        "position": 8.610108303249097
       },
-      "pagesWithImpressions": 25,
+      "pagesWithImpressions": 22,
       "topPages": [
         {
           "path": "/",
-          "impressions": 76,
+          "impressions": 68,
           "clicks": 2,
-          "position": 21.092105263157894
+          "position": 23.191176470588236
         },
         {
           "path": "/markets/luxury",
-          "impressions": 50,
+          "impressions": 58,
           "clicks": 0,
-          "position": 66.96
+          "position": 66.24137931034483
         },
         {
           "path": "/about",
-          "impressions": 37,
+          "impressions": 33,
           "clicks": 1,
-          "position": 4
+          "position": 5
         }
       ],
       "topQueries": [
@@ -67,43 +67,47 @@
         },
         {
           "query": "luxury news",
-          "impressions": 10,
+          "impressions": 9,
           "clicks": 0,
-          "position": 81.2
-        },
-        {
-          "query": "luxury intelligence",
-          "impressions": 6,
-          "clicks": 1,
-          "position": 2.333333333333333
+          "position": 83.33333333333333
         },
         {
           "query": "luxury retail news",
-          "impressions": 6,
+          "impressions": 8,
           "clicks": 0,
-          "position": 69.66666666666667
+          "position": 66.5
         },
         {
           "query": "luxury industry news",
-          "impressions": 5,
+          "impressions": 7,
           "clicks": 0,
-          "position": 69.8
+          "position": 67
+        },
+        {
+          "query": "luxury news today",
+          "impressions": 7,
+          "clicks": 0,
+          "position": 79
         }
       ]
     },
     "visitors": {
       "source": "counter",
       "window": {
-        "start": "2026-11-15",
-        "end": "2026-11-21"
+        "start": "2026-11-22",
+        "end": "2026-11-28"
       },
-      "people": 15,
-      "previousPeople": 26,
+      "people": 16,
+      "previousPeople": 15,
       "botsExcluded": 76,
       "channels": [
         {
           "channel": "Direct / email",
-          "visitors": 14
+          "visitors": 13
+        },
+        {
+          "channel": "Search",
+          "visitors": 2
         },
         {
           "channel": "LinkedIn",
@@ -111,6 +115,10 @@
         }
       ],
       "referrers": [
+        {
+          "domain": "google.com",
+          "visitors": 2
+        },
         {
           "domain": "linkedin.com",
           "visitors": 1
@@ -126,7 +134,7 @@
       "structured-data": 100,
       "indexing": 25,
       "performance": 100,
-      "opportunity": 90
+      "opportunity": 89
     }
   },
   "findings": [
@@ -141,7 +149,7 @@
       "id": "GSC_NEVER_CRAWLED:0daed15a",
       "score": 90,
       "firstSeenWeek": "2026-W36",
-      "weeksOpen": 12
+      "weeksOpen": 13
     },
     {
       "code": "GSC_NEVER_CRAWLED",
@@ -154,7 +162,7 @@
       "id": "GSC_NEVER_CRAWLED:33c6d3f2",
       "score": 90,
       "firstSeenWeek": "2026-W36",
-      "weeksOpen": 12
+      "weeksOpen": 13
     },
     {
       "code": "GSC_NEVER_CRAWLED",
@@ -167,7 +175,7 @@
       "id": "GSC_NEVER_CRAWLED:daf106f5",
       "score": 90,
       "firstSeenWeek": "2026-W41",
-      "weeksOpen": 7
+      "weeksOpen": 8
     },
     {
       "code": "GSC_NEVER_CRAWLED",
@@ -180,7 +188,7 @@
       "id": "GSC_NEVER_CRAWLED:956558fe",
       "score": 90,
       "firstSeenWeek": "2026-W36",
-      "weeksOpen": 12
+      "weeksOpen": 13
     },
     {
       "code": "GSC_NEVER_CRAWLED",
@@ -193,7 +201,7 @@
       "id": "GSC_NEVER_CRAWLED:88cfe467",
       "score": 90,
       "firstSeenWeek": "2026-W36",
-      "weeksOpen": 12
+      "weeksOpen": 13
     },
     {
       "code": "GSC_NEVER_CRAWLED",
@@ -206,7 +214,7 @@
       "id": "GSC_NEVER_CRAWLED:e28edf08",
       "score": 90,
       "firstSeenWeek": "2026-W36",
-      "weeksOpen": 12
+      "weeksOpen": 13
     },
     {
       "code": "GSC_NEVER_CRAWLED",
@@ -219,7 +227,7 @@
       "id": "GSC_NEVER_CRAWLED:3eac93ff",
       "score": 90,
       "firstSeenWeek": "2026-W36",
-      "weeksOpen": 12
+      "weeksOpen": 13
     },
     {
       "code": "GSC_NEVER_CRAWLED",
@@ -232,7 +240,7 @@
       "id": "GSC_NEVER_CRAWLED:d6eac0c3",
       "score": 90,
       "firstSeenWeek": "2026-W36",
-      "weeksOpen": 12
+      "weeksOpen": 13
     },
     {
       "code": "GSC_NEVER_CRAWLED",
@@ -245,7 +253,7 @@
       "id": "GSC_NEVER_CRAWLED:c20ba732",
       "score": 90,
       "firstSeenWeek": "2026-W36",
-      "weeksOpen": 12
+      "weeksOpen": 13
     },
     {
       "code": "GSC_NEVER_CRAWLED",
@@ -258,14 +266,14 @@
       "id": "GSC_NEVER_CRAWLED:03469bab",
       "score": 90,
       "firstSeenWeek": "2026-W36",
-      "weeksOpen": 12
+      "weeksOpen": 13
     },
     {
       "code": "GSC_NOT_INDEXED",
       "severity": "high",
       "category": "indexing",
       "title": "Google is not indexing this page: \"Crawled - currently not indexed\"",
-      "detail": "https://luxury-intel.com/digest/february-2026-week-9 was last crawled 59 days ago, and Google's state for it is \"Crawled - currently not indexed\" (verdict NEUTRAL).",
+      "detail": "https://luxury-intel.com/digest/february-2026-week-9 was last crawled 66 days ago, and Google's state for it is \"Crawled - currently not indexed\" (verdict NEUTRAL).",
       "url": "https://luxury-intel.com/digest/february-2026-week-9",
       "evidence": {
         "coverageState": "Crawled - currently not indexed",
@@ -276,7 +284,7 @@
       "id": "GSC_NOT_INDEXED:82af227f",
       "score": 90,
       "firstSeenWeek": "2026-W39",
-      "weeksOpen": 9
+      "weeksOpen": 10
     },
     {
       "code": "GSC_NEVER_CRAWLED",
@@ -289,7 +297,7 @@
       "id": "GSC_NEVER_CRAWLED:30f48e21",
       "score": 90,
       "firstSeenWeek": "2026-W36",
-      "weeksOpen": 12
+      "weeksOpen": 13
     },
     {
       "code": "GSC_NEVER_CRAWLED",
@@ -302,7 +310,7 @@
       "id": "GSC_NEVER_CRAWLED:1c260712",
       "score": 90,
       "firstSeenWeek": "2026-W36",
-      "weeksOpen": 12
+      "weeksOpen": 13
     },
     {
       "code": "GSC_NEVER_CRAWLED",
@@ -315,7 +323,7 @@
       "id": "GSC_NEVER_CRAWLED:b66de486",
       "score": 90,
       "firstSeenWeek": "2026-W36",
-      "weeksOpen": 12
+      "weeksOpen": 13
     },
     {
       "code": "GSC_NEVER_CRAWLED",
@@ -328,7 +336,7 @@
       "id": "GSC_NEVER_CRAWLED:52147c9c",
       "score": 90,
       "firstSeenWeek": "2026-W36",
-      "weeksOpen": 12
+      "weeksOpen": 13
     },
     {
       "code": "GSC_NEVER_CRAWLED",
@@ -341,7 +349,7 @@
       "id": "GSC_NEVER_CRAWLED:70b05cca",
       "score": 90,
       "firstSeenWeek": "2026-W36",
-      "weeksOpen": 12
+      "weeksOpen": 13
     },
     {
       "code": "GSC_NEVER_CRAWLED",
@@ -354,7 +362,7 @@
       "id": "GSC_NEVER_CRAWLED:b265a173",
       "score": 90,
       "firstSeenWeek": "2026-W36",
-      "weeksOpen": 12
+      "weeksOpen": 13
     },
     {
       "code": "GSC_NEVER_CRAWLED",
@@ -367,14 +375,32 @@
       "id": "GSC_NEVER_CRAWLED:cffff0d7",
       "score": 90,
       "firstSeenWeek": "2026-W36",
-      "weeksOpen": 12
+      "weeksOpen": 13
     },
     {
       "code": "GSC_NOT_INDEXED",
       "severity": "high",
       "category": "indexing",
       "title": "Google is not indexing this page: \"Crawled - currently not indexed\"",
-      "detail": "https://luxury-intel.com/digest/may-2026-week-20 was last crawled 144 days ago, and Google's state for it is \"Crawled - currently not indexed\" (verdict NEUTRAL).",
+      "detail": "https://luxury-intel.com/digest/may-2026-week-19 was last crawled 79 days ago, and Google's state for it is \"Crawled - currently not indexed\" (verdict NEUTRAL).",
+      "url": "https://luxury-intel.com/digest/may-2026-week-19",
+      "evidence": {
+        "coverageState": "Crawled - currently not indexed",
+        "verdict": "NEUTRAL",
+        "lastCrawl": "2026-09-11T04:23:24Z"
+      },
+      "recommendation": "\"Crawled – currently not indexed\" usually means Google judged the page thin or duplicative. \"Discovered – not indexed\" usually means crawl budget.",
+      "id": "GSC_NOT_INDEXED:2390046d",
+      "score": 90,
+      "firstSeenWeek": "2026-W44",
+      "weeksOpen": 5
+    },
+    {
+      "code": "GSC_NOT_INDEXED",
+      "severity": "high",
+      "category": "indexing",
+      "title": "Google is not indexing this page: \"Crawled - currently not indexed\"",
+      "detail": "https://luxury-intel.com/digest/may-2026-week-20 was last crawled 151 days ago, and Google's state for it is \"Crawled - currently not indexed\" (verdict NEUTRAL).",
       "url": "https://luxury-intel.com/digest/may-2026-week-20",
       "evidence": {
         "coverageState": "Crawled - currently not indexed",
@@ -385,7 +411,25 @@
       "id": "GSC_NOT_INDEXED:3789462c",
       "score": 90,
       "firstSeenWeek": "2026-W41",
-      "weeksOpen": 7
+      "weeksOpen": 8
+    },
+    {
+      "code": "GSC_NOT_INDEXED",
+      "severity": "high",
+      "category": "indexing",
+      "title": "Google is not indexing this page: \"Crawled - currently not indexed\"",
+      "detail": "https://luxury-intel.com/digest/may-2026-week-21 was last crawled 81 days ago, and Google's state for it is \"Crawled - currently not indexed\" (verdict NEUTRAL).",
+      "url": "https://luxury-intel.com/digest/may-2026-week-21",
+      "evidence": {
+        "coverageState": "Crawled - currently not indexed",
+        "verdict": "NEUTRAL",
+        "lastCrawl": "2026-09-09T09:16:33Z"
+      },
+      "recommendation": "\"Crawled – currently not indexed\" usually means Google judged the page thin or duplicative. \"Discovered – not indexed\" usually means crawl budget.",
+      "id": "GSC_NOT_INDEXED:6388650e",
+      "score": 90,
+      "firstSeenWeek": "2026-W44",
+      "weeksOpen": 5
     },
     {
       "code": "GSC_NEVER_CRAWLED",
@@ -398,14 +442,14 @@
       "id": "GSC_NEVER_CRAWLED:4e024a31",
       "score": 90,
       "firstSeenWeek": "2026-W36",
-      "weeksOpen": 12
+      "weeksOpen": 13
     },
     {
       "code": "GSC_NOT_INDEXED",
       "severity": "high",
       "category": "indexing",
       "title": "Google is not indexing this page: \"Crawled - currently not indexed\"",
-      "detail": "https://luxury-intel.com/digest/june-2026-week-25 was last crawled 141 days ago, and Google's state for it is \"Crawled - currently not indexed\" (verdict NEUTRAL).",
+      "detail": "https://luxury-intel.com/digest/june-2026-week-25 was last crawled 149 days ago, and Google's state for it is \"Crawled - currently not indexed\" (verdict NEUTRAL).",
       "url": "https://luxury-intel.com/digest/june-2026-week-25",
       "evidence": {
         "coverageState": "Crawled - currently not indexed",
@@ -416,7 +460,7 @@
       "id": "GSC_NOT_INDEXED:dda9baee",
       "score": 90,
       "firstSeenWeek": "2026-W41",
-      "weeksOpen": 7
+      "weeksOpen": 8
     },
     {
       "code": "GSC_NEVER_CRAWLED",
@@ -429,14 +473,32 @@
       "id": "GSC_NEVER_CRAWLED:01247607",
       "score": 90,
       "firstSeenWeek": "2026-W36",
-      "weeksOpen": 12
+      "weeksOpen": 13
     },
     {
       "code": "GSC_NOT_INDEXED",
       "severity": "high",
       "category": "indexing",
       "title": "Google is not indexing this page: \"Crawled - currently not indexed\"",
-      "detail": "https://luxury-intel.com/digest/july-2026-week-28 was last crawled 2 days ago, and Google's state for it is \"Crawled - currently not indexed\" (verdict NEUTRAL).",
+      "detail": "https://luxury-intel.com/digest/july-2026-week-27 was last crawled 135 days ago, and Google's state for it is \"Crawled - currently not indexed\" (verdict NEUTRAL).",
+      "url": "https://luxury-intel.com/digest/july-2026-week-27",
+      "evidence": {
+        "coverageState": "Crawled - currently not indexed",
+        "verdict": "NEUTRAL",
+        "lastCrawl": "2026-07-17T11:30:06Z"
+      },
+      "recommendation": "\"Crawled – currently not indexed\" usually means Google judged the page thin or duplicative. \"Discovered – not indexed\" usually means crawl budget.",
+      "id": "GSC_NOT_INDEXED:5088e412",
+      "score": 90,
+      "firstSeenWeek": "2026-W44",
+      "weeksOpen": 5
+    },
+    {
+      "code": "GSC_NOT_INDEXED",
+      "severity": "high",
+      "category": "indexing",
+      "title": "Google is not indexing this page: \"Crawled - currently not indexed\"",
+      "detail": "https://luxury-intel.com/digest/july-2026-week-28 was last crawled 9 days ago, and Google's state for it is \"Crawled - currently not indexed\" (verdict NEUTRAL).",
       "url": "https://luxury-intel.com/digest/july-2026-week-28",
       "evidence": {
         "coverageState": "Crawled - currently not indexed",
@@ -447,14 +509,14 @@
       "id": "GSC_NOT_INDEXED:95921ece",
       "score": 90,
       "firstSeenWeek": "2026-W42",
-      "weeksOpen": 6
+      "weeksOpen": 7
     },
     {
       "code": "GSC_NOT_INDEXED",
       "severity": "high",
       "category": "indexing",
       "title": "Google is not indexing this page: \"Crawled - currently not indexed\"",
-      "detail": "https://luxury-intel.com/digest/july-2026-week-30 was last crawled 102 days ago, and Google's state for it is \"Crawled - currently not indexed\" (verdict NEUTRAL).",
+      "detail": "https://luxury-intel.com/digest/july-2026-week-30 was last crawled 109 days ago, and Google's state for it is \"Crawled - currently not indexed\" (verdict NEUTRAL).",
       "url": "https://luxury-intel.com/digest/july-2026-week-30",
       "evidence": {
         "coverageState": "Crawled - currently not indexed",
@@ -465,14 +527,14 @@
       "id": "GSC_NOT_INDEXED:ea310d80",
       "score": 90,
       "firstSeenWeek": "2026-W42",
-      "weeksOpen": 6
+      "weeksOpen": 7
     },
     {
       "code": "GSC_NOT_INDEXED",
       "severity": "high",
       "category": "indexing",
       "title": "Google is not indexing this page: \"Crawled - currently not indexed\"",
-      "detail": "https://luxury-intel.com/digest/july-2026-week-31 was last crawled 101 days ago, and Google's state for it is \"Crawled - currently not indexed\" (verdict NEUTRAL).",
+      "detail": "https://luxury-intel.com/digest/july-2026-week-31 was last crawled 108 days ago, and Google's state for it is \"Crawled - currently not indexed\" (verdict NEUTRAL).",
       "url": "https://luxury-intel.com/digest/july-2026-week-31",
       "evidence": {
         "coverageState": "Crawled - currently not indexed",
@@ -483,7 +545,7 @@
       "id": "GSC_NOT_INDEXED:679230c5",
       "score": 90,
       "firstSeenWeek": "2026-W42",
-      "weeksOpen": 6
+      "weeksOpen": 7
     },
     {
       "code": "GSC_NEVER_CRAWLED",
@@ -496,7 +558,7 @@
       "id": "GSC_NEVER_CRAWLED:94705df4",
       "score": 90,
       "firstSeenWeek": "2026-W39",
-      "weeksOpen": 9
+      "weeksOpen": 10
     },
     {
       "code": "GSC_NEVER_CRAWLED",
@@ -509,61 +571,7 @@
       "id": "GSC_NEVER_CRAWLED:93e5b34f",
       "score": 90,
       "firstSeenWeek": "2026-W40",
-      "weeksOpen": 8
-    },
-    {
-      "code": "GSC_NOT_INDEXED",
-      "severity": "high",
-      "category": "indexing",
-      "title": "Google is not indexing this page: \"Crawled - currently not indexed\"",
-      "detail": "https://luxury-intel.com/digest/may-2026-week-19 was last crawled 72 days ago, and Google's state for it is \"Crawled - currently not indexed\" (verdict NEUTRAL).",
-      "url": "https://luxury-intel.com/digest/may-2026-week-19",
-      "evidence": {
-        "coverageState": "Crawled - currently not indexed",
-        "verdict": "NEUTRAL",
-        "lastCrawl": "2026-09-11T04:23:24Z"
-      },
-      "recommendation": "\"Crawled – currently not indexed\" usually means Google judged the page thin or duplicative. \"Discovered – not indexed\" usually means crawl budget.",
-      "id": "GSC_NOT_INDEXED:2390046d",
-      "score": 84,
-      "firstSeenWeek": "2026-W44",
-      "weeksOpen": 4
-    },
-    {
-      "code": "GSC_NOT_INDEXED",
-      "severity": "high",
-      "category": "indexing",
-      "title": "Google is not indexing this page: \"Crawled - currently not indexed\"",
-      "detail": "https://luxury-intel.com/digest/may-2026-week-21 was last crawled 74 days ago, and Google's state for it is \"Crawled - currently not indexed\" (verdict NEUTRAL).",
-      "url": "https://luxury-intel.com/digest/may-2026-week-21",
-      "evidence": {
-        "coverageState": "Crawled - currently not indexed",
-        "verdict": "NEUTRAL",
-        "lastCrawl": "2026-09-09T09:16:33Z"
-      },
-      "recommendation": "\"Crawled – currently not indexed\" usually means Google judged the page thin or duplicative. \"Discovered – not indexed\" usually means crawl budget.",
-      "id": "GSC_NOT_INDEXED:6388650e",
-      "score": 84,
-      "firstSeenWeek": "2026-W44",
-      "weeksOpen": 4
-    },
-    {
-      "code": "GSC_NOT_INDEXED",
-      "severity": "high",
-      "category": "indexing",
-      "title": "Google is not indexing this page: \"Crawled - currently not indexed\"",
-      "detail": "https://luxury-intel.com/digest/july-2026-week-27 was last crawled 128 days ago, and Google's state for it is \"Crawled - currently not indexed\" (verdict NEUTRAL).",
-      "url": "https://luxury-intel.com/digest/july-2026-week-27",
-      "evidence": {
-        "coverageState": "Crawled - currently not indexed",
-        "verdict": "NEUTRAL",
-        "lastCrawl": "2026-07-17T11:30:06Z"
-      },
-      "recommendation": "\"Crawled – currently not indexed\" usually means Google judged the page thin or duplicative. \"Discovered – not indexed\" usually means crawl budget.",
-      "id": "GSC_NOT_INDEXED:5088e412",
-      "score": 84,
-      "firstSeenWeek": "2026-W44",
-      "weeksOpen": 4
+      "weeksOpen": 9
     },
     {
       "code": "GSC_NEVER_CRAWLED",
@@ -574,16 +582,16 @@
       "url": "https://luxury-intel.com/digest/february-2026-week-6",
       "recommendation": "Check the sitemap is being re-read (npm run seo:indexing) and that the page has inbound links (npm run seo:optimize). If both are fine, this is crawl budget — Google deprioritises crawling on low-traffic sites, and it resolves as authority grows rather than through a code change.",
       "id": "GSC_NEVER_CRAWLED:d76d2fce",
-      "score": 78,
+      "score": 84,
       "firstSeenWeek": "2026-W45",
-      "weeksOpen": 3
+      "weeksOpen": 4
     },
     {
       "code": "GSC_NOT_INDEXED",
       "severity": "high",
       "category": "indexing",
       "title": "Google is not indexing this page: \"Crawled - currently not indexed\"",
-      "detail": "https://luxury-intel.com/digest/february-2026-week-8 was last crawled 74 days ago, and Google's state for it is \"Crawled - currently not indexed\" (verdict NEUTRAL).",
+      "detail": "https://luxury-intel.com/digest/february-2026-week-8 was last crawled 81 days ago, and Google's state for it is \"Crawled - currently not indexed\" (verdict NEUTRAL).",
       "url": "https://luxury-intel.com/digest/february-2026-week-8",
       "evidence": {
         "coverageState": "Crawled - currently not indexed",
@@ -592,16 +600,16 @@
       },
       "recommendation": "\"Crawled – currently not indexed\" usually means Google judged the page thin or duplicative. \"Discovered – not indexed\" usually means crawl budget.",
       "id": "GSC_NOT_INDEXED:c161f3fb",
-      "score": 72,
+      "score": 78,
       "firstSeenWeek": "2026-W46",
-      "weeksOpen": 2
+      "weeksOpen": 3
     },
     {
       "code": "GSC_NOT_INDEXED",
       "severity": "high",
       "category": "indexing",
       "title": "Google is not indexing this page: \"Crawled - currently not indexed\"",
-      "detail": "https://luxury-intel.com/digest/may-2026-week-22 was last crawled 74 days ago, and Google's state for it is \"Crawled - currently not indexed\" (verdict NEUTRAL).",
+      "detail": "https://luxury-intel.com/digest/may-2026-week-22 was last crawled 81 days ago, and Google's state for it is \"Crawled - currently not indexed\" (verdict NEUTRAL).",
       "url": "https://luxury-intel.com/digest/may-2026-week-22",
       "evidence": {
         "coverageState": "Crawled - currently not indexed",
@@ -610,16 +618,16 @@
       },
       "recommendation": "\"Crawled – currently not indexed\" usually means Google judged the page thin or duplicative. \"Discovered – not indexed\" usually means crawl budget.",
       "id": "GSC_NOT_INDEXED:64166151",
-      "score": 72,
+      "score": 78,
       "firstSeenWeek": "2026-W46",
-      "weeksOpen": 2
+      "weeksOpen": 3
     },
     {
       "code": "GSC_NOT_INDEXED",
       "severity": "high",
       "category": "indexing",
       "title": "Google is not indexing this page: \"Crawled - currently not indexed\"",
-      "detail": "https://luxury-intel.com/digest/july-2026-week-29 was last crawled 105 days ago, and Google's state for it is \"Crawled - currently not indexed\" (verdict NEUTRAL).",
+      "detail": "https://luxury-intel.com/digest/july-2026-week-29 was last crawled 112 days ago, and Google's state for it is \"Crawled - currently not indexed\" (verdict NEUTRAL).",
       "url": "https://luxury-intel.com/digest/july-2026-week-29",
       "evidence": {
         "coverageState": "Crawled - currently not indexed",
@@ -628,9 +636,9 @@
       },
       "recommendation": "\"Crawled – currently not indexed\" usually means Google judged the page thin or duplicative. \"Discovered – not indexed\" usually means crawl budget.",
       "id": "GSC_NOT_INDEXED:4634a57c",
-      "score": 72,
+      "score": 78,
       "firstSeenWeek": "2026-W46",
-      "weeksOpen": 2
+      "weeksOpen": 3
     },
     {
       "code": "GSC_NEVER_CRAWLED",
@@ -641,16 +649,16 @@
       "url": "https://luxury-intel.com/digest/november-2026-week-45",
       "recommendation": "Check the sitemap is being re-read (npm run seo:indexing) and that the page has inbound links (npm run seo:optimize). If both are fine, this is crawl budget — Google deprioritises crawling on low-traffic sites, and it resolves as authority grows rather than through a code change.",
       "id": "GSC_NEVER_CRAWLED:dce0fe93",
-      "score": 72,
+      "score": 78,
       "firstSeenWeek": "2026-W46",
-      "weeksOpen": 2
+      "weeksOpen": 3
     },
     {
       "code": "GSC_NOT_INDEXED",
       "severity": "high",
       "category": "indexing",
       "title": "Google is not indexing this page: \"Crawled - currently not indexed\"",
-      "detail": "https://luxury-intel.com/digest/march-2026-week-11 was last crawled 73 days ago, and Google's state for it is \"Crawled - currently not indexed\" (verdict NEUTRAL).",
+      "detail": "https://luxury-intel.com/digest/march-2026-week-11 was last crawled 81 days ago, and Google's state for it is \"Crawled - currently not indexed\" (verdict NEUTRAL).",
       "url": "https://luxury-intel.com/digest/march-2026-week-11",
       "evidence": {
         "coverageState": "Crawled - currently not indexed",
@@ -659,9 +667,9 @@
       },
       "recommendation": "\"Crawled – currently not indexed\" usually means Google judged the page thin or duplicative. \"Discovered – not indexed\" usually means crawl budget.",
       "id": "GSC_NOT_INDEXED:9aa70335",
-      "score": 66,
+      "score": 72,
       "firstSeenWeek": "2026-W47",
-      "weeksOpen": 1
+      "weeksOpen": 2
     },
     {
       "code": "LIVE_DESC_LENGTH",
@@ -677,7 +685,7 @@
       "id": "LIVE_DESC_LENGTH:4f3d7265",
       "score": 18,
       "firstSeenWeek": "2026-W42",
-      "weeksOpen": 6
+      "weeksOpen": 7
     },
     {
       "code": "LIVE_DESC_LENGTH",
@@ -693,7 +701,7 @@
       "id": "LIVE_DESC_LENGTH:daf106f5",
       "score": 18,
       "firstSeenWeek": "2026-W41",
-      "weeksOpen": 7
+      "weeksOpen": 8
     },
     {
       "code": "OPT_WEAKLY_LINKED",
@@ -713,7 +721,25 @@
       "id": "OPT_WEAKLY_LINKED:956558fe",
       "score": 18,
       "firstSeenWeek": "2026-W38",
-      "weeksOpen": 10
+      "weeksOpen": 11
+    },
+    {
+      "code": "OPT_HEADING_SKIP",
+      "severity": "low",
+      "category": "opportunity",
+      "title": "Heading levels skip (1 place(s))",
+      "detail": "https://luxury-intel.com jumps heading levels: h1 → h3. A clean hierarchy helps search engines and screen readers follow the structure.",
+      "url": "https://luxury-intel.com",
+      "evidence": {
+        "skips": [
+          "h1 → h3"
+        ]
+      },
+      "recommendation": "Use the next level down rather than jumping, or restyle instead of re-tagging.",
+      "id": "OPT_HEADING_SKIP:3dd42cf1",
+      "score": 18,
+      "firstSeenWeek": "2026-W44",
+      "weeksOpen": 5
     },
     {
       "code": "OPT_HEADING_SKIP",
@@ -731,25 +757,7 @@
       "id": "OPT_HEADING_SKIP:fb91e4ec",
       "score": 18,
       "firstSeenWeek": "2026-W42",
-      "weeksOpen": 6
-    },
-    {
-      "code": "OPT_HEADING_SKIP",
-      "severity": "low",
-      "category": "opportunity",
-      "title": "Heading levels skip (1 place(s))",
-      "detail": "https://luxury-intel.com jumps heading levels: h1 → h3. A clean hierarchy helps search engines and screen readers follow the structure.",
-      "url": "https://luxury-intel.com",
-      "evidence": {
-        "skips": [
-          "h1 → h3"
-        ]
-      },
-      "recommendation": "Use the next level down rather than jumping, or restyle instead of re-tagging.",
-      "id": "OPT_HEADING_SKIP:3dd42cf1",
-      "score": 17,
-      "firstSeenWeek": "2026-W44",
-      "weeksOpen": 4
+      "weeksOpen": 7
     },
     {
       "code": "OPT_HEADING_SKIP",
@@ -765,9 +773,9 @@
       },
       "recommendation": "Use the next level down rather than jumping, or restyle instead of re-tagging.",
       "id": "OPT_HEADING_SKIP:7c50317d",
-      "score": 17,
+      "score": 18,
       "firstSeenWeek": "2026-W44",
-      "weeksOpen": 4
+      "weeksOpen": 5
     },
     {
       "code": "OPT_HEADING_SKIP",
@@ -783,9 +791,9 @@
       },
       "recommendation": "Use the next level down rather than jumping, or restyle instead of re-tagging.",
       "id": "OPT_HEADING_SKIP:dce0fe93",
-      "score": 14,
+      "score": 16,
       "firstSeenWeek": "2026-W46",
-      "weeksOpen": 2
+      "weeksOpen": 3
     },
     {
       "code": "OPT_HEADING_SKIP",
@@ -801,8 +809,26 @@
       },
       "recommendation": "Use the next level down rather than jumping, or restyle instead of re-tagging.",
       "id": "OPT_HEADING_SKIP:a2db54d3",
-      "score": 13,
+      "score": 14,
       "firstSeenWeek": "2026-W47",
+      "weeksOpen": 2
+    },
+    {
+      "code": "OPT_HEADING_SKIP",
+      "severity": "low",
+      "category": "opportunity",
+      "title": "Heading levels skip (1 place(s))",
+      "detail": "https://luxury-intel.com/digest/november-2026-week-47 jumps heading levels: h1 → h3. A clean hierarchy helps search engines and screen readers follow the structure.",
+      "url": "https://luxury-intel.com/digest/november-2026-week-47",
+      "evidence": {
+        "skips": [
+          "h1 → h3"
+        ]
+      },
+      "recommendation": "Use the next level down rather than jumping, or restyle instead of re-tagging.",
+      "id": "OPT_HEADING_SKIP:7d0c3eac",
+      "score": 13,
+      "firstSeenWeek": "2026-W48",
       "weeksOpen": 1
     },
     {
@@ -821,18 +847,15 @@
       "id": "OPT_LINKS_TO_NON_INDEXABLE:d50c50a4",
       "score": 5,
       "firstSeenWeek": "2026-W36",
-      "weeksOpen": 12
+      "weeksOpen": 13
     }
   ],
   "delta": {
-    "previousWeek": "2026-W46",
+    "previousWeek": "2026-W47",
     "newFindings": [
-      "GSC_NOT_INDEXED:9aa70335",
-      "OPT_HEADING_SKIP:a2db54d3"
+      "OPT_HEADING_SKIP:7d0c3eac"
     ],
-    "resolvedFindings": [
-      "GSC_NEVER_CRAWLED:8a29b99f"
-    ],
+    "resolvedFindings": [],
     "persistingFindings": [
       "LIVE_DESC_LENGTH:4f3d7265",
       "LIVE_DESC_LENGTH:daf106f5",
@@ -850,6 +873,7 @@
       "GSC_NOT_INDEXED:c161f3fb",
       "GSC_NOT_INDEXED:82af227f",
       "GSC_NEVER_CRAWLED:30f48e21",
+      "GSC_NOT_INDEXED:9aa70335",
       "GSC_NEVER_CRAWLED:1c260712",
       "GSC_NEVER_CRAWLED:b66de486",
       "GSC_NEVER_CRAWLED:52147c9c",
@@ -876,12 +900,13 @@
       "OPT_HEADING_SKIP:fb91e4ec",
       "OPT_HEADING_SKIP:7c50317d",
       "OPT_HEADING_SKIP:dce0fe93",
+      "OPT_HEADING_SKIP:a2db54d3",
       "OPT_LINKS_TO_NON_INDEXABLE:d50c50a4"
     ],
     "scoreChange": 0,
     "previousIndexing": {
-      "indexed": 19,
-      "inspected": 55
+      "indexed": 20,
+      "inspected": 56
     }
   }
 }
