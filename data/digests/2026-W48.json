@@ -1,0 +1,1633 @@
+{
+  "weekLabel": "2026-W48",
+  "tz": "Europe/Copenhagen",
+  "startISO": "2026-11-22T23:00:00.000Z",
+  "endISO": "2026-11-29T22:59:59.999Z",
+  "builtAtISO": "2026-11-30T20:08:38.234+01:00",
+  "builtAtLocal": "2026-11-30 20:08:38",
+  "totals": {
+    "total": 1926,
+    "byTopic": {
+      "AIStrategy": 304,
+      "EcommerceRetail": 174,
+      "LuxuryConsumer": 548,
+      "Jewellery": 257
+    }
+  },
+  "topics": {
+    "AI_and_Strategy": {
+      "total": 304,
+      "top": [
+        {
+          "id": "khzcae",
+          "title": "Amazon snaps up Decart’s AI optimization tech for $7.5B as it prepares to sell Trainium chips",
+          "url": "https://techcrunch.com/2026/11/23/amazon-snaps-up-decarts-ai-optimization-tech-for-7-5b-as-it-prepares-to-sell-trainium-chips/",
+          "source": "TechCrunch - AI",
+          "published_at": "2026-11-23T17:14:23.000Z",
+          "ingested_at": "2026-11-24T16:02:26.144Z",
+          "snippet": "Amazon is acquiring Decart’s AI optimization technology and research team in a reported $7.5 billion deal.",
+          "sourceType": "rss",
+          "relevance": {
+            "scoreTotal": 0,
+            "recencyScore": 0,
+            "sourceWeight": 0,
+            "keywordBoost": 0,
+            "insightSignalBoost": 0,
+            "penalty": 0,
+            "matchedKeywords": []
+          },
+          "selection": {
+            "funnelVersion": "v2",
+            "tier": "lead",
+            "rank": 1,
+            "clusterId": "c0450",
+            "coverage": 2,
+            "triage": {
+              "type": "hard_news",
+              "significance": 5,
+              "adRisk": "low",
+              "reason": "A reported $7.5 billion AI acquisition by Amazon is a major industry deal."
+            },
+            "judge": {
+              "scores": {
+                "significance": 5,
+                "substance": 3,
+                "insight": 3,
+                "writing": 4,
+                "independence": 4
+              },
+              "quality": 3.95,
+              "why": "A $7.5 billion AI infrastructure deal could strengthen Amazon’s chip business and challenge Nvidia on compute costs."
+            },
+            "editorWhy": "Amazon’s $7.5 billion deal could reshape AI chip competition and enterprise computing costs.",
+            "paywall": "not_paywalled"
+          },
+          "aiSummary": "Amazon is buying Decart’s AI technology and research team for $7.5 billion as it prepares to sell Trainium chips.",
+          "translations": {
+            "da": {
+              "title": "Amazon opkøber Decarts AI-optimeringsteknologi for 7,5 mia. dollar, mens virksomheden gør klar til at sælge Trainium-chips",
+              "summary": "Amazon køber Decarts AI-teknologi og forskerteam for 7,5 mia. dollar, mens virksomheden gør klar til at sælge Trainium-chips."
+            },
+            "es": {
+              "title": "Amazon adquiere la tecnología de optimización de IA de Decart por 7.500 millones de dólares mientras se prepara para vender chips Trainium",
+              "summary": "Amazon compra la tecnología de IA y el equipo de investigación de Decart por 7.500 millones de dólares mientras se prepara para vender chips Trainium."
+            }
+          }
+        },
+        {
+          "id": "yj1h85",
+          "title": "M&S, Debenhams, ASOS and JD Sports join UK launch of Meta’s AI agent Muse",
+          "url": "https://www.theindustry.fashion/ms-debenhams-and-jd-sports-join-uk-launch-of-metas-ai-agent-muse/?utm_source=rss&utm_medium=rss&utm_campaign=ms-debenhams-and-jd-sports-join-uk-launch-of-metas-ai-agent-muse",
+          "source": "The Industry.fashion",
+          "published_at": "2026-11-24T10:00:41.000Z",
+          "ingested_at": "2026-11-24T16:02:26.144Z",
+          "snippet": "M&S is among Meta’s UK launch partners for Muse. The AI agent can compare products from JD Sports and five Debenhams Group brands and complete purchases after shoppers approve them.",
+          "sourceType": "rss",
+          "categoryHint": "Fashion & Luxury",
+          "relevance": {
+            "scoreTotal": 0,
+            "recencyScore": 0,
+            "sourceWeight": 0,
+            "keywordBoost": 0,
+            "insightSignalBoost": 0,
+            "penalty": 0,
+            "matchedKeywords": []
+          },
+          "selection": {
+            "funnelVersion": "v2",
+            "tier": "lead",
+            "rank": 2,
+            "clusterId": "c0092",
+            "coverage": 4,
+            "triage": {
+              "type": "hard_news",
+              "significance": 4,
+              "adRisk": "low",
+              "reason": "Meta launches a shopping agent with named UK retail partners and purchase capability."
+            },
+            "judge": {
+              "scores": {
+                "significance": 4,
+                "substance": 4,
+                "insight": 3,
+                "writing": 4,
+                "independence": 4
+              },
+              "quality": 3.8,
+              "why": "Meta’s UK shopping agent brings major fashion retailers into AI-mediated purchasing, with consumer protection and data oversight."
+            },
+            "editorWhy": "Major fashion retailers join Meta’s shopping agent, opening a consequential new channel for ecommerce.",
+            "paywall": "not_paywalled"
+          },
+          "aiSummary": "M&S joins Meta’s UK launch of Muse, an AI shopping tool that compares products and completes purchases with shoppers’ approval.",
+          "translations": {
+            "da": {
+              "title": "M&S, Debenhams, ASOS og JD Sports deltager i den britiske lancering af Metas AI-agent Muse",
+              "summary": "M&S deltager i Metas britiske lancering af Muse, et AI-shoppingværktøj, der sammenligner produkter og gennemfører køb med kundernes godkendelse."
+            },
+            "es": {
+              "title": "M&S, Debenhams, ASOS y JD Sports se suman al lanzamiento en el Reino Unido del agente de IA Muse de Meta",
+              "summary": "M&S se suma al lanzamiento de Muse de Meta en el Reino Unido, una herramienta de compras con IA que compara productos y completa las compras con la aprobación de los clientes."
+            }
+          }
+        },
+        {
+          "id": "oeuyow",
+          "title": "S&P warns Nvidia credit rating could be cut over 'rising' management and governance risk",
+          "url": "https://www.cnbc.com/2026/11/26/nvidia-market-governance-risk.html",
+          "source": "CNBC Technology",
+          "published_at": "2026-11-26T03:19:44.000Z",
+          "ingested_at": "2026-11-26T15:30:07.931Z",
+          "snippet": "S&P Global Ratings said Nvidia's credit rating could be cut by one notch as it flagged \"rising\" management and governance risk at the chipmaker.",
+          "sourceType": "rss",
+          "relevance": {
+            "scoreTotal": 0,
+            "recencyScore": 0,
+            "sourceWeight": 0,
+            "keywordBoost": 0,
+            "insightSignalBoost": 0,
+            "penalty": 0,
+            "matchedKeywords": []
+          },
+          "selection": {
+            "funnelVersion": "v2",
+            "tier": "lead",
+            "rank": 3,
+            "clusterId": "c0478",
+            "coverage": 2,
+            "triage": {
+              "type": "hard_news",
+              "significance": 3,
+              "adRisk": "low",
+              "reason": "Credit-rating warning highlights governance risk at a leading AI-chip supplier."
+            },
+            "judge": {
+              "scores": {
+                "significance": 4,
+                "substance": 4,
+                "insight": 3,
+                "writing": 4,
+                "independence": 5
+              },
+              "quality": 3.95,
+              "why": "Governance concerns threaten the AI chip leader’s credit rating, highlighting leadership, export-control and financing risks across AI infrastructure."
+            },
+            "editorWhy": "Nvidia’s credit warning exposes governance and financing risks at a critical AI infrastructure supplier.",
+            "paywall": "not_paywalled"
+          },
+          "aiSummary": "S&P Global Ratings warned it could cut Nvidia’s credit rating by one notch over rising management and governance risk.",
+          "translations": {
+            "da": {
+              "title": "S&P advarer om, at Nvidias kreditvurdering kan blive sænket på grund af »stigende« risiko inden for ledelse og selskabsstyring",
+              "summary": "S&P Global Ratings advarede om, at selskabet kan sænke Nvidias kreditvurdering med ét trin på grund af stigende risiko inden for ledelse og selskabsstyring."
+            },
+            "es": {
+              "title": "S&P advierte que la calificación crediticia de Nvidia podría rebajarse por el aumento del riesgo de gestión y gobierno corporativo",
+              "summary": "S&P Global Ratings advirtió que podría rebajar un nivel la calificación crediticia de Nvidia debido al aumento del riesgo de gestión y gobierno corporativo."
+            }
+          }
+        },
+        {
+          "id": "v3jsgd",
+          "title": "Nvidia halts server shipments to Malaysia, Singapore, Thailand, and Indonesia after tighter US export controls",
+          "url": "https://the-decoder.com/nvidia-halts-server-shipments-to-malaysia-singapore-thailand-and-indonesia-after-tighter-us-export-controls/",
+          "source": "The Decoder",
+          "published_at": "2026-11-26T11:21:16.000Z",
+          "ingested_at": "2026-11-26T15:30:07.931Z",
+          "snippet": "Nvidia has told partners such as Dell and Supermicro to stop shipping servers to Malaysia, Singapore, Thailand, and Indonesia. Following new US export controls targeting Chinese cloud access, dealers are already seeking buyers for thousands of B300 chips, while one cloud executive describes \"chaos\", Loans and major deals are now on the line for Southeast Asia's data centers.\nThe article Nvidia halts server shipments to Malaysia, Singapore, Thailand, and Indonesia after tighter US export controls...",
+          "sourceType": "rss",
+          "relevance": {
+            "scoreTotal": 0,
+            "recencyScore": 0,
+            "sourceWeight": 0,
+            "keywordBoost": 0,
+            "insightSignalBoost": 0,
+            "penalty": 0,
+            "matchedKeywords": []
+          },
+          "selection": {
+            "funnelVersion": "v2",
+            "tier": "lead",
+            "rank": 4,
+            "clusterId": "c0040",
+            "coverage": 5,
+            "triage": {
+              "type": "hard_news",
+              "significance": 4,
+              "adRisk": "low",
+              "reason": "US export controls disrupt Nvidia server shipments and AI infrastructure plans across Southeast Asia."
+            },
+            "judge": {
+              "scores": {
+                "significance": 4,
+                "substance": 3,
+                "insight": 3,
+                "writing": 4,
+                "independence": 4
+              },
+              "quality": 3.6,
+              "why": "US controls disrupt Southeast Asian AI infrastructure, restrict Chinese access to compute, and strand chips and financing."
+            },
+            "editorWhy": "Tighter export controls disrupt regional AI infrastructure and access to advanced computing.",
+            "paywall": "not_paywalled"
+          },
+          "aiSummary": "Nvidia told Dell and Supermicro to halt server shipments to four Southeast Asian countries after tighter US export controls targeting Chinese cloud access.",
+          "translations": {
+            "da": {
+              "title": "Nvidia standser serverleverancer til Malaysia, Singapore, Thailand og Indonesien efter skærpede amerikanske eksportkontroller",
+              "summary": "Nvidia bad Dell og Supermicro standse serverleverancer til fire sydøstasiatiske lande efter skærpede amerikanske eksportkontroller, der retter sig mod kinesisk adgang til cloudtjenester."
+            },
+            "es": {
+              "title": "Nvidia suspende los envíos de servidores a Malasia, Singapur, Tailandia e Indonesia tras el endurecimiento de los controles de exportación de EE. UU.",
+              "summary": "Nvidia pidió a Dell y Supermicro que suspendieran los envíos de servidores a cuatro países del sudeste asiático tras el endurecimiento de los controles de exportación de EE. UU. dirigidos a limitar el acceso de China a servicios en la nube."
+            }
+          }
+        },
+        {
+          "id": "o9kxl1",
+          "title": "Anthropic shares fall below IPO price, a worrying sign for AI startups",
+          "url": "https://techcrunch.com/2026/11/24/anthropic-shares-fall-below-ipo-price-a-worrying-sign-for-ai-startups/",
+          "source": "TechCrunch - AI",
+          "published_at": "2026-11-24T18:30:42.000Z",
+          "ingested_at": "2026-11-24T20:49:00.158Z",
+          "snippet": "Anthropic’s post-IPO slump could put pressure on AI startup valuations.",
+          "sourceType": "rss",
+          "relevance": {
+            "scoreTotal": 0,
+            "recencyScore": 0,
+            "sourceWeight": 0,
+            "keywordBoost": 0,
+            "insightSignalBoost": 0,
+            "penalty": 0,
+            "matchedKeywords": []
+          },
+          "selection": {
+            "funnelVersion": "v2",
+            "tier": "lead",
+            "rank": 5,
+            "clusterId": "c0462",
+            "coverage": 1,
+            "triage": {
+              "type": "analysis",
+              "significance": 4,
+              "adRisk": "low",
+              "reason": "Anthropic’s post-IPO decline may affect valuations across the AI startup industry."
+            },
+            "judge": {
+              "scores": {
+                "significance": 4,
+                "substance": 3,
+                "insight": 3,
+                "writing": 4,
+                "independence": 4
+              },
+              "quality": 3.6,
+              "why": "Anthropic’s post-IPO decline signals investor caution that could pressure AI startup valuations and future listings."
+            },
+            "editorWhy": "Anthropic’s post-IPO decline signals investor caution over AI valuations and funding prospects.",
+            "paywall": "not_paywalled"
+          },
+          "aiSummary": "Anthropic shares fell below their initial public offering price.",
+          "translations": {
+            "da": {
+              "title": "Anthropics aktier falder under IPO-prisen – et bekymrende tegn for AI-startups",
+              "summary": "Anthropics aktier faldt til under prisen ved børsnoteringen."
+            },
+            "es": {
+              "title": "Las acciones de Anthropic caen por debajo del precio de salida a bolsa, una señal preocupante para las startups de IA",
+              "summary": "Las acciones de Anthropic cayeron por debajo del precio de su oferta pública inicial."
+            }
+          }
+        },
+        {
+          "id": "uimis",
+          "title": "SAP plans to cut at least 10,000 jobs as it pivots to AI",
+          "url": "https://the-decoder.com/sap-plans-to-cut-at-least-10000-jobs-as-it-pivots-to-ai/",
+          "source": "The Decoder",
+          "published_at": "2026-11-27T14:57:25.000Z",
+          "ingested_at": "2026-11-27T15:23:21.013Z",
+          "snippet": "SAP is preparing to eliminate at least 10,000 positions as part of a sweeping AI restructuring, Bloomberg reports, citing people familiar with the matter.\nThe article SAP plans to cut at least 10,000 jobs as it pivots to AI appeared first on The Decoder.",
+          "sourceType": "rss",
+          "relevance": {
+            "scoreTotal": 0,
+            "recencyScore": 0,
+            "sourceWeight": 0,
+            "keywordBoost": 0,
+            "insightSignalBoost": 0,
+            "penalty": 0,
+            "matchedKeywords": []
+          },
+          "selection": {
+            "funnelVersion": "v2",
+            "tier": "more",
+            "rank": 6,
+            "clusterId": "c0069",
+            "coverage": 4,
+            "triage": {
+              "type": "hard_news",
+              "significance": 4,
+              "adRisk": "low",
+              "reason": "Major reported job cuts signal SAP's substantial AI-driven restructuring."
+            },
+            "judge": {
+              "scores": {
+                "significance": 4,
+                "substance": 3,
+                "insight": 3,
+                "writing": 4,
+                "independence": 4
+              },
+              "quality": 3.6,
+              "why": "Major enterprise software job cuts highlight AI-driven restructuring, with implications for retailers relying on SAP and broader technology employment."
+            },
+            "editorWhy": "SAP’s AI restructuring affects a major retail technology supplier and underscores changing enterprise workforce needs.",
+            "paywall": "not_paywalled"
+          },
+          "aiSummary": "SAP plans to cut at least 10,000 jobs as it shifts towards AI.",
+          "translations": {
+            "da": {
+              "title": "SAP planlægger at nedlægge mindst 10.000 stillinger i omstillingen til AI",
+              "summary": "SAP planlægger at nedlægge mindst 10.000 stillinger, efterhånden som virksomheden satser på AI."
+            },
+            "es": {
+              "title": "SAP planea eliminar al menos 10.000 puestos de trabajo en su giro hacia la IA",
+              "summary": "SAP planea eliminar al menos 10.000 puestos de trabajo mientras orienta su actividad hacia la IA."
+            }
+          }
+        },
+        {
+          "id": "89gffi",
+          "title": "Musk's SpaceX gets FCC nod for 1 million satellites to power orbital data centres ",
+          "url": "https://economictimes.indiatimes.com/tech/technology/musks-spacex-gets-fcc-nod-for-1-million-satellites-to-power-orbital-data-centres/articleshow/136170225.cms",
+          "source": "Economic Times - Technology",
+          "published_at": "2026-11-25T17:05:58.000Z",
+          "ingested_at": "2026-11-26T15:30:07.931Z",
+          "snippet": "SpaceX earlier this year sought permission to deploy up to 1 million orbital compute modules to process massive amounts of data to be used on Earth. The FCC said it was approving the SpaceX “Starmind” constellation to help meet rapidly growing demand for AI computing.",
+          "sourceType": "rss",
+          "relevance": {
+            "scoreTotal": 0,
+            "recencyScore": 0,
+            "sourceWeight": 0,
+            "keywordBoost": 0,
+            "insightSignalBoost": 0,
+            "penalty": 0,
+            "matchedKeywords": []
+          },
+          "selection": {
+            "funnelVersion": "v2",
+            "tier": "more",
+            "rank": 7,
+            "clusterId": "c0065",
+            "coverage": 2,
+            "triage": {
+              "type": "hard_news",
+              "significance": 3,
+              "adRisk": "low",
+              "reason": "FCC approval could enable a major expansion of AI-computing infrastructure in orbit."
+            },
+            "judge": {
+              "scores": {
+                "significance": 4,
+                "substance": 4,
+                "insight": 3,
+                "writing": 4,
+                "independence": 4
+              },
+              "quality": 3.8,
+              "why": "Major regulatory approval for orbital AI infrastructure, though deployment remains distant and its economics and feasibility uncertain."
+            },
+            "editorWhy": "Satellite approval advances ambitious orbital AI infrastructure plans, though economics and deployment remain uncertain.",
+            "paywall": "not_paywalled"
+          },
+          "aiSummary": "SpaceX won FCC approval for up to 1 million Starmind satellites to process data in orbit and meet growing AI computing demand.",
+          "translations": {
+            "da": {
+              "title": "Musks SpaceX får FCC’s godkendelse til 1 million satellitter, der skal drive datacentre i kredsløb",
+              "summary": "SpaceX har fået FCC’s godkendelse til op til 1 million Starmind-satellitter, der skal behandle data i kredsløb og imødekomme den voksende efterspørgsel efter AI-regnekraft."
+            },
+            "es": {
+              "title": "SpaceX, de Musk, obtiene el visto bueno de la FCC para 1 millón de satélites que alimentarán centros de datos orbitales",
+              "summary": "SpaceX obtuvo la aprobación de la FCC para desplegar hasta 1 millón de satélites Starmind que procesarán datos en órbita y atenderán la creciente demanda de capacidad de cálculo para IA."
+            }
+          }
+        }
+      ]
+    },
+    "Ecommerce_Retail_Tech": {
+      "total": 174,
+      "top": [
+        {
+          "id": "z53n7r",
+          "title": "Flipkart CEO Kalyan Krishnamurthy to step down next week amid IPO uncertainty",
+          "url": "https://techcrunch.com/2026/11/25/flipkart-ceo-kalyan-krishnamurthy-to-step-down-next-week-amid-ipo-uncertainty/",
+          "source": "TechCrunch - Commerce",
+          "published_at": "2026-11-25T13:08:19.000Z",
+          "ingested_at": "2026-11-25T15:51:15.015Z",
+          "snippet": "Flipkart's product and technology chief Balaji Thiagarajan will lead the company alongside its board until a successor is found.",
+          "sourceType": "rss",
+          "relevance": {
+            "scoreTotal": 0,
+            "recencyScore": 0,
+            "sourceWeight": 0,
+            "keywordBoost": 0,
+            "insightSignalBoost": 0,
+            "penalty": 0,
+            "matchedKeywords": []
+          },
+          "selection": {
+            "funnelVersion": "v2",
+            "tier": "lead",
+            "rank": 1,
+            "clusterId": "c0475",
+            "coverage": 1,
+            "triage": {
+              "type": "hard_news",
+              "significance": 3,
+              "adRisk": "low",
+              "reason": "Flipkart’s CEO departure is notable for a major ecommerce platform amid IPO uncertainty."
+            },
+            "judge": {
+              "scores": {
+                "significance": 4,
+                "substance": 4,
+                "insight": 3,
+                "writing": 4,
+                "independence": 4
+              },
+              "quality": 3.8,
+              "why": "Leadership turnover at Walmart’s Indian ecommerce giant raises questions about profitability priorities, expansion and IPO timing."
+            },
+            "editorWhy": "Flipkart’s leadership change raises material questions about Walmart’s Indian ecommerce strategy and IPO prospects.",
+            "paywall": "not_paywalled"
+          },
+          "aiSummary": "Flipkart CEO Kalyan Krishnamurthy will step down next week, with technology chief Balaji Thiagarajan and the board leading until a successor is found.",
+          "translations": {
+            "da": {
+              "title": "Flipkarts CEO Kalyan Krishnamurthy træder tilbage i næste uge midt i usikkerhed om børsnoteringen",
+              "summary": "Flipkarts CEO Kalyan Krishnamurthy træder tilbage i næste uge. Teknologichef Balaji Thiagarajan og bestyrelsen står i spidsen, indtil en efterfølger er fundet."
+            },
+            "es": {
+              "title": "El CEO de Flipkart, Kalyan Krishnamurthy, dejará el cargo la próxima semana en medio de la incertidumbre sobre la salida a bolsa",
+              "summary": "El CEO de Flipkart, Kalyan Krishnamurthy, dejará el cargo la próxima semana. El director de tecnología, Balaji Thiagarajan, y la junta directiva liderarán la empresa hasta que se encuentre un sucesor."
+            }
+          }
+        },
+        {
+          "id": "ln53sm",
+          "title": "Black Friday online shopping rises to $13.1 billion in the US ",
+          "url": "https://economictimes.indiatimes.com/tech/technology/black-friday-online-shopping-rises-to-13-1-billion-in-the-us/articleshow/136267417.cms",
+          "source": "Economic Times - Technology",
+          "published_at": "2026-11-29T12:37:11.000Z",
+          "ingested_at": "2026-11-29T14:26:28.852Z",
+          "snippet": "The figures edged past Adobe's initial forecast of spending of around $12.9 billion on the key shopping day, as retailers dished out discounts on apparel and appliances in an effort to woo Americans weighed down by inflation and high gas prices.",
+          "sourceType": "rss",
+          "relevance": {
+            "scoreTotal": 0,
+            "recencyScore": 0,
+            "sourceWeight": 0,
+            "keywordBoost": 0,
+            "insightSignalBoost": 0,
+            "penalty": 0,
+            "matchedKeywords": []
+          },
+          "selection": {
+            "funnelVersion": "v2",
+            "tier": "lead",
+            "rank": 2,
+            "clusterId": "c0057",
+            "coverage": 1,
+            "triage": {
+              "type": "analysis",
+              "significance": 3,
+              "adRisk": "low",
+              "reason": "Black Friday US online-spending data is a useful top-market ecommerce indicator."
+            },
+            "judge": {
+              "scores": {
+                "significance": 4,
+                "substance": 4,
+                "insight": 3,
+                "writing": 4,
+                "independence": 4
+              },
+              "quality": 3.8,
+              "why": "US Black Friday spending provides a major ecommerce demand benchmark, with growth, discounting and payment trends relevant to international retailers."
+            },
+            "editorWhy": "US Black Friday spending provides a major benchmark for ecommerce demand, discounting and payment trends.",
+            "paywall": "not_paywalled"
+          },
+          "aiSummary": "US Black Friday online spending reached $13.1 billion, exceeding Adobe's initial forecast of about $12.9 billion.",
+          "translations": {
+            "da": {
+              "title": "Onlinehandlen på Black Friday stiger til 13,1 milliarder dollar i USA",
+              "summary": "Onlineforbruget i USA på Black Friday nåede 13,1 milliarder dollar og oversteg Adobes oprindelige prognose på omkring 12,9 milliarder dollar."
+            },
+            "es": {
+              "title": "Las compras en línea del Black Friday alcanzan los 13.100 millones de dólares en EE. UU.",
+              "summary": "El gasto en línea en EE. UU. durante el Black Friday alcanzó los 13.100 millones de dólares, superando la previsión inicial de Adobe de unos 12.900 millones."
+            }
+          }
+        },
+        {
+          "id": "ab50c8",
+          "title": "AI shopping agents are having a moment, but Amazon and a growing number of sites threaten to stunt their growth",
+          "url": "https://www.cnbc.com/2026/11/27/ai-shopping-agents-retailer-blocks.html",
+          "source": "CNBC Technology",
+          "published_at": "2026-11-27T16:43:14.000Z",
+          "ingested_at": "2026-11-28T14:23:23.967Z",
+          "snippet": "AI shopping agents from OpenAI, Meta, Google and Instinct promise to help users shop, but they're hitting roadblocks at Amazon and other retailers.",
+          "sourceType": "rss",
+          "relevance": {
+            "scoreTotal": 0,
+            "recencyScore": 0,
+            "sourceWeight": 0,
+            "keywordBoost": 0,
+            "insightSignalBoost": 0,
+            "penalty": 0,
+            "matchedKeywords": []
+          },
+          "selection": {
+            "funnelVersion": "v2",
+            "tier": "lead",
+            "rank": 3,
+            "clusterId": "c1078",
+            "coverage": 1,
+            "triage": {
+              "type": "analysis",
+              "significance": 4,
+              "adRisk": "low",
+              "reason": "Retailer restrictions could materially shape the emerging AI shopping-agent ecosystem."
+            },
+            "judge": {
+              "scores": {
+                "significance": 4,
+                "substance": 5,
+                "insight": 4,
+                "writing": 4,
+                "independence": 5
+              },
+              "quality": 4.35,
+              "why": "Retailer blocks, transaction failures and unresolved liability constrain AI shopping adoption, with direct implications for ecommerce strategy."
+            },
+            "editorWhy": "Independent analysis exposes practical barriers to AI shopping adoption and retailers’ competing commercial interests.",
+            "paywall": "not_paywalled"
+          },
+          "aiSummary": "AI shopping tools from OpenAI and Google face barriers at Amazon and other retailers.",
+          "translations": {
+            "da": {
+              "title": "AI-shoppingagenter hitter lige nu, men Amazon og et stigende antal websites truer med at bremse deres vækst",
+              "summary": "AI-shoppingværktøjer fra OpenAI og Google møder barrierer hos Amazon og andre forhandlere."
+            },
+            "es": {
+              "title": "Los agentes de compra con IA están en auge, pero Amazon y un número creciente de sitios amenazan con frenar su crecimiento",
+              "summary": "Las herramientas de compra con IA de OpenAI y Google se enfrentan a obstáculos en Amazon y otros minoristas."
+            }
+          }
+        },
+        {
+          "id": "mi7wpv",
+          "title": "Shein warns of slow European recovery as EU import fees cut sales",
+          "url": "https://fashionunited.com/news/business/shein-warns-of-slow-european-recovery-as-eu-import-fees-cut-sales/2026112675962",
+          "source": "FashionUnited",
+          "published_at": "2026-11-26T09:03:33.000Z",
+          "ingested_at": "2026-11-26T15:30:07.931Z",
+          "snippet": "Shein Credits: Rodrigo Arangua  / AFP\n\nShein expects its European business to stay under pressure until the second half of 2027, after new EU fees on e-commerce imports cut sales in the region by more than a quarter in the third quarter, according to press agency Reuters. Revenue in Europe fell 27.6 percent to 2.98 billion dollars, after the newly listed company raised prices to offset the extra costs.",
+          "sourceType": "rss",
+          "categoryHint": "Fashion & Luxury",
+          "relevance": {
+            "scoreTotal": 0,
+            "recencyScore": 0,
+            "sourceWeight": 0,
+            "keywordBoost": 0,
+            "insightSignalBoost": 0,
+            "penalty": 0,
+            "matchedKeywords": []
+          },
+          "selection": {
+            "funnelVersion": "v2",
+            "tier": "lead",
+            "rank": 4,
+            "clusterId": "c0118",
+            "coverage": 3,
+            "triage": {
+              "type": "analysis",
+              "significance": 4,
+              "adRisk": "low",
+              "reason": "EU import fees sharply cut Shein sales, with material impact on cross-border ecommerce."
+            },
+            "judge": {
+              "scores": {
+                "significance": 4,
+                "substance": 3,
+                "insight": 3,
+                "writing": 4,
+                "independence": 3
+              },
+              "quality": 3.45,
+              "why": "Shein’s sharp European sales decline highlights import fees’ impact on cross-border ecommerce pricing, fulfilment and competitive dynamics."
+            },
+            "editorWhy": "Shein’s European slowdown shows how import fees are reshaping cross-border ecommerce economics.",
+            "paywall": "not_paywalled"
+          },
+          "aiSummary": "Shein’s European revenue fell 27.6% to $2.98 billion in the third quarter after it raised prices to cover new EU import fees.",
+          "translations": {
+            "da": {
+              "title": "Shein advarer om langsom europæisk genopretning, da EU’s importgebyrer reducerer salget",
+              "summary": "Sheins omsætning i Europa faldt 27,6 % til 2,98 mia. dollar i tredje kvartal, efter at virksomheden hævede priserne for at dække nye EU-importgebyrer."
+            },
+            "es": {
+              "title": "Shein advierte de una lenta recuperación en Europa mientras las tasas de importación de la UE reducen las ventas",
+              "summary": "Los ingresos de Shein en Europa cayeron un 27,6 % hasta los 2.980 millones de dólares en el tercer trimestre, después de que la empresa subiera los precios para cubrir las nuevas tasas de importación de la UE."
+            }
+          }
+        },
+        {
+          "id": "4my9st",
+          "title": "Temu agrees to drop pressure selling and make discounts clearer after EU probe",
+          "url": "https://www.retailgazette.co.uk/blog/2026/11/temu-agrees-to-drop-pressure-selling-and-make-discounts-clearer-after-eu-probe/",
+          "source": "Retail Gazette",
+          "published_at": "2026-11-27T07:11:59.000Z",
+          "ingested_at": "2026-11-28T14:23:23.967Z",
+          "snippet": "Temu has agreed to remove “almost sold out” messages from its homepage and product listings and stop making shoppers play games to access its marketplace, following an EU consumer protection investigation. The changes apply across the EU. Consumer authorities in Ireland, Belgium and Germany led the investigation after regulators challenged the PDD Holdings-owned platform in...",
+          "sourceType": "rss",
+          "categoryHint": "Fashion & Luxury",
+          "relevance": {
+            "scoreTotal": 0,
+            "recencyScore": 0,
+            "sourceWeight": 0,
+            "keywordBoost": 0,
+            "insightSignalBoost": 0,
+            "penalty": 0,
+            "matchedKeywords": []
+          },
+          "selection": {
+            "funnelVersion": "v2",
+            "tier": "lead",
+            "rank": 5,
+            "clusterId": "c0122",
+            "coverage": 2,
+            "triage": {
+              "type": "hard_news",
+              "significance": 4,
+              "adRisk": "low",
+              "reason": "EU consumer-protection commitments directly affect Temu’s marketplace practices across the bloc."
+            },
+            "judge": {
+              "scores": {
+                "significance": 4,
+                "substance": 3,
+                "insight": 2,
+                "writing": 4,
+                "independence": 4
+              },
+              "quality": 3.4,
+              "why": "EU-wide changes to Temu’s urgency messaging and gamification signal tighter consumer-protection expectations for ecommerce platforms."
+            },
+            "editorWhy": "Temu’s EU commitments signal tougher expectations for promotional pricing, urgency messaging and gamification.",
+            "paywall": "unknown"
+          },
+          "aiSummary": "Temu agreed to remove “almost sold out” messages and stop requiring games to access its marketplace across the EU after a consumer protection investigation.",
+          "translations": {
+            "da": {
+              "title": "Temu går med til at droppe salgspres og gøre rabatter tydeligere efter EU-undersøgelse",
+              "summary": "Temu gik med til at fjerne beskeder om, at varer «næsten er udsolgt», og stoppe med at kræve, at brugerne spiller spil for at få adgang til markedspladsen i hele EU efter en undersøgelse af forbrugerbeskyttelse."
+            },
+            "es": {
+              "title": "Temu acepta eliminar la presión para comprar y aclarar los descuentos tras una investigación de la UE",
+              "summary": "Temu aceptó eliminar los mensajes de «casi agotado» y dejar de exigir jugar para acceder a su mercado en toda la UE, tras una investigación sobre protección al consumidor."
+            }
+          }
+        },
+        {
+          "id": "fouk61",
+          "title": "Value of Chinese low-value parcel imports into UK more than quadruples in two years",
+          "url": "https://www.theindustry.fashion/value-of-chinese-low-value-parcel-imports-into-uk-more-than-quadruples-in-two-years/?utm_source=rss&utm_medium=rss&utm_campaign=value-of-chinese-low-value-parcel-imports-into-uk-more-than-quadruples-in-two-years",
+          "source": "The Industry.fashion",
+          "published_at": "2026-11-23T09:58:27.000Z",
+          "ingested_at": "2026-11-23T16:15:07.412Z",
+          "snippet": "HMRC figures show £5.3 billion of goods from China used the £135 customs duty relief in 2025/26, as the Finance Bill carrying its removal reaches the Commons.",
+          "sourceType": "rss",
+          "categoryHint": "Fashion & Luxury",
+          "relevance": {
+            "scoreTotal": 0,
+            "recencyScore": 0,
+            "sourceWeight": 0,
+            "keywordBoost": 0,
+            "insightSignalBoost": 0,
+            "penalty": 0,
+            "matchedKeywords": []
+          },
+          "selection": {
+            "funnelVersion": "v2",
+            "tier": "more",
+            "rank": 6,
+            "clusterId": "c1662",
+            "coverage": 1,
+            "triage": {
+              "type": "analysis",
+              "significance": 4,
+              "adRisk": "low",
+              "reason": "UK parcel-import surge and proposed duty-relief removal directly affect cross-border ecommerce."
+            },
+            "judge": {
+              "scores": {
+                "significance": 4,
+                "substance": 4,
+                "insight": 4,
+                "writing": 4,
+                "independence": 5
+              },
+              "quality": 4.15,
+              "why": "Quantifies Chinese ecommerce imports’ rapid UK growth and explains tariff reforms reshaping competition for international fashion retailers."
+            },
+            "editorWhy": "Rapid growth in Chinese parcel imports quantifies competitive pressure and explains impending tariff changes.",
+            "paywall": "not_paywalled"
+          },
+          "aiSummary": "The value of Chinese imports using the UK’s £135 customs duty relief more than quadrupled in two years to £5.3 billion in 2025/26.",
+          "translations": {
+            "da": {
+              "title": "Værdien af kinesisk import af lavværdipakker til Storbritannien er mere end firedoblet på to år",
+              "summary": "Værdien af kinesisk import, der benytter Storbritanniens toldfritagelse på 135 pund, er mere end firedoblet på to år til 5,3 milliarder pund i 2025/26."
+            },
+            "es": {
+              "title": "El valor de las importaciones chinas de paquetes de bajo valor al Reino Unido se ha más que cuadruplicado en dos años",
+              "summary": "El valor de las importaciones chinas que se benefician de la exención de derechos de aduana de 135 libras del Reino Unido se ha más que cuadruplicado en dos años, hasta alcanzar los 5.300 millones de libras en 2025/26."
+            }
+          }
+        },
+        {
+          "id": "gabixy",
+          "title": "Cards Surpass Cash for In-Store Payments in the EU",
+          "url": "https://www.paymentsjournal.com/cards-surpass-cash-for-in-store-payments-in-the-eu/",
+          "source": "Payments Journal",
+          "published_at": "2026-11-25T18:02:29.000Z",
+          "ingested_at": "2026-11-26T15:30:07.931Z",
+          "snippet": "For the first time, payment cards are being used more often than cash at physical retailers in Europe. According to data from the European Central Bank (ECB), cards accounted for 45% of in-store transactions in 2026, just ahead of cash at 44%. Mobile payments also continued to gain traction, rising from 6% in 2024 to […]\nThe post Cards Surpass Cash for In-Store Payments in the EU appeared first on PaymentsJournal.",
+          "sourceType": "rss",
+          "relevance": {
+            "scoreTotal": 0,
+            "recencyScore": 0,
+            "sourceWeight": 0,
+            "keywordBoost": 0,
+            "insightSignalBoost": 0,
+            "penalty": 0,
+            "matchedKeywords": []
+          },
+          "selection": {
+            "funnelVersion": "v2",
+            "tier": "more",
+            "rank": 7,
+            "clusterId": "c0101",
+            "coverage": 2,
+            "triage": {
+              "type": "analysis",
+              "significance": 3,
+              "adRisk": "low",
+              "reason": "ECB data shows cards edging cash for EU in-store payments, a useful market shift."
+            },
+            "judge": {
+              "scores": {
+                "significance": 4,
+                "substance": 3,
+                "insight": 3,
+                "writing": 4,
+                "independence": 4
+              },
+              "quality": 3.6,
+              "why": "Europe’s reported shift to card-led store payments informs retailers’ checkout investment, while cash-acceptance proposals carry operational implications."
+            },
+            "editorWhy": "Europe’s payment shift informs checkout investment, while cash-acceptance proposals introduce operational considerations.",
+            "paywall": "not_paywalled"
+          },
+          "aiSummary": "Cards overtook cash in EU stores for the first time in 2026, accounting for 45% of transactions versus cash’s 44%.",
+          "translations": {
+            "da": {
+              "title": "Kort overgår kontanter ved betalinger i fysiske butikker i EU",
+              "summary": "Kort overhalede kontanter i EU's butikker for første gang i 2026 og stod for 45 % af transaktionerne mod kontanternes 44 %."
+            },
+            "es": {
+              "title": "Las tarjetas superan al efectivo en los pagos en tiendas físicas de la UE",
+              "summary": "Las tarjetas superaron al efectivo en las tiendas de la UE por primera vez en 2026, al representar el 45 % de las transacciones frente al 44 % del efectivo."
+            }
+          }
+        }
+      ]
+    },
+    "Luxury_and_Consumer": {
+      "total": 548,
+      "top": [
+        {
+          "id": "qf7zsx",
+          "title": "Puig acquires 75 percent of Parfums de Marly and Initio for 1.2 billion euros",
+          "url": "https://fashionunited.com/news/business/puig-acquires-75-percent-of-parfums-de-marly-and-initio-for-1-2-billion-euros/2026112875994",
+          "source": "FashionUnited",
+          "published_at": "2026-11-28T08:42:56.000Z",
+          "ingested_at": "2026-11-30T17:12:32.943Z",
+          "snippet": "Marc Puig, executive chairman of Puig and third-generation member of the founding family, during the Puig Capital Markets Day on October 28, 2026, in Madrid, Spain. Credits: Puig.\n\nMadrid – Confirming the rumours reported by FashionUnited at the end of October, the Spanish fashion and beauty multinational Puig Group has announced an agreement to acquire 75 percent of the share capital of the French luxury perfume specialist Artessence Group. The company aims to close the transaction at approxima...",
+          "sourceType": "rss",
+          "categoryHint": "Fashion & Luxury",
+          "relevance": {
+            "scoreTotal": 0,
+            "recencyScore": 0,
+            "sourceWeight": 0,
+            "keywordBoost": 0,
+            "insightSignalBoost": 0,
+            "penalty": 0,
+            "matchedKeywords": []
+          },
+          "selection": {
+            "funnelVersion": "v2",
+            "tier": "lead",
+            "rank": 1,
+            "clusterId": "c0116",
+            "coverage": 1,
+            "triage": {
+              "type": "hard_news",
+              "significance": 5,
+              "adRisk": "low",
+              "reason": "Puig’s €1.2 billion acquisition is a major luxury beauty deal."
+            },
+            "judge": {
+              "scores": {
+                "significance": 5,
+                "substance": 4,
+                "insight": 3,
+                "writing": 3,
+                "independence": 3
+              },
+              "quality": 3.9,
+              "why": "Major luxury fragrance acquisition expands Puig’s niche portfolio, with substantial financial commitments and implications for North American growth."
+            },
+            "editorWhy": "Puig’s €1.2 billion acquisition accelerates niche fragrance consolidation and expands its luxury beauty portfolio.",
+            "paywall": "not_paywalled"
+          },
+          "aiSummary": "Puig agreed to buy 75% of Artessence, owner of Parfums de Marly and Initio, for €1.2 billion.",
+          "translations": {
+            "da": {
+              "title": "Puig køber 75 procent af Parfums de Marly og Initio for 1,2 milliarder euro",
+              "summary": "Puig har indgået en aftale om at købe 75 % af Artessence, der ejer Parfums de Marly og Initio, for 1,2 milliarder euro."
+            },
+            "es": {
+              "title": "Puig adquiere el 75 % de Parfums de Marly e Initio por 1.200 millones de euros",
+              "summary": "Puig acordó comprar el 75 % de Artessence, propietaria de Parfums de Marly e Initio, por 1.200 millones de euros."
+            }
+          }
+        },
+        {
+          "id": "lts0k3",
+          "title": "Christian Dior board approves Agache merger to simplify Arnault family's control of LVMH",
+          "url": "https://www.theindustry.fashion/christian-dior-board-approves-agache-merger-to-simplify-arnault-familys-control-of-lvmh/?utm_source=rss&utm_medium=rss&utm_campaign=christian-dior-board-approves-agache-merger-to-simplify-arnault-familys-control-of-lvmh",
+          "source": "The Industry.fashion",
+          "published_at": "2026-11-23T07:00:27.000Z",
+          "ingested_at": "2026-11-23T16:15:07.412Z",
+          "snippet": "The deal would fold the Arnault family's holding vehicle into listed Christian Dior, leaving one company with 65.55% of LVMH's voting rights. Shareholders vote on 30 December, and minority holders will be offered cash.",
+          "sourceType": "rss",
+          "categoryHint": "Fashion & Luxury",
+          "relevance": {
+            "scoreTotal": 0,
+            "recencyScore": 0,
+            "sourceWeight": 0,
+            "keywordBoost": 0,
+            "insightSignalBoost": 0,
+            "penalty": 0,
+            "matchedKeywords": []
+          },
+          "selection": {
+            "funnelVersion": "v2",
+            "tier": "lead",
+            "rank": 2,
+            "clusterId": "c1640",
+            "coverage": 1,
+            "triage": {
+              "type": "hard_news",
+              "significance": 4,
+              "adRisk": "low",
+              "reason": "Arnault holding-company merger would consolidate control over LVMH, a major luxury group."
+            },
+            "judge": {
+              "scores": {
+                "significance": 4,
+                "substance": 4,
+                "insight": 3,
+                "writing": 4,
+                "independence": 3
+              },
+              "quality": 3.65,
+              "why": "Restructuring consolidates Arnault family control of LVMH and changes minority shareholders’ ownership and exit options."
+            },
+            "editorWhy": "Arnault restructuring reshapes LVMH control and minority shareholders’ ownership and exit options.",
+            "paywall": "not_paywalled"
+          },
+          "aiSummary": "Christian Dior’s board approved its merger with Agache, which would leave the combined company holding 65.55% of LVMH’s voting rights.",
+          "translations": {
+            "da": {
+              "title": "Christian Diors bestyrelse godkender fusion med Agache for at forenkle Arnault-familiens kontrol over LVMH",
+              "summary": "Christian Diors bestyrelse godkendte fusionen med Agache, som vil betyde, at det fusionerede selskab får 65,55 % af stemmerettighederne i LVMH."
+            },
+            "es": {
+              "title": "El consejo de Christian Dior aprueba la fusión con Agache para simplificar el control de la familia Arnault sobre LVMH",
+              "summary": "El consejo de Christian Dior aprobó su fusión con Agache, que dejaría a la empresa resultante con el 65,55 % de los derechos de voto de LVMH."
+            }
+          }
+        },
+        {
+          "id": "d41q73",
+          "title": "Abercrombie & Fitch Powers Through Another Strong Quarter, Raises Outlook",
+          "url": "https://wwd.com/business-news/retail/abercrombie-fitch-q3-raised-outlook-1239463752/",
+          "source": "WWD - Women's Wear Daily",
+          "published_at": "2026-11-24T15:16:08.000Z",
+          "ingested_at": "2026-11-24T16:02:26.144Z",
+          "snippet": "CEO Fran Horowitz said, \"Growth was balanced across regions and brands, with each seeing growth rates accelerate from second-quarter levels.\"",
+          "sourceType": "rss",
+          "categoryHint": "Fashion & Luxury",
+          "relevance": {
+            "scoreTotal": 0,
+            "recencyScore": 0,
+            "sourceWeight": 0,
+            "keywordBoost": 0,
+            "insightSignalBoost": 0,
+            "penalty": 0,
+            "matchedKeywords": []
+          },
+          "selection": {
+            "funnelVersion": "v2",
+            "tier": "lead",
+            "rank": 3,
+            "clusterId": "c0585",
+            "coverage": 1,
+            "triage": {
+              "type": "hard_news",
+              "significance": 4,
+              "adRisk": "low",
+              "reason": "Abercrombie delivered strong quarterly results and raised its outlook."
+            },
+            "judge": {
+              "scores": {
+                "significance": 4,
+                "substance": 4,
+                "insight": 3,
+                "writing": 3,
+                "independence": 4
+              },
+              "quality": 3.7,
+              "why": "Strong sales, higher guidance and reduced promotions signal apparel demand resilience and provide a holiday trading benchmark."
+            },
+            "editorWhy": "Strong quarterly sales and raised guidance provide a valuable apparel demand and holiday trading benchmark.",
+            "paywall": "not_paywalled"
+          },
+          "aiSummary": "Abercrombie & Fitch raised its outlook as growth accelerated across all regions and brands from second-quarter levels.",
+          "translations": {
+            "da": {
+              "title": "Abercrombie & Fitch kommer stærkt gennem endnu et kvartal og hæver forventningerne",
+              "summary": "Abercrombie & Fitch hævede sine forventninger, da væksten accelererede i alle regioner og brands sammenlignet med andet kvartal."
+            },
+            "es": {
+              "title": "Abercrombie & Fitch supera con fuerza otro trimestre y eleva sus previsiones",
+              "summary": "Abercrombie & Fitch elevó sus previsiones, ya que el crecimiento se aceleró en todas las regiones y marcas con respecto al segundo trimestre."
+            }
+          }
+        },
+        {
+          "id": "x07iic",
+          "title": "For Shoe Brands, More Tariffs Are on the Way",
+          "url": "https://wwd.com/footwear-news/shoe-industry-news/footwear-tariffs-section-301-china-vietnam-february-2027-1239466305/",
+          "source": "Footwear News",
+          "published_at": "2026-11-25T20:50:47.000Z",
+          "ingested_at": "2026-11-26T15:30:07.931Z",
+          "snippet": "The new Section 301 tariffs could go as high as 20 percent, and could see implementation in late February or March.",
+          "sourceType": "rss",
+          "categoryHint": "Fashion & Luxury",
+          "relevance": {
+            "scoreTotal": 0,
+            "recencyScore": 0,
+            "sourceWeight": 0,
+            "keywordBoost": 0,
+            "insightSignalBoost": 0,
+            "penalty": 0,
+            "matchedKeywords": []
+          },
+          "selection": {
+            "funnelVersion": "v2",
+            "tier": "lead",
+            "rank": 4,
+            "clusterId": "c0622",
+            "coverage": 1,
+            "triage": {
+              "type": "analysis",
+              "significance": 4,
+              "adRisk": "low",
+              "reason": "Potential US tariffs could materially affect footwear costs and international brands."
+            },
+            "judge": {
+              "scores": {
+                "significance": 4,
+                "substance": 4,
+                "insight": 3,
+                "writing": 3,
+                "independence": 5
+              },
+              "quality": 3.85,
+              "why": "Proposed U.S. tariffs across major footwear sourcing markets threaten higher import costs and renewed production shifts."
+            },
+            "editorWhy": "Proposed footwear tariffs threaten sourcing economics, margins and consumer prices across major production markets.",
+            "paywall": "not_paywalled"
+          },
+          "aiSummary": "New Section 301 tariffs on footwear could reach 20% and take effect in late February or March.",
+          "translations": {
+            "da": {
+              "title": "For skomærker er flere toldsatser på vej",
+              "summary": "Nye Section 301-toldsatser på fodtøj kan nå op på 20 % og træde i kraft i slutningen af februar eller i marts."
+            },
+            "es": {
+              "title": "Se avecinan más aranceles para las marcas de calzado",
+              "summary": "Los nuevos aranceles de la Sección 301 sobre el calzado podrían alcanzar el 20 % y entrar en vigor a finales de febrero o en marzo."
+            }
+          }
+        },
+        {
+          "id": "9dvlu7",
+          "title": "Shein revenues slide as EU parcel tax bites",
+          "url": "https://insideretail.asia/2026/11/26/shein-revenues-slide-as-eu-parcel-tax-bites/",
+          "source": "Inside Retail Asia",
+          "published_at": "2026-11-26T03:36:04.000Z",
+          "ingested_at": "2026-11-26T15:30:07.931Z",
+          "snippet": "The decline was driven by a 27.3 per cent drop in Europe, as the company raised prices in response to EU laws.\nThe post Shein revenues slide as EU parcel tax bites appeared first on Inside Retail Asia.",
+          "sourceType": "rss",
+          "relevance": {
+            "scoreTotal": 0,
+            "recencyScore": 0,
+            "sourceWeight": 0,
+            "keywordBoost": 0,
+            "insightSignalBoost": 0,
+            "penalty": 0,
+            "matchedKeywords": []
+          },
+          "selection": {
+            "funnelVersion": "v2",
+            "tier": "lead",
+            "rank": 5,
+            "clusterId": "c0218",
+            "coverage": 1,
+            "triage": {
+              "type": "analysis",
+              "significance": 4,
+              "adRisk": "low",
+              "reason": "Shein revenue declines as EU parcel rules affect prices and cross-border fashion trade."
+            },
+            "judge": {
+              "scores": {
+                "significance": 4,
+                "substance": 3,
+                "insight": 3,
+                "writing": 4,
+                "independence": 3
+              },
+              "quality": 3.45,
+              "why": "Reported revenue declines highlight European parcel duties’ impact on cross-border fashion pricing, demand and profitability."
+            },
+            "editorWhy": "Shein’s revenue decline illustrates parcel duties’ consequences for cross-border fashion demand and profitability.",
+            "paywall": "not_paywalled"
+          },
+          "aiSummary": "Shein’s European revenues fell 27.3% as the company raised prices in response to EU laws.",
+          "translations": {
+            "da": {
+              "title": "Sheins omsætning falder, mens EU's pakkeskat rammer",
+              "summary": "Sheins omsætning i Europa faldt med 27,3 %, da virksomheden hævede priserne som følge af EU-lovgivning."
+            },
+            "es": {
+              "title": "Los ingresos de Shein caen por el impacto del impuesto de la UE a los paquetes",
+              "summary": "Los ingresos de Shein en Europa cayeron un 27,3 % cuando la empresa subió los precios en respuesta a las leyes de la UE."
+            }
+          }
+        },
+        {
+          "id": "wnl01p",
+          "title": "Louis Vuitton Said to Plan China CEO Change as Sales Weaken",
+          "url": "https://www.bloomberg.com/news/articles/2026-11-29/louis-vuitton-said-to-plan-china-chief-change-after-sales-plunge",
+          "source": "Bloomberg - Technology",
+          "published_at": "2026-11-29T12:12:46.000Z",
+          "ingested_at": "2026-11-29T14:26:28.852Z",
+          "snippet": "Louis Vuitton is preparing to part ways with its regional head for China less than two years into the job, according to people familiar with the matter, a change of guard at a time when the luxury giant is grappling with a steep sales decline in the key market.",
+          "sourceType": "rss",
+          "relevance": {
+            "scoreTotal": 0,
+            "recencyScore": 0,
+            "sourceWeight": 0,
+            "keywordBoost": 0,
+            "insightSignalBoost": 0,
+            "penalty": 0,
+            "matchedKeywords": []
+          },
+          "selection": {
+            "funnelVersion": "v2",
+            "tier": "more",
+            "rank": 6,
+            "clusterId": "c0814",
+            "coverage": 1,
+            "triage": {
+              "type": "hard_news",
+              "significance": 4,
+              "adRisk": "low",
+              "reason": "Potential China leadership change at Louis Vuitton amid weakness in a critical luxury market."
+            },
+            "judge": {
+              "scores": {
+                "significance": 4,
+                "substance": 3,
+                "insight": 2,
+                "writing": 4,
+                "independence": 5
+              },
+              "quality": 3.55,
+              "why": "Planned China leadership change signals pressure on Louis Vuitton as sales decline in a crucial luxury market."
+            },
+            "editorWhy": "Louis Vuitton’s planned China leadership change underscores sales pressure in a crucial luxury market.",
+            "paywall": "unknown"
+          },
+          "aiSummary": "Louis Vuitton is preparing to part ways with its China head less than two years into the job as sales fall sharply.",
+          "translations": {
+            "da": {
+              "title": "Louis Vuitton siges at planlægge et skifte på posten som Kina-chef, mens salget svækkes",
+              "summary": "Louis Vuitton forbereder sig på at skille sig af med sin Kina-chef, mindre end to år efter at vedkommende tiltrådte, mens salget falder kraftigt."
+            },
+            "es": {
+              "title": "Louis Vuitton planea cambiar de director en China ante el debilitamiento de las ventas",
+              "summary": "Louis Vuitton se prepara para prescindir de su responsable en China, menos de dos años después de su nombramiento, mientras las ventas caen con fuerza."
+            }
+          }
+        },
+        {
+          "id": "za44",
+          "title": "Why Athleta’s future may lie in winning back its past",
+          "url": "https://insideretail.asia/2026/11/25/how-gap-inc-can-create-a-more-well-balanced-portfolio-following-mixed-q3-results/",
+          "source": "Inside Retail Asia",
+          "published_at": "2026-11-25T01:03:19.000Z",
+          "ingested_at": "2026-11-25T15:51:15.015Z",
+          "snippet": "The activewear brand’s incoming CEO faces a 14 per cent sales decline and a challenge to rebuild customer loyalty.\nThe post Why Athleta’s future may lie in winning back its past appeared first on Inside Retail Asia.",
+          "sourceType": "rss",
+          "relevance": {
+            "scoreTotal": 0,
+            "recencyScore": 0,
+            "sourceWeight": 0,
+            "keywordBoost": 0,
+            "insightSignalBoost": 0,
+            "penalty": 0,
+            "matchedKeywords": []
+          },
+          "selection": {
+            "funnelVersion": "v2",
+            "tier": "more",
+            "rank": 7,
+            "clusterId": "c0212",
+            "coverage": 1,
+            "triage": {
+              "type": "analysis",
+              "significance": 3,
+              "adRisk": "low",
+              "reason": "Athleta’s sales decline and leadership challenge offer insight into a major apparel brand."
+            },
+            "judge": {
+              "scores": {
+                "significance": 4,
+                "substance": 4,
+                "insight": 3,
+                "writing": 3,
+                "independence": 5
+              },
+              "quality": 3.85,
+              "why": "Athleta’s leadership change and declining sales expose portfolio weaknesses as Gap grows; turnaround depends on product consistency and repeat purchases."
+            },
+            "editorWhy": "Athleta’s turnaround challenges offer lessons in product consistency, customer retention and brand positioning.",
+            "paywall": "not_paywalled"
+          },
+          "aiSummary": "Athleta’s incoming CEO faces a 14% sales decline and the task of winning back customers.",
+          "translations": {
+            "da": {
+              "title": "Hvorfor Athletas fremtid måske ligger i at vinde fortiden tilbage",
+              "summary": "Athletas kommende CEO står over for et salgsfald på 14 % og opgaven med at vinde kunderne tilbage."
+            },
+            "es": {
+              "title": "Por qué el futuro de Athleta podría estar en recuperar su pasado",
+              "summary": "El próximo CEO de Athleta afronta una caída de las ventas del 14 % y el reto de recuperar a sus clientes."
+            }
+          }
+        }
+      ]
+    },
+    "Jewellery_Industry": {
+      "total": 257,
+      "top": [
+        {
+          "id": "xya127",
+          "title": "Chow Tai Fook’s sales, profit jump despite market headwinds ",
+          "url": "https://insideretail.asia/2026/11/25/chow-tai-fooks-sales-profit-jump-despite-market-headwinds/",
+          "source": "Inside Retail Asia",
+          "published_at": "2026-11-25T03:16:18.000Z",
+          "ingested_at": "2026-11-25T15:51:15.015Z",
+          "snippet": "Management said the group delivered a “resilient performance” during the first half.\nThe post Chow Tai Fook’s sales, profit jump despite market headwinds  appeared first on Inside Retail Asia.",
+          "sourceType": "rss",
+          "relevance": {
+            "scoreTotal": 0,
+            "recencyScore": 0,
+            "sourceWeight": 0,
+            "keywordBoost": 0,
+            "insightSignalBoost": 0,
+            "penalty": 0,
+            "matchedKeywords": []
+          },
+          "selection": {
+            "funnelVersion": "v2",
+            "tier": "lead",
+            "rank": 1,
+            "clusterId": "c0208",
+            "coverage": 1,
+            "triage": {
+              "type": "hard_news",
+              "significance": 4,
+              "adRisk": "low",
+              "reason": "Chow Tai Fook’s results are a significant update from a direct jewellery peer."
+            },
+            "judge": {
+              "scores": {
+                "significance": 4,
+                "substance": 4,
+                "insight": 3,
+                "writing": 3,
+                "independence": 3
+              },
+              "quality": 3.55,
+              "why": "Strong earnings and regional same-store growth at a major jeweller provide a useful benchmark for Chinese jewellery demand."
+            },
+            "editorWhy": "Major jeweller’s earnings provide a benchmark for Chinese demand despite wider luxury-market headwinds.",
+            "paywall": "not_paywalled"
+          },
+          "aiSummary": "Chow Tai Fook’s sales and profit rose in the first half.",
+          "translations": {
+            "da": {
+              "title": "Chow Tai Fooks salg og overskud stiger trods modvind på markedet",
+              "summary": "Chow Tai Fooks salg og overskud steg i første halvår."
+            },
+            "es": {
+              "title": "Las ventas y los beneficios de Chow Tai Fook aumentan pese a los obstáculos del mercado",
+              "summary": "Las ventas y los beneficios de Chow Tai Fook aumentaron en el primer semestre."
+            }
+          }
+        },
+        {
+          "id": "bc3qll",
+          "title": "Jewelry Continues to Shine in Bain’s Annual Luxury Report",
+          "url": "https://nationaljeweler.com/articles/15528-jewelry-continues-to-shine-in-bain-s-annual-luxury-report",
+          "source": "National Jeweler (via Bing News)",
+          "published_at": "2026-11-23T16:00:00.000Z",
+          "ingested_at": "2026-11-30T17:12:32.943Z",
+          "snippet": "New York—Global luxury spending held steady in 2026, with jewelry standing out as the strongest-performing category, Bain & Company said. Worldwide spending across luxury markets is expected to reach ...",
+          "sourceType": "rss",
+          "categoryHint": "Jewellery Industry",
+          "relevance": {
+            "scoreTotal": 0,
+            "recencyScore": 0,
+            "sourceWeight": 0,
+            "keywordBoost": 0,
+            "insightSignalBoost": 0,
+            "penalty": 0,
+            "matchedKeywords": []
+          },
+          "selection": {
+            "funnelVersion": "v2",
+            "tier": "lead",
+            "rank": 2,
+            "clusterId": "c0393",
+            "coverage": 1,
+            "triage": {
+              "type": "analysis",
+              "significance": 4,
+              "adRisk": "low",
+              "reason": "Bain’s global luxury report identifies jewelry as the strongest-performing category."
+            },
+            "judge": {
+              "scores": {
+                "significance": 4,
+                "substance": 4,
+                "insight": 3,
+                "writing": 3,
+                "independence": 4
+              },
+              "quality": 3.7,
+              "why": "Bain forecasts jewelry growth of 8–10 percent, highlighting category resilience and diverging regional demand across luxury."
+            },
+            "editorWhy": "Bain’s growth forecasts position jewellery within luxury’s shifting category and regional performance.",
+            "paywall": "not_paywalled"
+          },
+          "aiSummary": "Jewellery was the strongest-performing luxury category in 2026 as global luxury spending held steady, Bain & Company reported.",
+          "translations": {
+            "da": {
+              "title": "Smykker fortsætter med at stråle i Bains årlige luksusrapport",
+              "summary": "Smykker var den bedst præsterende luksuskategori i 2026, mens det globale luksusforbrug holdt sig stabilt, rapporterede Bain & Company."
+            },
+            "es": {
+              "title": "La joyería sigue brillando en el informe anual de lujo de Bain",
+              "summary": "La joyería fue la categoría de lujo con mejor desempeño en 2026, mientras que el gasto mundial en lujo se mantuvo estable, informó Bain & Company."
+            }
+          }
+        },
+        {
+          "id": "iim2bf",
+          "title": "New U.S. Tariff Proposal Targets Key Jewelry, Gem and Watch Hubs",
+          "url": "https://instoremag.com/new-u-s-tariff-proposal-targets-key-jewelry-gem-and-watch-hubs/",
+          "source": "Instore Magazine",
+          "published_at": "2026-11-27T03:41:30.000Z",
+          "ingested_at": "2026-11-27T15:23:21.013Z",
+          "snippet": "Proposed Section 301 duties on 14 trading partners would raise rates on goods from India, Thailand, Switzerland and the EU.",
+          "sourceType": "rss",
+          "categoryHint": "Jewellery Industry",
+          "relevance": {
+            "scoreTotal": 0,
+            "recencyScore": 0,
+            "sourceWeight": 0,
+            "keywordBoost": 0,
+            "insightSignalBoost": 0,
+            "penalty": 0,
+            "matchedKeywords": []
+          },
+          "selection": {
+            "funnelVersion": "v2",
+            "tier": "lead",
+            "rank": 3,
+            "clusterId": "c0262",
+            "coverage": 1,
+            "triage": {
+              "type": "analysis",
+              "significance": 4,
+              "adRisk": "low",
+              "reason": "Proposed US duties could materially affect jewellery, gem and watch sourcing."
+            },
+            "judge": {
+              "scores": {
+                "significance": 4,
+                "substance": 3,
+                "insight": 3,
+                "writing": 4,
+                "independence": 4
+              },
+              "quality": 3.6,
+              "why": "Proposed US tariffs could raise sourcing costs across major global jewelry and watch hubs; rates and implementation remain unsettled."
+            },
+            "editorWhy": "Proposed tariffs threaten sourcing costs across key jewellery, gem and watch supply hubs.",
+            "paywall": "not_paywalled"
+          },
+          "aiSummary": "Proposed U.S. tariffs would raise duties on goods from 14 trading partners, including India and Switzerland.",
+          "translations": {
+            "da": {
+              "title": "Nyt amerikansk toldforslag retter sig mod vigtige knudepunkter for smykker, ædelsten og ure",
+              "summary": "Foreslåede amerikanske toldsatser vil øge tolden på varer fra 14 handelspartnere, herunder Indien og Schweiz."
+            },
+            "es": {
+              "title": "Nueva propuesta arancelaria de EE. UU. apunta a importantes centros de joyería, gemas y relojes",
+              "summary": "Los aranceles propuestos por EE. UU. aumentarían los gravámenes sobre productos de 14 socios comerciales, entre ellos India y Suiza."
+            }
+          }
+        },
+        {
+          "id": "ixxprj",
+          "title": "North America Poised to Lead Platinum Jewelry as Global Demand Sinks 20%",
+          "url": "https://www.jckonline.com/editorial-article/global-platinum-2026-slowdown/",
+          "source": "JCK - Editorial",
+          "published_at": "2026-11-23T13:30:35.000Z",
+          "ingested_at": "2026-11-24T16:02:26.144Z",
+          "snippet": "Global platinum jewelry demand is forecast to fall 20% this year, to 1.77 million ounces, according to the latest Platinum Quarterly report from the World Platinum Investment Council (WPIC), released Nov. 18. In September, the organization had forecast a 15% decline but has since revised that figure. At the time, the slowdown was largely confined…",
+          "sourceType": "rss",
+          "categoryHint": "Jewellery Industry",
+          "relevance": {
+            "scoreTotal": 0,
+            "recencyScore": 0,
+            "sourceWeight": 0,
+            "keywordBoost": 0,
+            "insightSignalBoost": 0,
+            "penalty": 0,
+            "matchedKeywords": []
+          },
+          "selection": {
+            "funnelVersion": "v2",
+            "tier": "lead",
+            "rank": 4,
+            "clusterId": "c1463",
+            "coverage": 1,
+            "triage": {
+              "type": "analysis",
+              "significance": 3,
+              "adRisk": "low",
+              "reason": "New industry data forecasts a sharp global platinum-jewellery demand decline."
+            },
+            "judge": {
+              "scores": {
+                "significance": 4,
+                "substance": 4,
+                "insight": 4,
+                "writing": 4,
+                "independence": 4
+              },
+              "quality": 4,
+              "why": "Sharp platinum demand downgrades, shifting regional leadership and PGI closures affect jewelers’ inventory planning and market support."
+            },
+            "editorWhy": "Falling platinum demand and regional shifts have direct implications for inventory and market support.",
+            "paywall": "not_paywalled"
+          },
+          "aiSummary": "Global platinum jewellery demand is forecast to fall 20% to 1.77 million ounces this year, compared with September’s forecast of a 15% decline.",
+          "translations": {
+            "da": {
+              "title": "Nordamerika står til at føre an inden for platinsmykker, mens den globale efterspørgsel falder 20 %",
+              "summary": "Den globale efterspørgsel efter platinsmykker forventes at falde 20 % til 1,77 millioner ounces i år sammenlignet med prognosen fra september, der lød på et fald på 15 %."
+            },
+            "es": {
+              "title": "Norteamérica se perfila para liderar el mercado de la joyería de platino, mientras la demanda mundial cae un 20 %",
+              "summary": "Se prevé que la demanda mundial de joyería de platino caiga un 20 % hasta los 1,77 millones de onzas este año, frente a la previsión de septiembre, que apuntaba a un descenso del 15 %."
+            }
+          }
+        },
+        {
+          "id": "qyipv4",
+          "title": "The Self-Purchase Sweet Spot Is Broken, Jewelers Say",
+          "url": "https://www.jckonline.com/editorial-article/self-purchase-sweet-spot-broken/",
+          "source": "JCK - Editorial",
+          "published_at": "2026-11-23T21:00:04.000Z",
+          "ingested_at": "2026-11-24T16:02:26.144Z",
+          "snippet": "Mary Margrill, a fine jewelry designer in Austin, Texas, was at the vanguard of the self-purchase phenomenon when she introduced her brand in 2002. The New York City native was living in Greenwich Village, “doing a lot of yoga and Kabbalah studies,” when she designed a necklace called “One World.” It was inspired by the…",
+          "sourceType": "rss",
+          "categoryHint": "Jewellery Industry",
+          "relevance": {
+            "scoreTotal": 0,
+            "recencyScore": 0,
+            "sourceWeight": 0,
+            "keywordBoost": 0,
+            "insightSignalBoost": 0,
+            "penalty": 0,
+            "matchedKeywords": []
+          },
+          "selection": {
+            "funnelVersion": "v2",
+            "tier": "lead",
+            "rank": 5,
+            "clusterId": "c1468",
+            "coverage": 1,
+            "triage": {
+              "type": "analysis",
+              "significance": 3,
+              "adRisk": "low",
+              "reason": "Reports jewellers’ concerns about weakening self-purchase demand, a useful consumer trend."
+            },
+            "judge": {
+              "scores": {
+                "significance": 4,
+                "substance": 5,
+                "insight": 4,
+                "writing": 4,
+                "independence": 5
+              },
+              "quality": 4.35,
+              "why": "Rising gold costs are reshaping self-purchase price points, product design and retail assortments, with implications for holiday merchandising."
+            },
+            "editorWhy": "Original reporting reveals how gold prices are reshaping self-purchase budgets, design and merchandising.",
+            "paywall": "not_paywalled"
+          },
+          "aiSummary": "Mary Margrill introduced her jewellery brand in 2002, becoming an early mover in jewellery bought by customers for themselves.",
+          "translations": {
+            "da": {
+              "title": "Det attraktive marked for selvkøb er brudt sammen, siger juvelerer",
+              "summary": "Mary Margrill lancerede sit smykkebrand i 2002 og var blandt de første til at satse på smykker, som kunderne købte til sig selv."
+            },
+            "es": {
+              "title": "El nicho de la compra de joyas para uno mismo se ha roto, dicen los joyeros",
+              "summary": "Mary Margrill lanzó su marca de joyería en 2002 y fue una de las primeras en apostar por las joyas que los clientes compran para sí mismos."
+            }
+          }
+        },
+        {
+          "id": "zf5yy0",
+          "title": "Movado Group Q3 operating income rises on US growth and earlier shipments",
+          "url": "https://fashionunited.com/news/business/movado-group-q3-operating-income-rises-on-us-growth-and-earlier-shipments/2026112575929",
+          "source": "FashionUnited",
+          "published_at": "2026-11-25T05:17:30.000Z",
+          "ingested_at": "2026-11-25T15:51:15.015Z",
+          "snippet": "Movado Credits: Catherine Rose Boutique, Dallas TX via Facebook\n\nUS watchmaker Movado Group, Inc. has reported a third-quarter operating profit increase as demand across its owned and licensed brands lifted domestic revenue and gross margins. For the three months ended October 31, 2026, net sales rose 6.5 percent year-over-year to 198.3 million dollars, or 6.9 percent on a constant-currency basis, compared with 186.1 million dollars in the prior-year period.",
+          "sourceType": "rss",
+          "categoryHint": "Fashion & Luxury",
+          "relevance": {
+            "scoreTotal": 0,
+            "recencyScore": 0,
+            "sourceWeight": 0,
+            "keywordBoost": 0,
+            "insightSignalBoost": 0,
+            "penalty": 0,
+            "matchedKeywords": []
+          },
+          "selection": {
+            "funnelVersion": "v2",
+            "tier": "more",
+            "rank": 6,
+            "clusterId": "c0112",
+            "coverage": 1,
+            "triage": {
+              "type": "analysis",
+              "significance": 3,
+              "adRisk": "low",
+              "reason": "Movado quarterly results provide relevant watch-industry trading data."
+            },
+            "judge": {
+              "scores": {
+                "significance": 3,
+                "substance": 4,
+                "insight": 3,
+                "writing": 4,
+                "independence": 3
+              },
+              "quality": 3.3,
+              "why": "US growth lifts watchmaker profits, but pulled-forward shipments temper fourth-quarter expectations; Ebel sale will narrow its portfolio."
+            },
+            "editorWhy": "Movado’s results illuminate US watch demand, shipment timing risks and portfolio changes.",
+            "paywall": "not_paywalled"
+          },
+          "aiSummary": "Movado Group’s third-quarter sales rose 6.5% to $198.3 million, with stronger US demand lifting operating profit.",
+          "translations": {
+            "da": {
+              "title": "Movado Groups driftsresultat i 3. kvartal stiger på grund af vækst i USA og tidligere leverancer",
+              "summary": "Movado Groups salg i tredje kvartal steg 6,5 % til 198,3 millioner dollar, og den stærkere efterspørgsel i USA løftede driftsresultatet."
+            },
+            "es": {
+              "title": "Los ingresos operativos de Movado Group aumentan en el tercer trimestre gracias al crecimiento en EE. UU. y a los envíos anticipados",
+              "summary": "Las ventas de Movado Group aumentaron un 6,5 % en el tercer trimestre, hasta los 198,3 millones de dólares, gracias a una mayor demanda en EE. UU., que impulsó el beneficio operativo."
+            }
+          }
+        },
+        {
+          "id": "edfr2j",
+          "title": "Women Are Taking Over the Jewelry Business, but Men Still Take Home More",
+          "url": "https://instoremag.com/women-are-taking-over-the-jewelry-business-but-men-still-take-home-more/",
+          "source": "Instore Magazine",
+          "published_at": "2026-11-25T02:32:27.000Z",
+          "ingested_at": "2026-11-25T15:51:15.015Z",
+          "snippet": "INSTORE’s 2026 Big Survey finds women running the sales floor and making up a majority of younger jewelers, while men dominate the bench and the top income brackets.",
+          "sourceType": "rss",
+          "categoryHint": "Jewellery Industry",
+          "relevance": {
+            "scoreTotal": 0,
+            "recencyScore": 0,
+            "sourceWeight": 0,
+            "keywordBoost": 0,
+            "insightSignalBoost": 0,
+            "penalty": 0,
+            "matchedKeywords": []
+          },
+          "selection": {
+            "funnelVersion": "v2",
+            "tier": "more",
+            "rank": 7,
+            "clusterId": "c0275",
+            "coverage": 1,
+            "triage": {
+              "type": "analysis",
+              "significance": 3,
+              "adRisk": "low",
+              "reason": "Survey data examines gender and compensation patterns in the jewellery workforce."
+            },
+            "judge": {
+              "scores": {
+                "significance": 3,
+                "substance": 4,
+                "insight": 3,
+                "writing": 4,
+                "independence": 5
+              },
+              "quality": 3.6,
+              "why": "Original North American survey highlights gender income disparities and recruitment opportunities as women gain ground in independent jewellery retail."
+            },
+            "editorWhy": "Original survey exposes gender pay disparities and recruitment opportunities in independent jewellery retail.",
+            "paywall": "not_paywalled"
+          },
+          "aiSummary": "Women make up most younger jewellers, while men dominate the highest income brackets in INSTORE’s 2026 Big Survey.",
+          "translations": {
+            "da": {
+              "title": "Kvinder overtager smykkebranchen, men mænd tjener stadig mest",
+              "summary": "Kvinder udgør størstedelen af de yngre guldsmede, mens mænd dominerer de højeste indkomstgrupper i INSTOREs Big Survey 2026."
+            },
+            "es": {
+              "title": "Las mujeres se abren paso en el negocio de la joyería, pero los hombres siguen ganando más",
+              "summary": "Las mujeres representan la mayoría de los joyeros más jóvenes, mientras que los hombres predominan en los tramos de ingresos más altos de la Big Survey 2026 de INSTORE."
+            }
+          }
+        }
+      ]
+    }
+  },
+  "oneSentenceSummary": "Retailers signing up for Meta’s AI shoppers will end up paying Meta to get picked.",
+  "keyThemes": [
+    "Meta Muse",
+    "Shein EU import fees",
+    "Puig Parfums de Marly acquisition",
+    "jewelry luxury spending",
+    "platinum jewelry demand"
+  ],
+  "editorialTake": "M&S is backing purchases through Meta’s AI shopping tool, while Amazon is restricting access for outside assistants. Retailers are choosing which AI services can shop on their sites.\n\nMeta’s UK launch of Muse includes M&S and ASOS. The tool compares products and completes purchases with shoppers’ approval. Shopping tools from OpenAI and Google face barriers at Amazon and other retailers.\n\nFor a jeweller selling through a retailer, a product listing alone does not ensure access through AI. The retailer’s access rules can prevent an assistant from buying a piece that shoppers can purchase directly.",
+  "editorialTakeFormat": "split",
+  "coverImageUrl": "/weekly-images/2026-W48.png",
+  "coverImageAlt": "Weekly cover illustration for 2026-W48"
+}

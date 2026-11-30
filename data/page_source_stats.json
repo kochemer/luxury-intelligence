@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-11-24T20:50:27.281Z",
+  "timestamp": "2026-11-30T18:49:22.203Z",
   "sources": [
     {
       "sourceName": "BoF - News (The News in Brief)",
@@ -21,13 +21,13 @@
       "sourceName": "Jing Daily",
       "pagesFetched": 1,
       "fetchStatus": 200,
-      "itemsMatched": 28,
+      "itemsMatched": 24,
       "articlesExtracted": 0,
       "rejectedNoDate": 0,
       "rejectedInvalidDate": 0,
       "rejectedNoTitle": 0,
       "rejectedNoUrl": 0,
-      "rejectedDuplicate": 28,
+      "rejectedDuplicate": 24,
       "rejectedSelectorMiss": 0,
       "articlesKept": 0,
       "yieldPercentage": 0,
@@ -38,23 +38,23 @@
       "pagesFetched": 1,
       "fetchStatus": 200,
       "itemsMatched": 175,
-      "articlesExtracted": 3,
+      "articlesExtracted": 2,
       "rejectedNoDate": 0,
       "rejectedInvalidDate": 0,
       "rejectedNoTitle": 0,
       "rejectedNoUrl": 0,
-      "rejectedDuplicate": 172,
+      "rejectedDuplicate": 173,
       "rejectedSelectorMiss": 0,
-      "articlesKept": 3,
-      "yieldPercentage": 1.7142857142857144,
+      "articlesKept": 2,
+      "yieldPercentage": 1.1428571428571428,
       "failures": []
     }
   ],
   "summary": {
     "totalPagesFetched": 3,
-    "totalItemsMatched": 203,
-    "totalArticlesExtracted": 3,
-    "totalArticlesKept": 3,
-    "overallYieldPercentage": 1.477832512315271
+    "totalItemsMatched": 199,
+    "totalArticlesExtracted": 2,
+    "totalArticlesKept": 2,
+    "overallYieldPercentage": 1.0050251256281406
   }
 }

@@ -1,0 +1,39 @@
+{
+  "weekLabel": "2026-W48",
+  "homepageTopArticles": [
+    {
+      "title": "Puig acquires 75 percent of Parfums de Marly and Initio for 1.2 billion euros",
+      "topic": "Luxury & Consumer",
+      "source": "FashionUnited",
+      "snippet": "Marc Puig, executive chairman of Puig and third-generation member of the founding family, during the Puig Capital Markets Day on October 28, 2026, in Madrid, Spain. Credits: Puig.\n\nMadrid – Confirming the rumours reported by FashionUnited at the end of October, the Spanish fashion and beauty multinational Puig Group has announced an agreement to acquire 75 percent of the share capital of the French luxury perfume specialist Artessence Group. The company aims to close the transaction at approxima...",
+      "aiSummary": "Puig agreed to buy 75% of Artessence, owner of Parfums de Marly and Initio, for €1.2 billion."
+    },
+    {
+      "title": "Christian Dior board approves Agache merger to simplify Arnault family's control of LVMH",
+      "topic": "Luxury & Consumer",
+      "source": "The Industry.fashion",
+      "snippet": "The deal would fold the Arnault family's holding vehicle into listed Christian Dior, leaving one company with 65.55% of LVMH's voting rights. Shareholders vote on 30 December, and minority holders will be offered cash.",
+      "aiSummary": "Christian Dior’s board approved its merger with Agache, which would leave the combined company holding 65.55% of LVMH’s voting rights."
+    },
+    {
+      "title": "Chow Tai Fook’s sales, profit jump despite market headwinds ",
+      "topic": "Jewellery Industry",
+      "source": "Inside Retail Asia",
+      "snippet": "Management said the group delivered a “resilient performance” during the first half.\nThe post Chow Tai Fook’s sales, profit jump despite market headwinds  appeared first on Inside Retail Asia.",
+      "aiSummary": "Chow Tai Fook’s sales and profit rose in the first half."
+    },
+    {
+      "title": "Flipkart CEO Kalyan Krishnamurthy to step down next week amid IPO uncertainty",
+      "topic": "Ecommerce & Retail Tech",
+      "source": "TechCrunch - Commerce",
+      "snippet": "Flipkart's product and technology chief Balaji Thiagarajan will lead the company alongside its board until a successor is found.",
+      "aiSummary": "Flipkart CEO Kalyan Krishnamurthy will step down next week, with technology chief Balaji Thiagarajan and the board leading until a successor is found."
+    }
+  ],
+  "chosenStory": "Puig acquires 75 percent of Parfums de Marly and Initio for 1.2 billion euros",
+  "model": "gpt-image-2.5-sunburst",
+  "finalPrompt": "Candid documentary photograph, shot on a real camera: A daylight-filled perfume laboratory with an ivory limestone bench beneath a plain cream wall. In the middle of the frame, lower half, a small scratched pale-grey steel safe occupies less than a third of the width. Its slightly open door reveals one unlabelled amber perfume bottle. A brass perfume spray nozzle protrudes from the safe’s top, connected to an ivory fabric squeeze bulb beside it. Unmarked brass door knob, genuine reflections, faint spill on the stone.\n\nCRITICAL CONSTRAINTS (must be strictly avoided):\n- people, person, human, man, woman, child, crowd, hands, fingers, face, faces, body, silhouette, text, letters, numbers, signage, labels, price tags, screens, UI, dashboards, holograms, floating icons, watermarks, unrelated brand logos, cartoon, illustration, CGI, 3D render, anime, video game render, AI look, plastic, waxy skin, over-smooth, over-saturated, HDR glow, glossy studio, perfectly symmetrical, airbrushed, diamond, diamonds, gemstone, gemstones, precious stones, jewelry close-up, jewelry product shot, diamond ring, diamond necklace, diamond earring, jeweled, sparkling gemstone, dramatic spotlight, glowing edges, rim lighting, vignette, cinematic color grade, blurred background, bokeh\n\nThis must look like a genuine photograph taken by a person for a magazine — NOT AI-generated, not CGI, not a 3D render. Natural available light with real shadows and true reflections. Real materials with real texture: dust, wear, fingerprints, slight clutter, small imperfections and natural asymmetry. Slightly imperfect, candid framing. Avoid the AI look — no waxy/plastic surfaces, no over-smoothing, no over-saturation or HDR glow, no glossy studio perfection. Fill the entire frame edge to edge — no black bars, no empty edges.\n\nFraming: the subject of the photo is small and sits in the middle of the frame from left to right and in the lower half from top to bottom, with calm, empty background in the top third and generous space on both sides. Nothing important near the left or right edges or the top of the frame.\n\nDo not include: any people or human body parts; any text, labels, signage, screens, UI, or logos; diamonds or gemstones; CGI lighting, dramatic spotlights, or blurred vignette backgrounds.",
+  "imageSize": "1536x1024",
+  "outputPath": "/weekly-images/2026-W48.png",
+  "generatedAt": "2026-11-30T19:17:48.920Z"
+}

@@ -1,0 +1,21 @@
+{
+  "chosenStory": "Puig acquires 75 percent of Parfums de Marly and Initio for 1.2 billion euros",
+  "whyThisStory": "The €1.2 billion fragrance deal offers a more immediate luxury-world joke than corporate restructuring, resilient sales or an executive departure: perfume expensive enough to dispense directly from a safe.",
+  "concept": "the-safe-is-the-atomizer",
+  "setting": "a niche fragrance house’s perfume laboratory",
+  "primaryHumorDriver": "role reversal",
+  "secondaryEnhancer": "unexpected texture/material combo",
+  "sceneDescription": "Following a €1.2 billion fragrance acquisition, a tabletop safe has been fitted with a perfume atomizer: apparently even a sample must now come straight from the vault. On an ivory limestone laboratory bench, a small pale-grey steel safe has a traditional squeeze bulb attached to its side and a brass spray nozzle on top. Its slightly open door reveals one amber perfume bottle connected to the nozzle. The otherwise ordinary laboratory is empty, with daylight revealing scratches, stone grain and a faint perfume spill.",
+  "finalImagePrompt": "A daylight-filled perfume laboratory with an ivory limestone bench beneath a plain cream wall. In the middle of the frame, lower half, a small scratched pale-grey steel safe occupies less than a third of the width. Its slightly open door reveals one unlabelled amber perfume bottle. A brass perfume spray nozzle protrudes from the safe’s top, connected to an ivory fabric squeeze bulb beside it. Unmarked brass door knob, genuine reflections, faint spill on the stone.",
+  "negativePrompt": [
+    "people, person, human, man, woman, child, crowd, hands, fingers, face, faces, body, silhouette",
+    "text, letters, numbers, signage, labels, price tags",
+    "screens, UI, dashboards, holograms, floating icons",
+    "watermarks, unrelated brand logos",
+    "cartoon, illustration, CGI, 3D render, anime, video game render",
+    "AI look, plastic, waxy skin, over-smooth, over-saturated, HDR glow, glossy studio, perfectly symmetrical, airbrushed",
+    "diamond, diamonds, gemstone, gemstones, precious stones, jewelry close-up, jewelry product shot, diamond ring, diamond necklace, diamond earring, jeweled, sparkling gemstone",
+    "dramatic spotlight, glowing edges, rim lighting, vignette, cinematic color grade, blurred background, bokeh"
+  ],
+  "confidence": 0.66
+}

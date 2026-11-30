@@ -1217,5 +1217,24 @@
     "cached_at": "2026-11-24T21:12:33.768Z",
     "model": "gpt-6-luna",
     "version": "3.2"
+  },
+  "2026-W48:61bd26bdb2fa": {
+    "keyThemes": [
+      "Meta Muse",
+      "Shein EU import fees",
+      "Puig Parfums de Marly acquisition",
+      "jewelry luxury spending",
+      "platinum jewelry demand"
+    ],
+    "oneSentenceSummary": "Retailers signing up for Meta’s AI shoppers will end up paying Meta to get picked.",
+    "summaryCandidates": [
+      "Retailers signing up for Meta’s AI shoppers will end up paying Meta to get picked.",
+      "US shoppers spent $13.1 billion online on Black Friday. Shein’s European slump shows how fast import fees kill a bargain.",
+      "Chow Tai Fook’s rising sales and profit prove the wider luxury slump is a poor excuse for selling less jewellery.",
+      "Puig’s perfume deal and the Arnault family’s LVMH shuffle are making luxury’s bosses harder to challenge."
+    ],
+    "cached_at": "2026-11-30T19:11:05.931Z",
+    "model": "gpt-6-luna",
+    "version": "3.2"
   }
 }
