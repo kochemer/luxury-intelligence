@@ -38,7 +38,19 @@ Owner approved the 2026-10-09 switches after the measurements below.
 - **`gpt-6.1-sol` rejects `reasoning_effort: none`** (400), so the judge and editor
   use `low` (`getReasoningFor('rank') ?? 'low'`). Luna accepts `none`.
 - Overrides: `SELECTION_TRIAGE_MODEL`, `SELECTION_JUDGE_MODEL`, `SELECTION_EDITOR_MODEL`.
-  Measured token usage of the first full run is recorded in the spec's Cost section.
+- **Measured cost (W46-W48, `tokenUsage` in `data/weeks/<week>/selection-report.json`).**
+  Per week: triage ~56 calls, 280-340k in / 80-95k out on Luna (~8¢); judge 100
+  calls, ~195k in / ~7.7k out on Sol; editor 4 calls, ~12k in / ~1.7k out (~4¢);
+  embeddings ~110k (<1¢). The judge is the big one: ~48¢ at list price, less in
+  practice because about 1,050 tokens of each call (the ~4,700-char system prompt)
+  are served from OpenAI's automatic prompt cache after the first call per
+  category (checked 2026-12-01: 1,047 of 1,100 input tokens cached on the 2nd
+  and 3rd calls). The spec's "cents" estimate was wrong; with the funnel the
+  weekly OpenAI bill went past $1 (W47).
+- **Rejected 2026-12-01: capping the judge's article text.** Fetched texts
+  average ~750 words (max ~2,000). An 800-word cap removes ~12k words of ~195k
+  input tokens a week, about 3¢, and hides the later paragraphs that substance
+  and insight are scored on. Not worth it.
 
 ## Retirement 2027-01 (OpenAI notices of 2026-10-01 and 2026-10-14)
 

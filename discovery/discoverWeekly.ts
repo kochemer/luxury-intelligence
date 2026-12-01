@@ -11,6 +11,7 @@ import { generateSearchQueries } from './queryDirector';
 import { searchWithTavily } from './searchProvider';
 import { fetchAndExtractArticles } from './fetchExtract';
 import { selectTopArticles } from './selectTop';
+import { setLlmStep } from '../lib/llm/usageLedger';
 import { mergeDiscoveryArticles } from './mergeArticles';
 
 const __filename = fileURLToPath(import.meta.url);
@@ -57,6 +58,7 @@ export async function discoverWeekly(options: DiscoverWeeklyOptions): Promise<{ 
   const discoveryDir = path.join(weekDir, 'discovery');
 
   // Step 1: Generate search queries
+  setLlmStep('discovery:queries');
   const queries = await generateSearchQueries(weekLabel, discoveryDir, {
     regenDelta,
     noDelta,
@@ -79,6 +81,7 @@ export async function discoverWeekly(options: DiscoverWeeklyOptions): Promise<{ 
   );
 
   // Step 4: Select top articles
+  setLlmStep('discovery:rank');
   const { selected } = await selectTopArticles(extracted, selectTop, weekLabel, discoveryDir);
 
   // Step 5: Merge into main articles.json

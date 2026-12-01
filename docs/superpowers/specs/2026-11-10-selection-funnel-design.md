@@ -216,5 +216,5 @@ Run on W43–W45.
 
 Triage ~2,100 articles ≈ 55 calls, ~0.4 M input / 0.1 M output tokens on Luna.
 Judge ~100 calls × ~4 k tokens ≈ 0.4 M input on Sol. Editor 4 calls. Embeddings
-~0.15 M tokens. Measure actual usage on the first run and record it in
-`docs/pipeline-decisions.md`.
+~0.15 M tokens. Measured W46-W48: judge ~0.2 M input, triage ~0.3 M input / 0.09 M
+output; details and cost in `docs/pipeline-decisions.md` (Selection funnel v2 model choices).

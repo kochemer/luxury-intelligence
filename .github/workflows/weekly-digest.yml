@@ -103,6 +103,22 @@ jobs:
       - name: Merge daily ingestion buffer
         run: npx tsx scripts/mergeIngestBuffer.ts
 
+      # Selection funnel caches (triage, judge, full text) are gitignored, so
+      # until 2026-12-01 a re-run after a failed build paid for the whole
+      # funnel again (2026-11-23 ran out of credits mid-judge; the
+      # 11-24 re-run re-triaged all ~2,200 articles). Saved even on failure
+      # (step after build). Entries are keyed by week, prompt version and
+      # model, so a restored cache never serves stale judgements.
+      - name: Restore selection funnel caches
+        uses: actions/cache/restore@v4
+        with:
+          path: |
+            data/cache/selection_triage.json
+            data/cache/selection_judge.json
+            data/cache/selection-fulltext
+          key: selection-cache-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: selection-cache-
+
       - name: Build weekly digest
         id: build
         env:
@@ -117,6 +133,22 @@ jobs:
         # --skipMarkets: the Markets pages are rebuilt by weekly-markets.yml,
         # the last job of this workflow, not inside the digest step.
         run: npm run digest:weekly -- --skipMarkets
+
+      # Full-text files are per article and never pruned by the code; drop
+      # ones older than three weeks so the Actions cache doesn't grow forever.
+      - name: Prune selection full-text cache
+        if: always() && steps.build.outcome != 'skipped'
+        run: find data/cache/selection-fulltext -type f -mtime +21 -delete 2>/dev/null || true
+
+      - name: Save selection funnel caches
+        if: always() && steps.build.outcome != 'skipped'
+        uses: actions/cache/save@v4
+        with:
+          path: |
+            data/cache/selection_triage.json
+            data/cache/selection_judge.json
+            data/cache/selection-fulltext
+          key: selection-cache-${{ github.run_id }}-${{ github.run_attempt }}
 
       # Commit only when the "Build weekly digest" step SUCCEEDED. That step is
       # the gate: it now exits 1 not just on a missing digest but also when the

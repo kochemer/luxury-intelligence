@@ -22,6 +22,7 @@ import { buildWeeklyEmailDigest } from '../email/buildWeeklyEmailDigest';
 import { buildWeeklyPodcast } from '../podcast/buildWeeklyPodcast';
 import { regenerateCover } from '../digest/regenerateCover';
 import { printModelRouting } from '../lib/llm/models';
+import { setLlmStep, setLlmWeek } from '../lib/llm/usageLedger';
 import { buildMarkets } from '../markets/buildMarkets';
 import { pingIndexNowForWeek } from '../lib/utils/indexNow';
 
@@ -320,6 +321,7 @@ export async function runWeeklyPipeline(options: RunWeeklyPipelineOptions = {}):
   if (!options.skipRss) {
     const step = await runStep('rss', async () => {
       console.log(`[Pipeline] Step 1/8: RSS Ingestion...`);
+      setLlmStep('rss');
       return await runRssIngestion();
     });
     steps.push({
@@ -343,6 +345,7 @@ export async function runWeeklyPipeline(options: RunWeeklyPipelineOptions = {}):
   if (!options.skipPages) {
     const step = await runStep('pages', async () => {
       console.log(`[Pipeline] Step 2/8: Page Ingestion...`);
+      setLlmStep('pages');
       return await runPageIngestion();
     });
     steps.push({
@@ -371,6 +374,7 @@ export async function runWeeklyPipeline(options: RunWeeklyPipelineOptions = {}):
   if (!options.skipDiscovery) {
     const step = await runStep('discovery', async () => {
       console.log(`[Pipeline] Step 3/8: Discovery (${ingestionWeek})...`);
+      setLlmStep('discovery');
       return await discoverWeekly({ weekLabel: ingestionWeek });
     });
     steps.push({
@@ -394,6 +398,7 @@ export async function runWeeklyPipeline(options: RunWeeklyPipelineOptions = {}):
   if (!options.skipClassification) {
     const step = await runStep('classification', async () => {
       console.log(`[Pipeline] Step 4/8: Classification (${digestWeek})...`);
+      setLlmStep('classification');
       const { DateTime } = await import('luxon');
       const weekMatch = digestWeek.match(/^(\d{4})-W(\d{1,2})$/);
       if (!weekMatch) {
@@ -431,6 +436,7 @@ export async function runWeeklyPipeline(options: RunWeeklyPipelineOptions = {}):
   if (!options.skipDigest) {
     const step = await runStep('digest', async () => {
       console.log(`[Pipeline] Step 5/8: Digest build (${digestWeek})...`);
+      setLlmStep('digest');
       return await buildAndSaveWeeklyDigest(digestWeek);
     });
     steps.push({
@@ -515,6 +521,7 @@ export async function runWeeklyPipeline(options: RunWeeklyPipelineOptions = {}):
   if (!options.skipEmail) {
     const step = await runStep('email', async () => {
       console.log(`[Pipeline] Step 6/8: Email digest (${digestWeek})...`);
+      setLlmStep('email');
       return await buildWeeklyEmailDigest(digestWeek);
     });
     steps.push({
@@ -538,6 +545,7 @@ export async function runWeeklyPipeline(options: RunWeeklyPipelineOptions = {}):
   if (!options.skipPodcast) {
     const step = await runStep('podcast', async () => {
       console.log(`[Pipeline] Step 7/8: Podcast (${digestWeek})...`);
+      setLlmStep('podcast');
       return await buildWeeklyPodcast(digestWeek);
     });
     steps.push({
@@ -561,6 +569,7 @@ export async function runWeeklyPipeline(options: RunWeeklyPipelineOptions = {}):
   if (!options.skipCover) {
     const step = await runStep('cover', async () => {
       console.log(`[Pipeline] Step 8/8: Cover (${digestWeek})...`);
+      setLlmStep('cover');
       return await regenerateCover(digestWeek);
     });
     steps.push({
@@ -585,6 +594,7 @@ export async function runWeeklyPipeline(options: RunWeeklyPipelineOptions = {}):
   if (!options.skipMarkets) {
     const step = await runStep('markets', async () => {
       console.log(`[Pipeline] Step 9/9: Markets pages (${digestWeek})...`);
+      setLlmStep('markets');
       return await buildMarkets();
     });
     steps.push({

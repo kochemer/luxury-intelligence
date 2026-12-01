@@ -334,6 +334,7 @@ The podcast link is the MP3 itself, with a "Follow on Spotify" link under it (si
   - `extracted/{hash}.json`: Extracted article content
   - `selected-top20.json`: Final selected articles
 - **`selection-report.json`**: v2 selection funnel report (counts, per-category shortlist rows, picks, usage; no article text)
+- **`llm-usage.json`**: OpenAI tokens and list-price estimate per pipeline step and model, one entry per run (`lib/llm/usageLedger.ts`; steps are set with `setLlmStep` in `pipeline/runWeeklyPipeline.ts`, `discovery/discoverWeekly.ts` and `digest/buildWeeklyDigest.ts`). The same table is printed as `[LLM usage]` at the end of every run, failed ones included
 - **`email-digest.json`**: Email digest format
 - **`podcast-script.txt`**: Podcast script text
 - **`podcast.json`**: Podcast metadata
@@ -347,7 +348,7 @@ The podcast link is the MP3 itself, with a "Follow on Spotify" link under it (si
 All caches are centralized in `data/cache/` (managed by `lib/utils/cachePaths.ts`):
 
 - **`rerank.json`**: legacy LLM reranking results (keyed by week+category+fingerprint)
-- **`selection_triage.json`**, **`selection_judge.json`**: v2 funnel triage/judge results per week and URL (keyed by prompt version + model; last 8 weeks)
+- **`selection_triage.json`**, **`selection_judge.json`**: v2 funnel triage/judge results per week and URL (keyed by prompt version + model; last 8 weeks). Gitignored with `selection-fulltext/`; CI keeps all three in the Actions cache so re-runs reuse them (`docs/operations.md`)
 - **`intro.json`**: Weekly intro text cache
 - **`themes.json`**: Weekly themes cache
 - **`scene_director.json`**: Cover image scene descriptions cache

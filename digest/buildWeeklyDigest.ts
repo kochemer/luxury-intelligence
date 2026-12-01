@@ -6,6 +6,7 @@ import { getWeekRangeCET } from '../lib/utils/weekCET';
 import { classifyTopic } from '../classification/classifyTopics';
 import { rerankArticles } from './rerankArticles';
 import { runSelectionFunnel } from '../selection/runFunnel';
+import { setLlmStep } from '../lib/llm/usageLedger';
 import type { Article, ArticleWithRelevance, RelevanceScore, Topic, WeeklyDigest } from '../lib/types';
 
 // Re-export WeeklyDigest for backward compatibility
@@ -521,6 +522,7 @@ export async function buildWeeklyDigest(weekLabel: string): Promise<WeeklyDigest
       // Pool: in-week articles, URL dedupe then exact-title dedupe. Includes articles the
       // keyword classifier rejects: triage assigns the category, the classifier is only a hint.
       const pool = buildSelectionPool(eligibleArticles);
+      setLlmStep('digest:selection');
       const { output, totalsByTopic } = await runSelectionFunnel(weekLabel, pool);
       totals = {
         total: eligibleArticles.length,
@@ -641,6 +643,7 @@ export async function buildAndSaveWeeklyDigest(
 
   // Generate AI summaries for all top articles
   console.log(`[Build Weekly Digest] Generating AI summaries for articles...`);
+  setLlmStep('digest:summaries');
   const summaryStats = await generateSummariesForDigest(digest);
   console.log(`[Build Weekly Digest] Summary generation complete - Succeeded: ${summaryStats.succeeded}, Skipped: ${summaryStats.skipped}, Failed: ${summaryStats.failed}`);
 
@@ -652,6 +655,7 @@ export async function buildAndSaveWeeklyDigest(
     ...digest.topics.Luxury_and_Consumer.top,
     ...digest.topics.Jewellery_Industry.top,
   ];
+  setLlmStep('digest:translations');
   const { translations, stats: translateStats } = await translateDigestArticles(allTopArticles);
 
   // Attach translations to each article in the digest
@@ -691,6 +695,7 @@ export async function buildAndSaveWeeklyDigest(
   // reported ok. The content-quality gate now fails on a missing insight.
   console.log(`[Build Weekly Digest] Generating weekly insight + key themes...`);
   const { generateThemesForDigest } = await import('./generateThemes');
+  setLlmStep('digest:themes');
   let themesResult = await generateThemesForDigest(digest);
   if (!themesResult?.oneSentenceSummary || themesResult.keyThemes.length === 0) {
     console.warn(`[Build Weekly Digest] ⚠ Insight/themes incomplete on first attempt — retrying (cache bypassed)...`);
@@ -715,6 +720,7 @@ export async function buildAndSaveWeeklyDigest(
   // Skipped automatically if editorialTakeOverride is set in the existing digest JSON.
   console.log(`[Build Weekly Digest] Generating The Week in Context...`);
   const { generateEditorialTakeForDigest } = await import('./generateEditorialTake');
+  setLlmStep('digest:take');
   const editorialResult = await generateEditorialTakeForDigest(digest);
   if (editorialResult) {
     (digest as any).editorialTake = editorialResult.editorialTake;

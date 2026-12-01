@@ -17,7 +17,7 @@ Facts are as of 2026-10-05 unless dated otherwise.
 
 | Workflow | Schedule (UTC) | What it does |
 |---|---|---|
-| `weekly-digest.yml` | Mon 06:00 | Gate job skips a scheduled run if last week's digest is already committed (no double email). Restores + merges the daily ingestion buffer, then `digest:weekly -- --skipMarkets`, commits `data/weeks/*/*.{json,txt}` + digest JSON. Then calls `weekly-short.yml`, then a `send-email` job emails subscribers from `main`. The email waits for the Short (at most its 45-min timeout) but goes out even if the Short fails. A `social` job calls `weekly-social.yml` after the Short (runs if the digest built). Last, a `markets` job calls `weekly-markets.yml` (runs if the digest built, even if the Short or email failed) |
+| `weekly-digest.yml` | Mon 06:00 | Gate job skips a scheduled run if last week's digest is already committed (no double email). Restores + merges the daily ingestion buffer and restores the selection funnel caches, then `digest:weekly -- --skipMarkets`, saves the funnel caches (also on failure), commits `data/weeks/*/*.{json,txt}` + digest JSON. Then calls `weekly-short.yml`, then a `send-email` job emails subscribers from `main`. The email waits for the Short (at most its 45-min timeout) but goes out even if the Short fails. A `social` job calls `weekly-social.yml` after the Short (runs if the digest built). Last, a `markets` job calls `weekly-markets.yml` (runs if the digest built, even if the Short or email failed) |
 | `weekly-social.yml` | Called by `weekly-digest.yml` after the Short; manual (`week`, `force`, `publish`) | `npm run social:build` writes `data/weeks/<week>/social.json` (keeps an existing plan unless `force`), commits only that file (no deploy: `scripts/vercel-ignore-build.sh` skips it), then `social:publish` sends Monday's posts to Buffer. Emails the owner (`SEO_ALERT_EMAIL`) about dropped posts. Concurrency group `weekly-social` |
 | `social-publish.yml` | Mon–Fri 05:30; manual (`mode`: live / dry-run / draft) | `npm run social:publish`: sends that day's posts to Buffer at their planned times (one day at a time: Buffer's free plan holds 1 X thread and 10 posts per channel). Idempotent: skips posts Buffer already has. Emails the owner about failed/dropped posts and 7/3/1 days before `BUFFER_KEY_EXPIRES`. Fails red when a post failed. Concurrency group `weekly-social` |
 | `weekly-markets.yml` | Called by `weekly-digest.yml` as its last job; manual (`workflow_dispatch`) | Runs `npm run markets:build` on Node 22 (yahoo-finance2 needs >= 22) with `OPENAI_API_KEY`, then commits only `data/markets/` as `Markets pages: <week>` and pushes, so Vercel redeploys the `/markets` pages. No `[skip ci]` on purpose. Skips the commit when nothing changed. Failure makes this job red and nothing else. Concurrency group `weekly-markets` |
@@ -146,6 +146,19 @@ route table; check the table after touching a layout or a public page):
   (unused 7 days) or a daily run fails, the Monday build still runs its own RSS
   step; WordPress feeds with `paginate` backfill the week, others lose the gap.
   `scripts/mergeIngestBuffer.ts` only ever adds articles, never removes.
+- The selection funnel caches (`data/cache/selection_triage.json`,
+  `selection_judge.json`, `selection-fulltext/`) are gitignored and live in the
+  Actions cache (key `selection-cache-*`), saved after the build step even when
+  it fails. A re-run of the same week reuses paid triage and judge results.
+  Eviction (unused 7 days) only means the next run pays for them again.
+- Every `digest:weekly` run prints an `[LLM usage]` table at exit (OpenAI
+  tokens per pipeline step and model, cached and reasoning tokens, list-price
+  estimate) and writes `data/weeks/<week>/llm-usage.json` (committed with the
+  week on success; a failed run's spend is only in its log). Built by
+  `lib/llm/usageLedger.ts`, which wraps `fetch`, so
+  `scripts/runWeeklyPipeline.ts` must import `lib/llm/installUsageLedger.ts` first.
+  Not captured: the Realtime voice (WebSocket) and the separate Short, social and
+  markets jobs.
 - The workflow's "Check for changes" guard needs `git status --porcelain -uall`.
   Without `-uall`, a new untracked week directory collapses to one line and
   fails the file-level allow-list (W38 incident, fixed in `bbd57d4`).

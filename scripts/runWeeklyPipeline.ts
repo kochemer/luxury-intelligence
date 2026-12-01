@@ -2,6 +2,8 @@
  * CLI wrapper for weekly pipeline orchestrator
  */
 
+// Must stay the first import: wraps fetch before any OpenAI client is constructed.
+import '../lib/llm/installUsageLedger';
 import { loadEnv } from '../lib/env';
 import { runWeeklyPipeline, type RunWeeklyPipelineOptions } from '../pipeline/runWeeklyPipeline';
 import { validateWeekLabel } from '../lib/utils/getCurrentDigestWeek';
