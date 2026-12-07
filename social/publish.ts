@@ -22,11 +22,18 @@ export interface PublishOutcome {
   result: 'sent' | 'draft' | 'already-scheduled' | 'would-send' | 'dropped' | 'failed';
   detail?: string;
   dueAtISO?: string;
+  /** Sent on a later day than planned (the run came in after the evening cutoff). */
+  movedToNextDay?: boolean;
 }
 
 /** A post scheduled for a time already past goes out this many minutes from now. */
 const LATE_DELAY_MIN = 5;
-/** After this local hour, a missed post is skipped rather than sent late. */
+/**
+ * After this local hour, a missed post goes out at its slot time the next day
+ * rather than in the evening. GitHub starts the Monday 06:00 UTC cron hours
+ * late (18:46 and 18:50 UTC on 30 Nov and 7 Dec 2026), so the Monday posts are
+ * often reached after this hour. Until 7 Dec they were then dropped.
+ */
 const LATEST_LOCAL_HOUR = 20;
 
 const URL_RE = /https?:\/\/[^\s)]+/g;
@@ -39,13 +46,24 @@ export function postsDueOn(plan: SocialPlan, date: string): SocialPost[] {
   return plan.posts.filter((p) => localDate(p.dueAtISO) === date);
 }
 
-/** When to schedule: the planned time, or a few minutes from now if that has passed. */
-export function sendTime(post: SocialPost, now: Date): string | null {
+/**
+ * When to schedule: the planned time; a few minutes from now if that has
+ * passed; or, in the evening, the same slot time the next day.
+ */
+export function sendTime(post: SocialPost, now: Date): string {
   const planned = DateTime.fromISO(post.dueAtISO, { zone: 'utc' });
   const soonest = DateTime.fromJSDate(now).toUTC().plus({ minutes: 2 });
   if (planned > soonest) return planned.toISO()!;
-  if (DateTime.fromJSDate(now).setZone(SOCIAL_TZ).hour >= LATEST_LOCAL_HOUR) return null;
-  return DateTime.fromJSDate(now).toUTC().plus({ minutes: LATE_DELAY_MIN }).startOf('minute').toISO()!;
+  const local = DateTime.fromJSDate(now).setZone(SOCIAL_TZ);
+  if (local.hour < LATEST_LOCAL_HOUR) {
+    return DateTime.fromJSDate(now).toUTC().plus({ minutes: LATE_DELAY_MIN }).startOf('minute').toISO()!;
+  }
+  const slot = planned.setZone(SOCIAL_TZ);
+  return local
+    .plus({ days: 1 })
+    .set({ hour: slot.hour, minute: slot.minute, second: 0, millisecond: 0 })
+    .toUTC()
+    .toISO()!;
 }
 
 export async function publishDay(args: {
@@ -68,10 +86,8 @@ export async function publishDay(args: {
     }
     try {
       const when = sendTime(post, now);
-      if (!when) {
-        outcomes.push({ slot: post.slot, result: 'failed', detail: `missed its ${post.localTime} slot and it is too late in the day to send` });
-        continue;
-      }
+      const sendDate = localDate(when);
+      const movedToNextDay = sendDate !== date;
 
       const urls = [...new Set([...post.parts.join('\n').matchAll(URL_RE)].map((m) => m[0]))];
       if (post.image) urls.push(post.image.url);
@@ -82,8 +98,10 @@ export async function publishDay(args: {
         continue;
       }
 
+      // From the planned day through the send day, so a post moved to the
+      // next day is still found by a re-run.
       const dayStart = DateTime.fromISO(date, { zone: SOCIAL_TZ }).startOf('day').toUTC().toISO()!;
-      const dayEnd = DateTime.fromISO(date, { zone: SOCIAL_TZ }).endOf('day').toUTC().toISO()!;
+      const dayEnd = DateTime.fromISO(sendDate, { zone: SOCIAL_TZ }).endOf('day').toUTC().toISO()!;
       const existing = await scheduler.findPosts(post.channel, dayStart, dayEnd);
       if (existing.some((e) => normalise(e.text) === normalise(post.parts[0]))) {
         outcomes.push({ slot: post.slot, result: 'already-scheduled' });
@@ -91,7 +109,7 @@ export async function publishDay(args: {
       }
 
       if (mode === 'dry-run') {
-        outcomes.push({ slot: post.slot, result: 'would-send', dueAtISO: when });
+        outcomes.push({ slot: post.slot, result: 'would-send', dueAtISO: when, movedToNextDay });
         continue;
       }
       const { id } = await scheduler.createPost({
@@ -102,7 +120,7 @@ export async function publishDay(args: {
         asDraft: mode === 'draft',
       });
       log(`  ${post.slot}: ${mode === 'draft' ? 'saved as draft' : 'scheduled'} for ${when} (Buffer ${id})`);
-      outcomes.push({ slot: post.slot, result: mode === 'draft' ? 'draft' : 'sent', dueAtISO: when, detail: id });
+      outcomes.push({ slot: post.slot, result: mode === 'draft' ? 'draft' : 'sent', dueAtISO: when, detail: id, movedToNextDay });
     } catch (err) {
       if (err instanceof BufferAuthError) throw err;
       outcomes.push({ slot: post.slot, result: 'failed', detail: (err as Error).message });

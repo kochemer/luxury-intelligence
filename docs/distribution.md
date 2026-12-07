@@ -127,8 +127,11 @@ Content plan and automation design: `docs/superpowers/specs/2026-10-14-social-co
 3. `social:publish` sends **only today's** posts to Buffer at their planned time
    (Monday right after the build, Tue–Fri from `social-publish.yml` at 05:30
    UTC). It first checks every link answers, and skips posts Buffer already has
-   (safe re-runs). A post whose slot has passed goes out 5 minutes later, but
-   not after 20:00.
+   (safe re-runs). A post whose slot has passed goes out 5 minutes later; after
+   20:00 Copenhagen it goes out at its slot time the next day instead (the
+   owner is emailed). Until 2026-12-07 such a post was dropped and the job
+   failed: GitHub started the Monday 06:00 UTC cron at 18:46 and 18:50 UTC on
+   30 Nov and 7 Dec, so the W48 and W49 Monday posts never went out.
 4. Posts are marked AI-assisted in Buffer, and on X with Buffer's
    `isAiGenerated` flag (PRODUCT.md: honest about automation).
 

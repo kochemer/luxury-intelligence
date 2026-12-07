@@ -204,11 +204,32 @@ test('dropped posts and broken links are reported, never sent', async () => {
   assert.equal(created.length, 0);
 });
 
-test('a late run sends a few minutes from now, but not in the evening', () => {
+test('a late run sends a few minutes from now, or at the slot time the next day in the evening', () => {
   const p = post({});
   assert.equal(sendTime(p, new Date('2026-10-13T13:00:00Z')), '2026-10-13T13:05:00.000Z');
-  assert.equal(sendTime(p, new Date('2026-10-13T19:00:00Z')), null); // 21:00 Copenhagen
+  assert.equal(sendTime(p, new Date('2026-10-13T19:00:00Z')), '2026-10-14T10:00:00.000Z'); // 21:00 Copenhagen → Wed 12:00
   assert.equal(sendTime(p, new Date('2026-10-13T06:00:00Z')), '2026-10-13T10:00:00.000Z');
+  // Winter time, as on Mon 7 Dec 2026: LinkedIn 10:00 CET reached at 20:30 CET → Tue 10:00 CET.
+  const mon = post({ slot: 'linkedin-issue', channel: 'linkedin', day: 'mon', localTime: '10:00', dueAtISO: '2026-12-07T09:00:00.000Z' });
+  assert.equal(sendTime(mon, new Date('2026-12-07T19:30:00Z')), '2026-12-08T09:00:00.000Z');
+});
+
+test('an evening run moves the post to the next day and a re-run still finds it', async () => {
+  const late = new Date('2026-10-13T19:00:00Z'); // 21:00 Copenhagen
+  const { s, created } = fakeScheduler();
+  const out = await publishDay({ plan: planOf(post({})), date: '2026-10-13', now: late, scheduler: s, checkUrl: ok, mode: 'live' });
+  assert.deepEqual([out[0].result, out[0].movedToNextDay], ['sent', true]);
+  assert.equal(created[0].dueAtISO, '2026-10-14T10:00:00.000Z');
+
+  let window: [string, string] | undefined;
+  const again: Scheduler = {
+    async findPosts(_c, start, end) { window = [start, end]; return [{ id: 'b1', text: 'Story text', dueAt: '2026-10-14T10:00:00Z', status: 'scheduled' }]; },
+    async createPost() { throw new Error('must not post twice'); },
+    async deletePost() {},
+  };
+  const rerun = await publishDay({ plan: planOf(post({})), date: '2026-10-13', now: late, scheduler: again, checkUrl: ok, mode: 'live' });
+  assert.equal(rerun[0].result, 'already-scheduled');
+  assert.deepEqual(window, ['2026-10-12T22:00:00.000Z', '2026-10-14T21:59:59.999Z']);
 });
 
 test('the key-expiry warning fires 7, 3 and 1 days ahead and after expiry', () => {

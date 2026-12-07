@@ -94,10 +94,11 @@ async function main() {
   for (const o of outcomes) {
     console.log(`  ${o.slot.padEnd(15)} ${o.result}${o.dueAtISO ? ` @ ${o.dueAtISO}` : ''}${o.detail && o.result !== 'sent' ? `: ${o.detail}` : ''}`);
     if (o.result === 'failed' || o.result === 'dropped') alerts.push(`${o.slot}: ${o.result}. ${o.detail ?? ''}`);
+    if (o.movedToNextDay && o.result === 'sent') alerts.push(`${o.slot}: the run came in too late in the evening, so it is scheduled for ${o.dueAtISO} instead.`);
   }
 
   if (alerts.length && mode === 'live') {
-    await notifyOwner(`Social posts: ${alerts.length} not sent on ${date}`, alerts);
+    await notifyOwner(`Social posts: ${alerts.length} not sent as planned on ${date}`, alerts);
   }
   if (outcomes.some((o) => o.result === 'failed')) process.exitCode = 1;
 }
