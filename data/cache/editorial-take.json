@@ -301,5 +301,12 @@
     "cached_at": "2026-11-30T19:11:32.989Z",
     "model": "gpt-6.1-sol",
     "version": "4.0"
+  },
+  "2026-W49:bb9412235ba1": {
+    "editorialTake": "Kering plans to double its jewellery business by 2030. Does current demand support that expansion?\n\nJewellery sales rose 5% in November after a flat October. Higher spending per purchase offset fewer pieces sold. Kering’s targets include €1 billion in sales for Boucheron and tripling Gucci jewellery sales.\n\nSignet reported weaker bridal sales and store traffic in its third quarter. Economic pressures weighed on its customers. The broader sales increase gives bridal jewellers no clear measure of demand for their own products.",
+    "format": "open-question",
+    "cached_at": "2026-12-07T19:16:18.955Z",
+    "model": "gpt-6.1-sol",
+    "version": "4.0"
   }
 }

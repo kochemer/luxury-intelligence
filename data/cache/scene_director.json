@@ -1149,5 +1149,32 @@
     "version": "v9",
     "cached_at": "2026-11-30T19:17:12.389Z",
     "variant": "safe"
+  },
+  "9d22a4f8454cded290107deda6969cdc12655934485f8d6480b00089db27aafd": {
+    "output": {
+      "chosenStory": "Vinted in talks to raise funding at €16 billion valuation",
+      "whyThisStory": "A secondhand handbag being physically pumped up turns Vinted’s doubled valuation into an immediately legible joke staged entirely inside luxury resale.",
+      "concept": "pumping-up-the-resale-value",
+      "setting": "an appointment-only luxury resale salon",
+      "primaryHumorDriver": "literal metaphor",
+      "secondaryEnhancer": "implied motion or \"just happened\" moment",
+      "sceneDescription": "A luxury resale salon appears to be increasing a used handbag’s value by inflating it with a pump, riffing on Vinted’s valuation doubling since April. On a pale limestone presentation plinth, one gently scuffed cognac leather handbag has swollen into a ludicrously round, taut shape, its short handles stranded on top. A small, plain brass hand pump stands beside it, its hose visibly connected through the nearly closed zipper. Everything else is sober and expensive: chalky plaster, pale oak flooring, quiet daylight. The register is documentary-candid; the joke is the conspicuously practical equipment for pumping up a secondhand asset.",
+      "finalImagePrompt": "An appointment-only luxury resale salon with pale plaster walls, oak flooring and soft window daylight. In the middle of the frame, lower half, a small limestone plinth holds a scuffed cognac leather handbag inflated almost spherical, its short handles perched on top. Beside it stands a plain brass hand pump, hose connected through the nearly closed zipper. The pair occupies less than a third of the image width. Blank wall above. Real leather creases, scratches, natural shadows. No writing.",
+      "negativePrompt": [
+        "people, person, human, man, woman, child, crowd, hands, fingers, face, faces, body, silhouette",
+        "text, letters, numbers, signage, labels, price tags",
+        "screens, UI, dashboards, holograms, floating icons",
+        "watermarks, unrelated brand logos",
+        "cartoon, illustration, CGI, 3D render, anime, video game render",
+        "AI look, plastic, waxy skin, over-smooth, over-saturated, HDR glow, glossy studio, perfectly symmetrical, airbrushed",
+        "diamond, diamonds, gemstone, gemstones, precious stones, jewelry close-up, jewelry product shot, diamond ring, diamond necklace, diamond earring, jeweled, sparkling gemstone",
+        "dramatic spotlight, glowing edges, rim lighting, vignette, cinematic color grade, blurred background, bokeh",
+        "vehicles, warehouses, cardboard boxes, piles of handbags, extra pumps, balloon strings, rubber balloon"
+      ],
+      "confidence": 0.69
+    },
+    "version": "v9",
+    "cached_at": "2026-12-07T19:22:22.854Z",
+    "variant": "safe"
   }
 }

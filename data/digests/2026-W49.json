@@ -1,0 +1,1635 @@
+{
+  "weekLabel": "2026-W49",
+  "tz": "Europe/Copenhagen",
+  "startISO": "2026-11-29T23:00:00.000Z",
+  "endISO": "2026-12-06T22:59:59.999Z",
+  "builtAtISO": "2026-12-07T20:14:05.111+01:00",
+  "builtAtLocal": "2026-12-07 20:14:05",
+  "totals": {
+    "total": 2108,
+    "byTopic": {
+      "AIStrategy": 359,
+      "EcommerceRetail": 190,
+      "LuxuryConsumer": 660,
+      "Jewellery": 280
+    }
+  },
+  "topics": {
+    "AI_and_Strategy": {
+      "total": 359,
+      "top": [
+        {
+          "id": "x87g7k",
+          "title": "OpenAI and Anthropic say they are speeding up efforts to prevent cryptography attacks",
+          "url": "https://www.cnbc.com/2026/12/06/openai-anthropic-accelerating-efforts-to-prevent-cryptography-attacks.html",
+          "source": "CNBC Technology",
+          "published_at": "2026-12-06T10:24:14.000Z",
+          "ingested_at": "2026-12-06T14:34:19.519Z",
+          "snippet": "They said their researchers separately found weaknesses in some of the cryptography that protects the internet while testing unreleased AI models.",
+          "sourceType": "rss",
+          "relevance": {
+            "scoreTotal": 0,
+            "recencyScore": 0,
+            "sourceWeight": 0,
+            "keywordBoost": 0,
+            "insightSignalBoost": 0,
+            "penalty": 0,
+            "matchedKeywords": []
+          },
+          "selection": {
+            "funnelVersion": "v2",
+            "tier": "lead",
+            "rank": 1,
+            "clusterId": "c1177",
+            "coverage": 1,
+            "triage": {
+              "type": "hard_news",
+              "significance": 4,
+              "adRisk": "low",
+              "reason": "OpenAI and Anthropic are accelerating cryptography protections after model testing exposed weaknesses."
+            },
+            "judge": {
+              "scores": {
+                "significance": 5,
+                "substance": 4,
+                "insight": 3,
+                "writing": 4,
+                "independence": 4
+              },
+              "quality": 4.15,
+              "why": "Reported AI-driven cryptographic weaknesses accelerate security migration, with potentially major consequences for ecommerce payments and sensitive customer data."
+            },
+            "editorWhy": "AI-driven cryptographic threats could affect payment security, customer data protection and infrastructure investment.",
+            "paywall": "not_paywalled"
+          },
+          "aiSummary": "OpenAI and Anthropic are speeding up work to prevent attacks on internet encryption after finding weaknesses while testing unreleased AI models.",
+          "translations": {
+            "da": {
+              "title": "OpenAI og Anthropic siger, at de fremskynder indsatsen for at forhindre kryptografiske angreb",
+              "summary": "OpenAI og Anthropic fremskynder arbejdet med at forhindre angreb på internetkryptering, efter at de fandt svagheder under test af ikke-offentliggjorte AI-modeller."
+            },
+            "es": {
+              "title": "OpenAI y Anthropic dicen que están acelerando sus esfuerzos para prevenir ataques criptográficos",
+              "summary": "OpenAI y Anthropic están acelerando el trabajo para prevenir ataques al cifrado de internet tras detectar vulnerabilidades al probar modelos de IA aún no publicados."
+            }
+          }
+        },
+        {
+          "id": "8dil8e",
+          "title": "Anthropic pauses frontier model releases, seeks AI regulation",
+          "url": "https://www.computerworld.com/article/4255101/anthropic-pauses-frontier-model-releases-seeks-ai-regulation.html",
+          "source": "Computerworld - Ecommerce",
+          "published_at": "2026-12-01T11:53:22.000Z",
+          "ingested_at": "2026-12-02T00:03:57.125Z",
+          "snippet": "Anthropic has paused the general release of new frontier models and delayed pretraining of its next model by at least six weeks, CEO Dario Amodei wrote in a blog post, while calling for federal legislation that would let regulators block AI releases and internal training runs.\nIn the blog post, Amodei said the company decided to raise its alignment and security requirements before training its next generation of models.\n“We therefore delayed the pretraining of our next model by at least six week...",
+          "sourceType": "rss",
+          "relevance": {
+            "scoreTotal": 0,
+            "recencyScore": 0,
+            "sourceWeight": 0,
+            "keywordBoost": 0,
+            "insightSignalBoost": 0,
+            "penalty": 0,
+            "matchedKeywords": []
+          },
+          "selection": {
+            "funnelVersion": "v2",
+            "tier": "lead",
+            "rank": 2,
+            "clusterId": "c0480",
+            "coverage": 3,
+            "triage": {
+              "type": "hard_news",
+              "significance": 4,
+              "adRisk": "low",
+              "reason": "Anthropic pauses frontier releases and calls for regulation, a consequential industry development."
+            },
+            "judge": {
+              "scores": {
+                "significance": 4,
+                "substance": 4,
+                "insight": 4,
+                "writing": 4,
+                "independence": 5
+              },
+              "quality": 4.15,
+              "why": "Frontier-model delays and proposed regulatory controls could reshape AI competition, release schedules and enterprise dependence on individual providers."
+            },
+            "editorWhy": "Anthropic’s release pause and regulatory push could reshape enterprise AI roadmaps and provider competition.",
+            "paywall": "not_paywalled"
+          },
+          "aiSummary": "Anthropic paused new model releases and delayed training its next model by at least six weeks to raise safety and security standards.",
+          "translations": {
+            "da": {
+              "title": "Anthropic sætter lanceringen af frontier-modeller på pause og søger AI-regulering",
+              "summary": "Anthropic satte lanceringen af nye modeller på pause og udsatte træningen af sin næste model med mindst seks uger for at hæve sikkerhedsstandarderne."
+            },
+            "es": {
+              "title": "Anthropic pausa los lanzamientos de modelos de vanguardia y busca regulación para la IA",
+              "summary": "Anthropic pausó el lanzamiento de nuevos modelos y retrasó al menos seis semanas el entrenamiento de su próximo modelo para elevar los estándares de seguridad y protección."
+            }
+          }
+        },
+        {
+          "id": "g464sh",
+          "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+          "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+          "source": "TechCrunch - AI",
+          "published_at": "2026-12-05T00:14:47.000Z",
+          "ingested_at": "2026-12-05T14:34:33.821Z",
+          "snippet": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
+          "sourceType": "rss",
+          "relevance": {
+            "scoreTotal": 0,
+            "recencyScore": 0,
+            "sourceWeight": 0,
+            "keywordBoost": 0,
+            "insightSignalBoost": 0,
+            "penalty": 0,
+            "matchedKeywords": []
+          },
+          "selection": {
+            "funnelVersion": "v2",
+            "tier": "lead",
+            "rank": 3,
+            "clusterId": "c0529",
+            "coverage": 1,
+            "triage": {
+              "type": "analysis",
+              "significance": 4,
+              "adRisk": "low",
+              "reason": "Reported OpenAI revenue and growth details provide significant insight into frontier AI economics."
+            },
+            "judge": {
+              "scores": {
+                "significance": 4,
+                "substance": 3,
+                "insight": 4,
+                "writing": 3,
+                "independence": 5
+              },
+              "quality": 3.85,
+              "why": "Reported revenue stagnation tests OpenAI’s growth narrative, while advertising figures reveal both ecommerce ambitions and potentially misleading annualized metrics."
+            },
+            "editorWhy": "OpenAI’s reported revenue plateau tests AI economics, while advertising ambitions matter for ecommerce discovery.",
+            "paywall": "not_paywalled"
+          },
+          "aiSummary": "OpenAI’s annualised revenue held near $50 billion, with no growth reported for the quarter.",
+          "translations": {
+            "da": {
+              "title": "OpenAIs annualiserede omsætning ligger angiveligt omkring 50 mia. dollar",
+              "summary": "OpenAIs annualiserede omsætning lå omkring 50 mia. dollar, og der blev ikke rapporteret nogen vækst i kvartalet."
+            },
+            "es": {
+              "title": "Los ingresos anualizados de OpenAI rondan, según se informa, los 50.000 millones de dólares",
+              "summary": "Los ingresos anualizados de OpenAI se mantuvieron cerca de los 50.000 millones de dólares, sin que se informara de crecimiento en el trimestre."
+            }
+          }
+        },
+        {
+          "id": "mob4ek",
+          "title": "Amazon’s open-weight AI debut, Nvidia’s Nemotron update mark U.S. bid to attract developers",
+          "url": "https://www.cnbc.com/2026/12/04/aws-nvidia-open-weight-ai.html",
+          "source": "CNBC Technology",
+          "published_at": "2026-12-03T23:53:46.000Z",
+          "ingested_at": "2026-12-04T06:09:18.578Z",
+          "snippet": "Amazon and Nvidia are expanding access to open AI models as U.S. companies compete for developers amid growing traction for Chinese rivals.",
+          "sourceType": "rss",
+          "relevance": {
+            "scoreTotal": 0,
+            "recencyScore": 0,
+            "sourceWeight": 0,
+            "keywordBoost": 0,
+            "insightSignalBoost": 0,
+            "penalty": 0,
+            "matchedKeywords": []
+          },
+          "selection": {
+            "funnelVersion": "v2",
+            "tier": "lead",
+            "rank": 4,
+            "clusterId": "c1153",
+            "coverage": 1,
+            "triage": {
+              "type": "analysis",
+              "significance": 4,
+              "adRisk": "low",
+              "reason": "Amazon and Nvidia expand open-model offerings amid intensifying competition for AI developers."
+            },
+            "judge": {
+              "scores": {
+                "significance": 4,
+                "substance": 5,
+                "insight": 4,
+                "writing": 4,
+                "independence": 5
+              },
+              "quality": 4.35,
+              "why": "Amazon and Nvidia’s open-weight push reshapes AI platform competition, with implications for model costs, customization and enterprise adoption."
+            },
+            "editorWhy": "Amazon and Nvidia’s open-weight models expand enterprise options for customization, deployment and cost control.",
+            "paywall": "not_paywalled"
+          },
+          "aiSummary": "Amazon and Nvidia are expanding access to open AI models to attract developers as Chinese rivals gain traction.",
+          "translations": {
+            "da": {
+              "title": "Amazons debut med åbne AI-modeller og Nvidias Nemotron-opdatering markerer USA's forsøg på at tiltrække udviklere",
+              "summary": "Amazon og Nvidia udvider adgangen til åbne AI-modeller for at tiltrække udviklere, mens kinesiske konkurrenter vinder frem."
+            },
+            "es": {
+              "title": "El debut de Amazon con modelos de IA de pesos abiertos y la actualización de Nemotron de Nvidia marcan el esfuerzo de EE. UU. por atraer desarrolladores",
+              "summary": "Amazon y Nvidia amplían el acceso a modelos de IA abiertos para atraer desarrolladores, mientras sus rivales chinos ganan terreno."
+            }
+          }
+        },
+        {
+          "id": "c7brwk",
+          "title": "Google launches real-time audio models Gemini 4 Live and Gemini 4 Live Translate",
+          "url": "https://the-decoder.com/google-launches-real-time-audio-models-gemini-4-live-and-gemini-4-live-translate/",
+          "source": "The Decoder",
+          "published_at": "2026-12-02T19:43:05.000Z",
+          "ingested_at": "2026-12-03T05:21:36.933Z",
+          "snippet": "Google is launching two new real-time audio models, Gemini 4 Live and Gemini 4 Live Translate. The company says Gemini 4 Live starts responding in 0.39 seconds, more than three times faster than its predecessor, and can speak up unprompted when the camera view changes. It ranks fourth on the Tau-Voice 2.0 customer service benchmark, according to Artificial Analysis.\nThe article Google launches real-time audio models Gemini 4 Live and Gemini 4 Live Translate appeared first on The Decoder.",
+          "sourceType": "rss",
+          "relevance": {
+            "scoreTotal": 0,
+            "recencyScore": 0,
+            "sourceWeight": 0,
+            "keywordBoost": 0,
+            "insightSignalBoost": 0,
+            "penalty": 0,
+            "matchedKeywords": []
+          },
+          "selection": {
+            "funnelVersion": "v2",
+            "tier": "lead",
+            "rank": 5,
+            "clusterId": "c0030",
+            "coverage": 3,
+            "triage": {
+              "type": "hard_news",
+              "significance": 4,
+              "adRisk": "low",
+              "reason": "Google launches real-time audio models with reported speed and benchmark details."
+            },
+            "judge": {
+              "scores": {
+                "significance": 4,
+                "substance": 4,
+                "insight": 3,
+                "writing": 3,
+                "independence": 4
+              },
+              "quality": 3.7,
+              "why": "Google’s faster voice and translation models expand multilingual customer-service options, with benchmark trade-offs and unchanged API pricing."
+            },
+            "editorWhy": "Real-time voice and translation models offer practical opportunities for multilingual customer service and international selling.",
+            "paywall": "not_paywalled"
+          },
+          "aiSummary": "Google launched Gemini 4 Live, a real-time audio model that starts responding in 0.39 seconds, over three times faster than its predecessor.",
+          "translations": {
+            "da": {
+              "title": "Google lancerer lydmodellerne Gemini 4 Live og Gemini 4 Live Translate i realtid",
+              "summary": "Google lancerede Gemini 4 Live, en lydmodel i realtid, der begynder at svare på 0,39 sekunder – mere end tre gange hurtigere end forgængeren."
+            },
+            "es": {
+              "title": "Google lanza los modelos de audio en tiempo real Gemini 4 Live y Gemini 4 Live Translate",
+              "summary": "Google lanzó Gemini 4 Live, un modelo de audio en tiempo real que empieza a responder en 0,39 segundos, más de tres veces más rápido que su predecesor."
+            }
+          }
+        },
+        {
+          "id": "avb9dd",
+          "title": "M&S and John Lewis among reported UK launch partners for ChatGPT assistant",
+          "url": "https://www.theindustry.fashion/chatgpt-dots-uk-retail-partners/?utm_source=rss&utm_medium=rss&utm_campaign=chatgpt-dots-uk-retail-partners",
+          "source": "The Industry.fashion",
+          "published_at": "2026-12-03T09:01:46.000Z",
+          "ingested_at": "2026-12-04T06:09:18.578Z",
+          "snippet": "OpenAI's assistant can search, compare and build baskets for UK shoppers, but its ChatGPT Wallet payment tool remains US-only. M&S and JD Sports are already working with Meta's rival assistant, Muse.",
+          "sourceType": "rss",
+          "categoryHint": "Fashion & Luxury",
+          "relevance": {
+            "scoreTotal": 0,
+            "recencyScore": 0,
+            "sourceWeight": 0,
+            "keywordBoost": 0,
+            "insightSignalBoost": 0,
+            "penalty": 0,
+            "matchedKeywords": []
+          },
+          "selection": {
+            "funnelVersion": "v2",
+            "tier": "more",
+            "rank": 6,
+            "clusterId": "c1828",
+            "coverage": 1,
+            "triage": {
+              "type": "hard_news",
+              "significance": 4,
+              "adRisk": "low",
+              "reason": "ChatGPT shopping assistant launches with UK retail partners, a substantive commerce AI deployment."
+            },
+            "judge": {
+              "scores": {
+                "significance": 4,
+                "substance": 3,
+                "insight": 3,
+                "writing": 4,
+                "independence": 3
+              },
+              "quality": 3.45,
+              "why": "ChatGPT’s European assistant rollout brings major retailers into agentic shopping, although checkout remains limited to eligible US users."
+            },
+            "editorWhy": "Major UK retailers joining ChatGPT illustrates agentic shopping’s expansion into fashion and department stores.",
+            "paywall": "not_paywalled"
+          },
+          "aiSummary": "M&S and John Lewis are reported UK launch partners for ChatGPT’s shopping assistant, but its payment tool remains US-only.",
+          "translations": {
+            "da": {
+              "title": "M&S og John Lewis nævnes blandt britiske lanceringspartnere for ChatGPT-assistent",
+              "summary": "M&S og John Lewis er angiveligt britiske lanceringspartnere for ChatGPTs shoppingassistent, men betalingsværktøjet er stadig kun tilgængeligt i USA."
+            },
+            "es": {
+              "title": "M&S y John Lewis, entre los socios de lanzamiento en Reino Unido del asistente de ChatGPT, según se informa",
+              "summary": "Según se informa, M&S y John Lewis son socios de lanzamiento en Reino Unido del asistente de compras de ChatGPT, pero su herramienta de pago sigue estando disponible solo en EE. UU."
+            }
+          }
+        },
+        {
+          "id": "tuqpoa",
+          "title": "AWS is making Anthropic Claude available on-premises for the first time",
+          "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
+          "source": "TechCrunch - AI",
+          "published_at": "2026-12-02T14:00:00.000Z",
+          "ingested_at": "2026-12-03T05:21:36.933Z",
+          "snippet": "By becoming an option in AWS's fully managed AI Factories infrastructure, Anthropic is putting Claude into its customers' data centers for the first time.",
+          "sourceType": "rss",
+          "relevance": {
+            "scoreTotal": 0,
+            "recencyScore": 0,
+            "sourceWeight": 0,
+            "keywordBoost": 0,
+            "insightSignalBoost": 0,
+            "penalty": 0,
+            "matchedKeywords": []
+          },
+          "selection": {
+            "funnelVersion": "v2",
+            "tier": "more",
+            "rank": 7,
+            "clusterId": "c0506",
+            "coverage": 1,
+            "triage": {
+              "type": "hard_news",
+              "significance": 4,
+              "adRisk": "low",
+              "reason": "Claude’s first on-premises availability is a significant AI deployment expansion."
+            },
+            "judge": {
+              "scores": {
+                "significance": 4,
+                "substance": 3,
+                "insight": 4,
+                "writing": 4,
+                "independence": 4
+              },
+              "quality": 3.8,
+              "why": "On-premises Claude expands enterprise deployment options, addressing sensitive-data concerns and competition from open-weight models."
+            },
+            "editorWhy": "On-premises Claude gives enterprises additional control over sensitive commercial and customer data.",
+            "paywall": "not_paywalled"
+          },
+          "aiSummary": "AWS is bringing Anthropic's Claude into customers' data centres for the first time through AI Factories.",
+          "translations": {
+            "da": {
+              "title": "AWS gør for første gang Anthropic Claude tilgængelig lokalt",
+              "summary": "AWS bringer for første gang Anthropics Claude ind i kundernes datacentre via AI Factories."
+            },
+            "es": {
+              "title": "AWS ofrecerá Anthropic Claude en las instalaciones por primera vez",
+              "summary": "AWS llevará Claude de Anthropic a los centros de datos de sus clientes por primera vez a través de AI Factories."
+            }
+          }
+        }
+      ]
+    },
+    "Ecommerce_Retail_Tech": {
+      "total": 190,
+      "top": [
+        {
+          "id": "705dlx",
+          "title": "Vinted in talks to raise funding at €16 billion valuation",
+          "url": "https://www.theindustry.fashion/vinted-in-talks-to-raise-funding-at-e16-billion-valuation/?utm_source=rss&utm_medium=rss&utm_campaign=vinted-in-talks-to-raise-funding-at-e16-billion-valuation",
+          "source": "The Industry.fashion",
+          "published_at": "2026-12-03T10:30:29.000Z",
+          "ingested_at": "2026-12-04T06:09:18.578Z",
+          "snippet": "The second-hand marketplace was valued at €8 billion in an April share sale that raised no new capital. Profits dipped last year as it invested in shipping, payments and new markets.",
+          "sourceType": "rss",
+          "categoryHint": "Fashion & Luxury",
+          "relevance": {
+            "scoreTotal": 0,
+            "recencyScore": 0,
+            "sourceWeight": 0,
+            "keywordBoost": 0,
+            "insightSignalBoost": 0,
+            "penalty": 0,
+            "matchedKeywords": []
+          },
+          "selection": {
+            "funnelVersion": "v2",
+            "tier": "lead",
+            "rank": 1,
+            "clusterId": "c0130",
+            "coverage": 5,
+            "triage": {
+              "type": "analysis",
+              "significance": 4,
+              "adRisk": "low",
+              "reason": "Major second-hand marketplace funding talks and valuation signal substantial platform growth."
+            },
+            "judge": {
+              "scores": {
+                "significance": 4,
+                "substance": 3,
+                "insight": 3,
+                "writing": 4,
+                "independence": 4
+              },
+              "quality": 3.6,
+              "why": "Potential valuation doubling highlights resale platform growth and investor appetite, alongside declining profits and intensifying competition."
+            },
+            "editorWhy": "Potential €16 billion valuation underscores resale’s growing scale and investor appetite despite profit pressures.",
+            "paywall": "not_paywalled"
+          },
+          "aiSummary": "Vinted is in talks to raise funding at a €16 billion valuation, double its €8 billion valuation in April.",
+          "translations": {
+            "da": {
+              "title": "Vinted forhandler om at hente kapital til en værdiansættelse på 16 mia. euro",
+              "summary": "Vinted forhandler om at hente kapital til en værdiansættelse på 16 mia. euro, dobbelt så meget som værdiansættelsen på 8 mia. euro i april."
+            },
+            "es": {
+              "title": "Vinted negocia una ronda de financiación con una valoración de 16.000 millones de euros",
+              "summary": "Vinted negocia una ronda de financiación con una valoración de 16.000 millones de euros, el doble de los 8.000 millones de euros de abril."
+            }
+          }
+        },
+        {
+          "id": "bdwrhq",
+          "title": "EXCLUSIVE: Unibail-Rodamco-Westfield Rebrands as Westfield Group, Expands Data and AI Strategy",
+          "url": "https://wwd.com/business-news/retail/westfield-group-rebrands-expands-ai-data-retail-strategy-1239469369/",
+          "source": "WWD - Business News",
+          "published_at": "2026-12-01T07:00:00.000Z",
+          "ingested_at": "2026-12-02T00:03:57.125Z",
+          "snippet": "The shopping center operator is aligning its corporate identity with its consumer-facing brand as it develops data services for retailers and pursues U.S. growth with luxury brands.",
+          "sourceType": "rss",
+          "categoryHint": "Fashion & Luxury",
+          "relevance": {
+            "scoreTotal": 0,
+            "recencyScore": 0,
+            "sourceWeight": 0,
+            "keywordBoost": 0,
+            "insightSignalBoost": 0,
+            "penalty": 0,
+            "matchedKeywords": []
+          },
+          "selection": {
+            "funnelVersion": "v2",
+            "tier": "lead",
+            "rank": 2,
+            "clusterId": "c0128",
+            "coverage": 2,
+            "triage": {
+              "type": "analysis",
+              "significance": 3,
+              "adRisk": "low",
+              "reason": "Westfield’s data and AI strategy could affect retailer services, but the core news is a rebrand."
+            },
+            "judge": {
+              "scores": {
+                "significance": 4,
+                "substance": 4,
+                "insight": 3,
+                "writing": 4,
+                "independence": 3
+              },
+              "quality": 3.65,
+              "why": "A major international mall operator is expanding shopper analytics and retail media, changing how retail partners measure store performance."
+            },
+            "editorWhy": "Major mall operator’s data and retail-media expansion could reshape tenant measurement and marketing opportunities.",
+            "paywall": "not_paywalled"
+          },
+          "aiSummary": "Unibail-Rodamco-Westfield is rebranding as Westfield Group and developing data services for retailers.",
+          "translations": {
+            "da": {
+              "title": "EKSKLUSIVT: Unibail-Rodamco-Westfield omdøber sig til Westfield Group og udvider sin strategi for data og AI",
+              "summary": "Unibail-Rodamco-Westfield omdøber sig til Westfield Group og udvikler datatjenester til detailhandlere."
+            },
+            "es": {
+              "title": "EXCLUSIVA: Unibail-Rodamco-Westfield cambia su nombre a Westfield Group y amplía su estrategia de datos e IA",
+              "summary": "Unibail-Rodamco-Westfield cambia su nombre a Westfield Group y desarrolla servicios de datos para minoristas."
+            }
+          }
+        },
+        {
+          "id": "bqpl9y",
+          "title": "Cyber Monday raked in sales as shoppers sought out electronics",
+          "url": "https://www.retaildive.com/news/cyber-monday-sales-growth-electronics-purchases-shoppers/875993/",
+          "source": "Retail Dive",
+          "published_at": "2026-12-01T17:15:00.000Z",
+          "ingested_at": "2026-12-02T00:03:57.125Z",
+          "snippet": "Spend during the online event in the U.S. jumped 9.5% year over year to $15.6 billion and more consumers turned to AI tools in their shopping journey.",
+          "sourceType": "rss",
+          "relevance": {
+            "scoreTotal": 0,
+            "recencyScore": 0,
+            "sourceWeight": 0,
+            "keywordBoost": 0,
+            "insightSignalBoost": 0,
+            "penalty": 0,
+            "matchedKeywords": []
+          },
+          "selection": {
+            "funnelVersion": "v2",
+            "tier": "lead",
+            "rank": 3,
+            "clusterId": "c1755",
+            "coverage": 1,
+            "triage": {
+              "type": "analysis",
+              "significance": 4,
+              "adRisk": "low",
+              "reason": "US Cyber Monday sales reached $15.6 billion, a major market data point with AI-shopping uptake."
+            },
+            "judge": {
+              "scores": {
+                "significance": 4,
+                "substance": 4,
+                "insight": 3,
+                "writing": 4,
+                "independence": 4
+              },
+              "quality": 3.8,
+              "why": "Record US Cyber Monday spending, category trends and AI referral growth offer timely benchmarks for ecommerce teams."
+            },
+            "editorWhy": "Record Cyber Monday spending provides timely benchmarks for ecommerce demand, category performance and AI referrals.",
+            "paywall": "not_paywalled"
+          },
+          "aiSummary": "U.S. Cyber Monday spending rose 9.5% year over year to $15.6 billion as shoppers sought electronics.",
+          "translations": {
+            "da": {
+              "title": "Cyber Monday indbragte store salg, mens forbrugerne gik på jagt efter elektronik",
+              "summary": "Forbruget i USA på Cyber Monday steg 9,5 % på årsbasis til 15,6 milliarder dollars, da forbrugerne gik efter elektronik."
+            },
+            "es": {
+              "title": "Cyber Monday disparó las ventas mientras los compradores buscaban productos electrónicos",
+              "summary": "El gasto en Estados Unidos durante Cyber Monday aumentó un 9,5 % interanual, hasta los 15.600 millones de dólares, mientras los compradores buscaban productos electrónicos."
+            }
+          }
+        },
+        {
+          "id": "7ltmc6",
+          "title": "AI shopping agents surge in popularity, but Black Friday sales were largely a dud",
+          "url": "https://www.cnbc.com/2026/12/03/black-friday-ai-agent-sales.html",
+          "source": "CNBC Technology",
+          "published_at": "2026-12-03T20:11:59.000Z",
+          "ingested_at": "2026-12-04T06:09:18.578Z",
+          "snippet": "Data from Black Friday shows that AI agent purchases accounted for just \"a sliver\" of total sales.",
+          "sourceType": "rss",
+          "relevance": {
+            "scoreTotal": 0,
+            "recencyScore": 0,
+            "sourceWeight": 0,
+            "keywordBoost": 0,
+            "insightSignalBoost": 0,
+            "penalty": 0,
+            "matchedKeywords": []
+          },
+          "selection": {
+            "funnelVersion": "v2",
+            "tier": "lead",
+            "rank": 4,
+            "clusterId": "c1135",
+            "coverage": 1,
+            "triage": {
+              "type": "analysis",
+              "significance": 3,
+              "adRisk": "low",
+              "reason": "Black Friday data suggests AI shopping agents currently drive only a small share of sales."
+            },
+            "judge": {
+              "scores": {
+                "significance": 4,
+                "substance": 5,
+                "insight": 4,
+                "writing": 4,
+                "independence": 5
+              },
+              "quality": 4.35,
+              "why": "Black Friday data separates AI shopping discovery growth from minimal autonomous purchases, informing retailers’ investment priorities."
+            },
+            "editorWhy": "Separates growing AI-assisted discovery from actual agent purchases, helping retailers calibrate technology investment.",
+            "paywall": "not_paywalled"
+          },
+          "aiSummary": "AI shopping agents accounted for only a sliver of Black Friday sales despite growing popularity, CNBC reported.",
+          "translations": {
+            "da": {
+              "title": "AI-shoppingagenter vinder frem, men Black Friday-salget var stort set en skuffelse",
+              "summary": "AI-shoppingagenter stod kun for en lille del af Black Friday-salget trods deres voksende popularitet, rapporterede CNBC."
+            },
+            "es": {
+              "title": "Los agentes de compra con IA ganan popularidad, pero las ventas del Black Friday fueron en gran medida decepcionantes",
+              "summary": "Los agentes de compra con IA representaron solo una pequeña parte de las ventas del Black Friday pese a su creciente popularidad, informó CNBC."
+            }
+          }
+        },
+        {
+          "id": "54y6kb",
+          "title": "Online surges, stores struggle: Black Friday delivers a split verdict for retail",
+          "url": "https://internetretailing.net/online-surges-stores-struggle-black-friday-delivers-a-split-verdict-for-retail/",
+          "source": "Internet Retailing",
+          "published_at": "2026-11-30T12:35:20.000Z",
+          "ingested_at": "2026-11-30T17:12:32.943Z",
+          "snippet": "The data is in on Black Friday and it’s a mixed picture for retail. MRI Software's latest footfall data reveals that total UK footfall fell 11.4% YoY.\nThe post Online surges, stores struggle: Black Friday delivers a split verdict for retail appeared first on InternetRetailing.",
+          "sourceType": "rss",
+          "relevance": {
+            "scoreTotal": 0,
+            "recencyScore": 0,
+            "sourceWeight": 0,
+            "keywordBoost": 0,
+            "insightSignalBoost": 0,
+            "penalty": 0,
+            "matchedKeywords": []
+          },
+          "selection": {
+            "funnelVersion": "v2",
+            "tier": "lead",
+            "rank": 5,
+            "clusterId": "c0291",
+            "coverage": 1,
+            "triage": {
+              "type": "analysis",
+              "significance": 3,
+              "adRisk": "low",
+              "reason": "UK Black Friday footfall data contrasts online performance with struggling physical stores."
+            },
+            "judge": {
+              "scores": {
+                "significance": 4,
+                "substance": 4,
+                "insight": 3,
+                "writing": 4,
+                "independence": 5
+              },
+              "quality": 3.95,
+              "why": "UK Black Friday data highlights online growth, falling store traffic and discount dependence ahead of crucial Christmas trading."
+            },
+            "editorWhy": "UK trading data reveals widening online-store divergence and discount dependence ahead of Christmas.",
+            "paywall": "not_paywalled"
+          },
+          "aiSummary": "UK store visits fell 11.4% year on year on Black Friday, MRI Software data shows.",
+          "translations": {
+            "da": {
+              "title": "Onlinehandel boomer, butikker kæmper: Black Friday giver detailhandlen et blandet resultat",
+              "summary": "Besøg i britiske butikker faldt 11,4 % på årsbasis på Black Friday, viser data fra MRI Software."
+            },
+            "es": {
+              "title": "Las ventas online se disparan, las tiendas tienen dificultades: Black Friday deja un balance desigual para el comercio minorista",
+              "summary": "Las visitas a tiendas del Reino Unido cayeron un 11,4 % interanual el Black Friday, según datos de MRI Software."
+            }
+          }
+        },
+        {
+          "id": "qdychq",
+          "title": "Martech firm Zeta Global is making a $725 million deal as it looks to 'build the pipes' for the agentic internet",
+          "url": "https://www.businessinsider.com/zeta-global-acquire-tealium-725m-deal-2026-12",
+          "source": "Business Insider - Tech",
+          "published_at": "2026-12-02T21:05:01.000Z",
+          "ingested_at": "2026-12-03T05:21:36.933Z",
+          "snippet": "David Steinberg's Zeta Global is making its largest-ever acquisition.\nAstrida Valigorsky/Getty Images\n\nMartech company Zeta Global is making its largest-ever acquisition.\nIt's agreed to acquire the data platform Tealium in a deal valued at up to $725 million.\nZeta says the deal puts it on a path to becoming an \"intelligent AI infrastructure platform.\"\n\nZeta Global is making its largest-ever acquisition, as the publicly listed martech company looks beyond marketing for its next phase of growth.\nT...",
+          "sourceType": "rss",
+          "relevance": {
+            "scoreTotal": 0,
+            "recencyScore": 0,
+            "sourceWeight": 0,
+            "keywordBoost": 0,
+            "insightSignalBoost": 0,
+            "penalty": 0,
+            "matchedKeywords": []
+          },
+          "selection": {
+            "funnelVersion": "v2",
+            "tier": "more",
+            "rank": 6,
+            "clusterId": "c1050",
+            "coverage": 1,
+            "triage": {
+              "type": "hard_news",
+              "significance": 3,
+              "adRisk": "low",
+              "reason": "Large data-platform acquisition targets AI infrastructure for marketing and digital commerce."
+            },
+            "judge": {
+              "scores": {
+                "significance": 4,
+                "substance": 3,
+                "insight": 2,
+                "writing": 3,
+                "independence": 3
+              },
+              "quality": 3.15,
+              "why": "The proposed $725 million Tealium acquisition signals consolidation in customer-data infrastructure used by ecommerce marketers."
+            },
+            "editorWhy": "Proposed $725 million Tealium acquisition signals consolidation in customer-data infrastructure serving ecommerce marketers.",
+            "paywall": "unknown"
+          },
+          "aiSummary": "Zeta Global agreed to buy data platform Tealium for up to $725 million, its largest acquisition yet.",
+          "translations": {
+            "da": {
+              "title": "Martech-virksomheden Zeta Global indgår en aftale på 725 millioner dollar, mens den vil \"bygge rørene\" til det agentiske internet",
+              "summary": "Zeta Global har indgået en aftale om at købe dataplatformen Tealium for op til 725 millioner dollar. Det er virksomhedens hidtil største opkøb."
+            },
+            "es": {
+              "title": "La empresa de martech Zeta Global prepara un acuerdo de 725 millones de dólares para «construir las tuberías» de la internet agéntica",
+              "summary": "Zeta Global acordó comprar la plataforma de datos Tealium por hasta 725 millones de dólares, su mayor adquisición hasta la fecha."
+            }
+          }
+        },
+        {
+          "id": "o7r990",
+          "title": "Doordash confirms hackers used AI tools to breach customer data across four countries",
+          "url": "https://the-decoder.com/doordash-confirms-hackers-used-ai-tools-to-breach-customer-data-across-four-countries/",
+          "source": "The Decoder",
+          "published_at": "2026-12-05T15:36:48.000Z",
+          "ingested_at": "2026-12-06T14:34:19.519Z",
+          "snippet": "DoorDash has disclosed a breach in which hackers used AI tools to access user data in the US, Canada, Australia, and New Zealand. Names, email addresses, and delivery addresses were exposed, but payment data was not compromised, the company says. DoorDash plans to expand its own AI-driven vulnerability hunting in response.\nThe article Doordash confirms hackers used AI tools to breach customer data across four countries appeared first on The Decoder.",
+          "sourceType": "rss",
+          "relevance": {
+            "scoreTotal": 0,
+            "recencyScore": 0,
+            "sourceWeight": 0,
+            "keywordBoost": 0,
+            "insightSignalBoost": 0,
+            "penalty": 0,
+            "matchedKeywords": []
+          },
+          "selection": {
+            "funnelVersion": "v2",
+            "tier": "more",
+            "rank": 7,
+            "clusterId": "c0555",
+            "coverage": 1,
+            "triage": {
+              "type": "hard_news",
+              "significance": 3,
+              "adRisk": "low",
+              "reason": "A DoorDash customer-data breach affects four markets; AI use is incidental to the retail security story."
+            },
+            "judge": {
+              "scores": {
+                "significance": 4,
+                "substance": 3,
+                "insight": 2,
+                "writing": 4,
+                "independence": 4
+              },
+              "quality": 3.4,
+              "why": "A multinational customer-data breach at a major delivery platform highlights cybersecurity and phishing risks, though AI's role remains unexplained."
+            },
+            "editorWhy": "Multinational customer-data breach highlights phishing and cybersecurity exposure across digital commerce platforms.",
+            "paywall": "not_paywalled"
+          },
+          "aiSummary": "DoorDash confirmed hackers used AI tools to access customer data across four countries, exposing names and addresses but no payment details.",
+          "translations": {
+            "da": {
+              "title": "DoorDash bekræfter, at hackere brugte AI-værktøjer til at få adgang til kundedata i fire lande",
+              "summary": "DoorDash bekræftede, at hackere brugte AI-værktøjer til at få adgang til kundedata i fire lande og dermed afslørede navne og adresser, men ingen betalingsoplysninger."
+            },
+            "es": {
+              "title": "DoorDash confirma que unos hackers usaron herramientas de IA para acceder a datos de clientes en cuatro países",
+              "summary": "DoorDash confirmó que unos hackers usaron herramientas de IA para acceder a datos de clientes en cuatro países y expusieron nombres y direcciones, pero no datos de pago."
+            }
+          }
+        }
+      ]
+    },
+    "Luxury_and_Consumer": {
+      "total": 660,
+      "top": [
+        {
+          "id": "kqyxcz",
+          "title": "Louis Vuitton names new CEO to succeed Pietro Beccari",
+          "url": "https://www.theindustry.fashion/louis-vuitton-damien-bertrand-ceo/?utm_source=rss&utm_medium=rss&utm_campaign=louis-vuitton-damien-bertrand-ceo",
+          "source": "The Industry.fashion",
+          "published_at": "2026-12-01T10:22:14.000Z",
+          "ingested_at": "2026-12-02T00:03:57.125Z",
+          "snippet": "Beccari stays on as Chairman and will focus on LVMH Fashion Group, as the handover lands after a quarter in which Louis Vuitton trailed the division's average amid weak Chinese demand.",
+          "sourceType": "rss",
+          "categoryHint": "Fashion & Luxury",
+          "relevance": {
+            "scoreTotal": 0,
+            "recencyScore": 0,
+            "sourceWeight": 0,
+            "keywordBoost": 0,
+            "insightSignalBoost": 0,
+            "penalty": 0,
+            "matchedKeywords": []
+          },
+          "selection": {
+            "funnelVersion": "v2",
+            "tier": "lead",
+            "rank": 1,
+            "clusterId": "c1838",
+            "coverage": 1,
+            "triage": {
+              "type": "hard_news",
+              "significance": 4,
+              "adRisk": "low",
+              "reason": "CEO succession at the world's largest luxury fashion house."
+            },
+            "judge": {
+              "scores": {
+                "significance": 5,
+                "substance": 4,
+                "insight": 3,
+                "writing": 4,
+                "independence": 3
+              },
+              "quality": 4,
+              "why": "Leadership succession at luxury’s flagship brand comes amid declining sales and a wider reshuffle of LVMH management."
+            },
+            "editorWhy": "Leadership succession at luxury’s largest brand signals priorities amid declining sales and LVMH management changes.",
+            "paywall": "not_paywalled"
+          },
+          "aiSummary": "Louis Vuitton named a new CEO to replace Pietro Beccari, who stays as chairman and will focus on LVMH Fashion Group.",
+          "translations": {
+            "da": {
+              "title": "Louis Vuitton udnævner ny administrerende direktør til at efterfølge Pietro Beccari",
+              "summary": "Louis Vuitton har udnævnt en ny administrerende direktør til at afløse Pietro Beccari, som fortsætter som bestyrelsesformand og vil fokusere på LVMH Fashion Group."
+            },
+            "es": {
+              "title": "Louis Vuitton nombra a un nuevo director ejecutivo para suceder a Pietro Beccari",
+              "summary": "Louis Vuitton nombró a un nuevo director ejecutivo para sustituir a Pietro Beccari, quien seguirá como presidente y se centrará en LVMH Fashion Group."
+            }
+          }
+        },
+        {
+          "id": "finq1f",
+          "title": "Authentic Brands Group Negotiating $1B Deal to Acquire True Religion",
+          "url": "https://wwd.com/business-news/mergers-acquisitions/authentic-brands-group-purchase-true-religion-michael-buckley-1239480618/",
+          "source": "WWD - Business News",
+          "published_at": "2026-12-04T16:38:31.000Z",
+          "ingested_at": "2026-12-05T14:34:33.821Z",
+          "snippet": "The brand management firm is reportedly in exclusive negotiations to acquire the brand, with a deal possible in January.",
+          "sourceType": "rss",
+          "categoryHint": "Fashion & Luxury",
+          "relevance": {
+            "scoreTotal": 0,
+            "recencyScore": 0,
+            "sourceWeight": 0,
+            "keywordBoost": 0,
+            "insightSignalBoost": 0,
+            "penalty": 0,
+            "matchedKeywords": []
+          },
+          "selection": {
+            "funnelVersion": "v2",
+            "tier": "lead",
+            "rank": 2,
+            "clusterId": "c0661",
+            "coverage": 1,
+            "triage": {
+              "type": "hard_news",
+              "significance": 4,
+              "adRisk": "low",
+              "reason": "Potential $1 billion acquisition of a recognized denim brand by a major brand manager."
+            },
+            "judge": {
+              "scores": {
+                "significance": 4,
+                "substance": 4,
+                "insight": 3,
+                "writing": 4,
+                "independence": 4
+              },
+              "quality": 3.8,
+              "why": "Potential $1 billion acquisition would expand Authentic’s denim portfolio and shift True Religion toward its licensing-led operating model."
+            },
+            "editorWhy": "Potential billion-dollar acquisition could reshape True Religion and expand Authentic’s licensing-led denim portfolio.",
+            "paywall": "not_paywalled"
+          },
+          "aiSummary": "Authentic Brands Group is in exclusive talks to buy True Religion for $1 billion, with a deal possible in January.",
+          "translations": {
+            "da": {
+              "title": "Authentic Brands Group forhandler en aftale på 1 mia. dollar om at købe True Religion",
+              "summary": "Authentic Brands Group forhandler eksklusivt om at købe True Religion for 1 mia. dollar, og en aftale kan falde på plads i januar."
+            },
+            "es": {
+              "title": "Authentic Brands Group negocia un acuerdo de 1.000 millones de dólares para adquirir True Religion",
+              "summary": "Authentic Brands Group mantiene negociaciones exclusivas para comprar True Religion por 1.000 millones de dólares, y el acuerdo podría cerrarse en enero."
+            }
+          }
+        },
+        {
+          "id": "qmy5e1",
+          "title": "Zara owner Inditex reports 8.4% rise in nine-month sales",
+          "url": "https://www.theindustry.fashion/zara-owner-inditex-reports-8-4-rise-in-nine-month-sales/?utm_source=rss&utm_medium=rss&utm_campaign=zara-owner-inditex-reports-8-4-rise-in-nine-month-sales",
+          "source": "The Industry.fashion",
+          "published_at": "2026-12-02T12:08:41.000Z",
+          "ingested_at": "2026-12-03T05:21:36.933Z",
+          "snippet": "Third-quarter sales growth reached 9.7%, but the improvement over the first half was just 0.2 percentage points at constant exchange rates. The quarterly gross margin edged lower.",
+          "sourceType": "rss",
+          "categoryHint": "Fashion & Luxury",
+          "relevance": {
+            "scoreTotal": 0,
+            "recencyScore": 0,
+            "sourceWeight": 0,
+            "keywordBoost": 0,
+            "insightSignalBoost": 0,
+            "penalty": 0,
+            "matchedKeywords": []
+          },
+          "selection": {
+            "funnelVersion": "v2",
+            "tier": "lead",
+            "rank": 3,
+            "clusterId": "c1849",
+            "coverage": 1,
+            "triage": {
+              "type": "hard_news",
+              "significance": 4,
+              "adRisk": "low",
+              "reason": "Inditex’s nine-month sales results are important news from a major fashion group."
+            },
+            "judge": {
+              "scores": {
+                "significance": 4,
+                "substance": 4,
+                "insight": 3,
+                "writing": 4,
+                "independence": 3
+              },
+              "quality": 3.65,
+              "why": "Major global fashion retailer’s results reveal sales momentum, rising transport costs and inventory growth, alongside current trading and investment plans."
+            },
+            "editorWhy": "Inditex’s results benchmark global fashion demand, investment priorities and mounting transport costs.",
+            "paywall": "not_paywalled"
+          },
+          "aiSummary": "Zara owner Inditex’s nine-month sales rose 8.4%, while its third-quarter gross margin edged lower.",
+          "translations": {
+            "da": {
+              "title": "Zaras ejer Inditex melder om en stigning på 8,4 % i salget over ni måneder",
+              "summary": "Zaras ejer Inditex øgede salget med 8,4 % over ni måneder, mens bruttomarginen i tredje kvartal faldt en smule."
+            },
+            "es": {
+              "title": "Inditex, propietaria de Zara, registra un aumento del 8,4 % en las ventas de nueve meses",
+              "summary": "Las ventas de Inditex, propietaria de Zara, aumentaron un 8,4 % en nueve meses, mientras que su margen bruto del tercer trimestre bajó ligeramente."
+            }
+          }
+        },
+        {
+          "id": "wy6th0",
+          "title": "In a Luxury First, Court Holds Richemont Unit Liable for Supplier’s Workers",
+          "url": "https://wwd.com/sourcing-journal/sustainability/richemont-montblanc-italy-court-workers-exploitation-1239474387/",
+          "source": "WWD - Women's Wear Daily",
+          "published_at": "2026-12-01T21:43:22.000Z",
+          "ingested_at": "2026-12-02T00:03:57.125Z",
+          "snippet": "A Florence court has held Montblanc's parent operation legally responsible for a contractor's fired employees, a first for luxury amid growing scrutiny of the sector.",
+          "sourceType": "rss",
+          "categoryHint": "Fashion & Luxury",
+          "relevance": {
+            "scoreTotal": 0,
+            "recencyScore": 0,
+            "sourceWeight": 0,
+            "keywordBoost": 0,
+            "insightSignalBoost": 0,
+            "penalty": 0,
+            "matchedKeywords": []
+          },
+          "selection": {
+            "funnelVersion": "v2",
+            "tier": "lead",
+            "rank": 4,
+            "clusterId": "c0794",
+            "coverage": 1,
+            "triage": {
+              "type": "hard_news",
+              "significance": 4,
+              "adRisk": "low",
+              "reason": "A landmark ruling could expand luxury brands’ responsibility for supplier workers."
+            },
+            "judge": {
+              "scores": {
+                "significance": 4,
+                "substance": 5,
+                "insight": 4,
+                "writing": 4,
+                "independence": 5
+              },
+              "quality": 4.35,
+              "why": "Italian ruling extends employment liability to a luxury brand’s supplier workforce, raising sourcing risks for international fashion houses."
+            },
+            "editorWhy": "Landmark supplier-worker liability ruling raises sourcing and employment risks across luxury supply chains.",
+            "paywall": "not_paywalled"
+          },
+          "aiSummary": "A Florence court held a Richemont unit liable for a contractor’s fired employees, a first for luxury.",
+          "translations": {
+            "da": {
+              "title": "I en luksusbranche-første fastslår retten, at Richemont-enhed er ansvarlig for leverandørens ansatte",
+              "summary": "En domstol i Firenze fastslog, at en Richemont-enhed er ansvarlig for en underleverandørs fyrede ansatte – en første i luksusbranchen."
+            },
+            "es": {
+              "title": "En un caso sin precedentes en el lujo, un tribunal declara responsable a una filial de Richemont por los trabajadores de un proveedor",
+              "summary": "Un tribunal de Florencia declaró responsable a una filial de Richemont por los empleados despedidos de un contratista, un caso sin precedentes en el sector del lujo."
+            }
+          }
+        },
+        {
+          "id": "1itpd5",
+          "title": "Fashion brands discarded 1,480 tonnes of unsold stock, first EU disclosures show",
+          "url": "https://fashionunited.com/news/business/fashion-brands-discarded-1-480-tonnes-of-unsold-stock-first-eu-disclosures-show/2026120176032",
+          "source": "FashionUnited",
+          "published_at": "2026-12-01T10:15:55.000Z",
+          "ingested_at": "2026-12-02T00:03:57.125Z",
+          "snippet": "A detailed shot of various fabric strips showcasing a mix of textures and colors. Credits:  Jonathan Borba / Pexels\n\nSummary\nUnder the EU's new ESPR rules, fashion brands must publicly disclose discarded inventory, with an initial analysis of 17 companies revealing approximately 1,480 tonnes of discarded apparel and footwear.\nDiscarded volumes varied drastically by up to a factor of 50 depending on business model and logistics, with product damage and defects identified as the primary reason for...",
+          "sourceType": "rss",
+          "categoryHint": "Fashion & Luxury",
+          "relevance": {
+            "scoreTotal": 0,
+            "recencyScore": 0,
+            "sourceWeight": 0,
+            "keywordBoost": 0,
+            "insightSignalBoost": 0,
+            "penalty": 0,
+            "matchedKeywords": []
+          },
+          "selection": {
+            "funnelVersion": "v2",
+            "tier": "lead",
+            "rank": 5,
+            "clusterId": "c0085",
+            "coverage": 1,
+            "triage": {
+              "type": "analysis",
+              "significance": 4,
+              "adRisk": "low",
+              "reason": "First EU disclosures quantify fashion stock destruction under new rules, with implications for major brands."
+            },
+            "judge": {
+              "scores": {
+                "significance": 4,
+                "substance": 4,
+                "insight": 4,
+                "writing": 4,
+                "independence": 4
+              },
+              "quality": 4,
+              "why": "First EU inventory disclosures reveal substantial waste and traceability gaps, highlighting compliance risks for international fashion brands."
+            },
+            "editorWhy": "First EU inventory disclosures expose waste and traceability gaps as brands face tighter compliance demands.",
+            "paywall": "not_paywalled"
+          },
+          "aiSummary": "17 fashion companies disclosed roughly 1,480 tonnes of discarded clothing and footwear under new EU rules.",
+          "translations": {
+            "da": {
+              "title": "Modebrands kasserede 1.480 ton usolgte varer, viser de første EU-oplysninger",
+              "summary": "17 modevirksomheder oplyste, at de havde kasseret omkring 1.480 ton tøj og fodtøj under nye EU-regler."
+            },
+            "es": {
+              "title": "Las marcas de moda desecharon 1.480 toneladas de existencias sin vender, según las primeras divulgaciones de la UE",
+              "summary": "17 empresas de moda declararon haber desechado aproximadamente 1.480 toneladas de ropa y calzado conforme a las nuevas normas de la UE."
+            }
+          }
+        },
+        {
+          "id": "quwgb0",
+          "title": "Kering Jewelry Day: Boucheron Targeted as a Billion-Euro House, Gucci Jewelry to Triple",
+          "url": "https://www.jckonline.com/editorial-article/kering-jewelry-day-boucheron/",
+          "source": "JCK - Editorial",
+          "published_at": "2026-12-02T21:53:48.000Z",
+          "ingested_at": "2026-12-04T06:09:18.578Z",
+          "snippet": "In its first Jewelry Day presentation, Kering debuted an ambitious strategy to double its jewelry business by 2030 and unite its individual houses as a “powerful platform for growth” through dynamic brand positioning and experiential luxury retail stores. The Kering Jewelry Day on Dec. 2 outlined how the Paris-based business plans to take its fine…",
+          "sourceType": "rss",
+          "categoryHint": "Jewellery Industry",
+          "relevance": {
+            "scoreTotal": 0,
+            "recencyScore": 0,
+            "sourceWeight": 0,
+            "keywordBoost": 0,
+            "insightSignalBoost": 0,
+            "penalty": 0,
+            "matchedKeywords": []
+          },
+          "selection": {
+            "funnelVersion": "v2",
+            "tier": "more",
+            "rank": 6,
+            "clusterId": "c0100",
+            "coverage": 2,
+            "triage": {
+              "type": "analysis",
+              "significance": 4,
+              "adRisk": "low",
+              "reason": "Kering sets major jewelry growth ambitions and a strategy for its houses."
+            },
+            "judge": {
+              "scores": {
+                "significance": 4,
+                "substance": 4,
+                "insight": 3,
+                "writing": 3,
+                "independence": 3
+              },
+              "quality": 3.55,
+              "why": "Kering targets doubled jewelry revenue by 2030, expanding stores and manufacturing integration across major luxury and accessible jewelry brands."
+            },
+            "editorWhy": "Kering’s jewellery expansion targets reveal investment priorities across brands, stores and manufacturing.",
+            "paywall": "not_paywalled"
+          },
+          "aiSummary": "Kering plans to double its jewellery business by 2030, targeting €1 billion for Boucheron and tripling Gucci jewellery sales.",
+          "translations": {
+            "da": {
+              "title": "Kerings smykkedag: Boucheron skal blive et milliardhus, Gucci-smykker skal tredobles",
+              "summary": "Kering planlægger at fordoble sin smykkeforretning inden 2030 med et mål på 1 mia. euro for Boucheron og en tredobling af salget af Gucci-smykker."
+            },
+            "es": {
+              "title": "Día de la joyería de Kering: Boucheron aspira a ser una casa de mil millones de euros y Gucci triplicará sus ventas de joyería",
+              "summary": "Kering planea duplicar su negocio de joyería para 2030, con el objetivo de alcanzar los 1.000 millones de euros para Boucheron y triplicar las ventas de joyería de Gucci."
+            }
+          }
+        },
+        {
+          "id": "yp51cz",
+          "title": "NRF: 219.7 Million Americans Shopped Over Thanksgiving Weekend, a Record High",
+          "url": "https://www.jckonline.com/editorial-article/nrf-thanksgiving-weekend-sales/",
+          "source": "JCK - Editorial",
+          "published_at": "2026-12-01T20:15:58.000Z",
+          "ingested_at": "2026-12-03T05:21:36.933Z",
+          "snippet": "Based on record-setting Black Friday and Cyber Monday weekend sales, the National Retail Federation (NRF) said the 2026 holiday shopping season shows resilient consumers who are excited to buy gifts—but they are doing it slowly and are motivated through promotions. In its Dec. 1 media call, the NRF reported 219.7 million U.S. residents shopped during…",
+          "sourceType": "rss",
+          "categoryHint": "Jewellery Industry",
+          "relevance": {
+            "scoreTotal": 0,
+            "recencyScore": 0,
+            "sourceWeight": 0,
+            "keywordBoost": 0,
+            "insightSignalBoost": 0,
+            "penalty": 0,
+            "matchedKeywords": []
+          },
+          "selection": {
+            "funnelVersion": "v2",
+            "tier": "more",
+            "rank": 7,
+            "clusterId": "c1568",
+            "coverage": 3,
+            "triage": {
+              "type": "analysis",
+              "significance": 3,
+              "adRisk": "low",
+              "reason": "Record US holiday-shopping participation offers useful retail demand context."
+            },
+            "judge": {
+              "scores": {
+                "significance": 4,
+                "substance": 4,
+                "insight": 3,
+                "writing": 4,
+                "independence": 4
+              },
+              "quality": 3.8,
+              "why": "Record US holiday shopper turnout and promotion dependence offer useful signals for jewellery demand, store traffic and seasonal trading."
+            },
+            "editorWhy": "Record holiday shopper turnout offers a seasonal demand benchmark, tempered by reliance on promotions.",
+            "paywall": "not_paywalled"
+          },
+          "aiSummary": "A record 219.7 million Americans shopped over Thanksgiving weekend, with promotions driving purchases as consumers bought gifts slowly.",
+          "translations": {
+            "da": {
+              "title": "NRF: 219,7 millioner amerikanere handlede i Thanksgiving-weekenden – rekordmange",
+              "summary": "Rekordmange 219,7 millioner amerikanere handlede i Thanksgiving-weekenden, hvor tilbud drev købene, mens forbrugerne købte gaver gradvist."
+            },
+            "es": {
+              "title": "NRF: 219,7 millones de estadounidenses compraron durante el fin de semana de Acción de Gracias, una cifra récord",
+              "summary": "Un récord de 219,7 millones de estadounidenses compraron durante el fin de semana de Acción de Gracias; las promociones impulsaron las compras mientras los consumidores adquirían regalos poco a poco."
+            }
+          }
+        }
+      ]
+    },
+    "Jewellery_Industry": {
+      "total": 280,
+      "top": [
+        {
+          "id": "84495a",
+          "title": "How Kering Plans to Become a Challenger Force in Branded Jewelry",
+          "url": "https://wwd.com/business-news/financial/kering-jewelry-target-2030-1239474813/",
+          "source": "WWD - Business News",
+          "published_at": "2026-12-02T06:30:00.000Z",
+          "ingested_at": "2026-12-03T05:21:36.933Z",
+          "snippet": "The French luxury group wants to grow market share and more than double its profit margin in the segment in the medium term.",
+          "sourceType": "rss",
+          "categoryHint": "Fashion & Luxury",
+          "relevance": {
+            "scoreTotal": 0,
+            "recencyScore": 0,
+            "sourceWeight": 0,
+            "keywordBoost": 0,
+            "insightSignalBoost": 0,
+            "penalty": 0,
+            "matchedKeywords": []
+          },
+          "selection": {
+            "funnelVersion": "v2",
+            "tier": "lead",
+            "rank": 1,
+            "clusterId": "c0653",
+            "coverage": 1,
+            "triage": {
+              "type": "analysis",
+              "significance": 4,
+              "adRisk": "low",
+              "reason": "Kering’s ambitions to expand branded jewellery make this an important industry strategy story."
+            },
+            "judge": {
+              "scores": {
+                "significance": 4,
+                "substance": 4,
+                "insight": 4,
+                "writing": 4,
+                "independence": 4
+              },
+              "quality": 4,
+              "why": "Kering details jewelry growth and margin targets, U.S. expansion and a Chinese gold launch, intensifying competition across price segments."
+            },
+            "editorWhy": "Kering’s growth targets, US expansion and pricing strategy reshape competition in branded jewellery.",
+            "paywall": "not_paywalled"
+          },
+          "aiSummary": "Kering plans to more than double its jewellery profit margin in the medium term while growing market share.",
+          "translations": {
+            "da": {
+              "title": "Sådan vil Kering blive en udfordrer inden for brandsmykker",
+              "summary": "Kering planlægger at mere end fordoble sin fortjenstmargen på smykker på mellemlangt sigt, samtidig med at markedsandelen øges."
+            },
+            "es": {
+              "title": "Cómo planea Kering convertirse en un competidor destacado en joyería de marca",
+              "summary": "Kering planea más que duplicar su margen de beneficios en joyería a medio plazo, al tiempo que aumenta su cuota de mercado."
+            }
+          }
+        },
+        {
+          "id": "1s162r",
+          "title": "Signet Warns of Jewelry Slowdown as Bridal Sales Weaken",
+          "url": "https://www.jckonline.com/editorial-article/signet-warns-jewelry-slowdown/",
+          "source": "JCK - Editorial",
+          "published_at": "2026-12-02T21:50:02.000Z",
+          "ingested_at": "2026-12-04T06:09:18.578Z",
+          "snippet": "Signet Jewelers felt the impact of a softening jewelry market in its third quarter as its key bridal sales and in-store traffic slowed, the result of economic pressures on consumers like higher mortgage rates. CEO J.K. Symancyk on a Dec. 2 analyst call said the jewelry giant experienced “a more broad-based softening in the jewelry…",
+          "sourceType": "rss",
+          "categoryHint": "Jewellery Industry",
+          "relevance": {
+            "scoreTotal": 0,
+            "recencyScore": 0,
+            "sourceWeight": 0,
+            "keywordBoost": 0,
+            "insightSignalBoost": 0,
+            "penalty": 0,
+            "matchedKeywords": []
+          },
+          "selection": {
+            "funnelVersion": "v2",
+            "tier": "lead",
+            "rank": 2,
+            "clusterId": "c0404",
+            "coverage": 2,
+            "triage": {
+              "type": "analysis",
+              "significance": 4,
+              "adRisk": "low",
+              "reason": "Signet’s trading update flags weaker bridal demand and store traffic."
+            },
+            "judge": {
+              "scores": {
+                "significance": 4,
+                "substance": 4,
+                "insight": 4,
+                "writing": 4,
+                "independence": 4
+              },
+              "quality": 4,
+              "why": "Signet cuts guidance as bridal demand weakens, signaling broader jewelry-market pressure despite improving margins and stronger holiday online sales."
+            },
+            "editorWhy": "Signet’s guidance cut and bridal weakness reveal demand pressures at a major jewellery retailer.",
+            "paywall": "not_paywalled"
+          },
+          "aiSummary": "Signet Jewelers reported weaker bridal sales and store traffic in its third quarter as economic pressures weighed on consumers.",
+          "translations": {
+            "da": {
+              "title": "Signet advarer om afmatning i smykkesalget, mens salget af brudesmykker falder",
+              "summary": "Signet Jewelers rapporterede om lavere salg af brudesmykker og færre besøgende i butikkerne i tredje kvartal, da økonomisk pres ramte forbrugerne."
+            },
+            "es": {
+              "title": "Signet advierte de una desaceleración en la venta de joyas ante la caída de las ventas nupciales",
+              "summary": "Signet Jewelers informó de menores ventas de joyas nupciales y menos visitas a sus tiendas en el tercer trimestre, debido a las presiones económicas sobre los consumidores."
+            }
+          }
+        },
+        {
+          "id": "fbajsr",
+          "title": "Chow Tai Fook targets global luxury status with ambitious expansion",
+          "url": "https://www.jewellermagazine.com/Article/15672/Chow-Tai-Fook-targets-global-luxury-status-with-ambitious-expansion",
+          "source": "Jeweller - Business News",
+          "published_at": "2026-11-30T13:00:00.000Z",
+          "ingested_at": "2026-12-02T00:03:57.125Z",
+          "snippet": "Hong Kong-based jewellery giant Chow Tai Fook is undertaking a major brand transformation, with ambitions to become one of the world's most well-known luxury brands ahead of its 100th anniversary in 2029.",
+          "sourceType": "rss",
+          "categoryHint": "Jewellery Industry",
+          "relevance": {
+            "scoreTotal": 0,
+            "recencyScore": 0,
+            "sourceWeight": 0,
+            "keywordBoost": 0,
+            "insightSignalBoost": 0,
+            "penalty": 0,
+            "matchedKeywords": []
+          },
+          "selection": {
+            "funnelVersion": "v2",
+            "tier": "lead",
+            "rank": 3,
+            "clusterId": "c1579",
+            "coverage": 1,
+            "triage": {
+              "type": "analysis",
+              "significance": 4,
+              "adRisk": "low",
+              "reason": "Major jeweller Chow Tai Fook's global luxury ambitions and brand transformation."
+            },
+            "judge": {
+              "scores": {
+                "significance": 4,
+                "substance": 3,
+                "insight": 3,
+                "writing": 4,
+                "independence": 3
+              },
+              "quality": 3.45,
+              "why": "A major jewellery competitor targets global luxury positioning, doubled international sales and more than 100 overseas stores."
+            },
+            "editorWhy": "Chow Tai Fook’s international expansion ambitions signal growing competition in global luxury jewellery.",
+            "paywall": "not_paywalled"
+          },
+          "aiSummary": "Chow Tai Fook is revamping its brand to become a globally recognised luxury name ahead of its 100th anniversary in 2029.",
+          "translations": {
+            "da": {
+              "title": "Chow Tai Fook sigter mod global luksusstatus med ambitiøs ekspansion",
+              "summary": "Chow Tai Fook fornyer sit brand for at blive et globalt anerkendt luksusnavn inden sit 100-årsjubilæum i 2029."
+            },
+            "es": {
+              "title": "Chow Tai Fook aspira a convertirse en una marca de lujo global con una ambiciosa expansión",
+              "summary": "Chow Tai Fook está renovando su marca para convertirse en un nombre de lujo reconocido mundialmente antes de su centenario en 2029."
+            }
+          }
+        },
+        {
+          "id": "llp9gr",
+          "title": "Black Friday Jewelry Sales Rise 4.6%, Mastercard Says",
+          "url": "https://instoremag.com/black-friday-jewelry-sales-rise-4-6-mastercard-says/",
+          "source": "Instore Magazine",
+          "published_at": "2026-11-30T01:18:47.000Z",
+          "ingested_at": "2026-11-30T17:12:32.943Z",
+          "snippet": "Overall U.S. retail sales climbed 5.8% as in-store shopping posted its best Black Friday since 2022.",
+          "sourceType": "rss",
+          "categoryHint": "Jewellery Industry",
+          "relevance": {
+            "scoreTotal": 0,
+            "recencyScore": 0,
+            "sourceWeight": 0,
+            "keywordBoost": 0,
+            "insightSignalBoost": 0,
+            "penalty": 0,
+            "matchedKeywords": []
+          },
+          "selection": {
+            "funnelVersion": "v2",
+            "tier": "lead",
+            "rank": 4,
+            "clusterId": "c0247",
+            "coverage": 1,
+            "triage": {
+              "type": "analysis",
+              "significance": 3,
+              "adRisk": "low",
+              "reason": "Black Friday jewelry sales data offers a useful U.S. demand signal."
+            },
+            "judge": {
+              "scores": {
+                "significance": 4,
+                "substance": 4,
+                "insight": 3,
+                "writing": 4,
+                "independence": 4
+              },
+              "quality": 3.8,
+              "why": "US Black Friday jewelry sales provide a timely holiday demand benchmark, with online growth outpacing stores despite declining foot traffic."
+            },
+            "editorWhy": "Black Friday sales offer a timely holiday demand benchmark, including ecommerce’s relative strength.",
+            "paywall": "not_paywalled"
+          },
+          "aiSummary": "Black Friday jewellery sales rose 4.6%, trailing the 5.8% increase in overall U.S. retail sales.",
+          "translations": {
+            "da": {
+              "title": "Black Friday-salget af smykker steg med 4,6 %, oplyser Mastercard",
+              "summary": "Black Friday-salget af smykker steg med 4,6 % og lå dermed under den samlede stigning på 5,8 % i detailsalget i USA."
+            },
+            "es": {
+              "title": "Las ventas de joyería en Black Friday aumentan un 4,6 %, según Mastercard",
+              "summary": "Las ventas de joyería en Black Friday aumentaron un 4,6 %, por debajo del incremento del 5,8 % en las ventas minoristas totales de EE. UU."
+            }
+          }
+        },
+        {
+          "id": "98voky",
+          "title": "November Jewelry Sales Return to Growth, Up 5% After Flat October",
+          "url": "https://instoremag.com/november-2026-jewelry-sales-edge-retail-academy/",
+          "source": "Instore Magazine",
+          "published_at": "2026-12-04T02:06:42.000Z",
+          "ingested_at": "2026-12-04T06:09:18.578Z",
+          "snippet": "Bigger tickets offset fewer pieces sold, and the West posts the strongest regional gain.",
+          "sourceType": "rss",
+          "categoryHint": "Jewellery Industry",
+          "relevance": {
+            "scoreTotal": 0,
+            "recencyScore": 0,
+            "sourceWeight": 0,
+            "keywordBoost": 0,
+            "insightSignalBoost": 0,
+            "penalty": 0,
+            "matchedKeywords": []
+          },
+          "selection": {
+            "funnelVersion": "v2",
+            "tier": "lead",
+            "rank": 5,
+            "clusterId": "c0271",
+            "coverage": 1,
+            "triage": {
+              "type": "analysis",
+              "significance": 3,
+              "adRisk": "low",
+              "reason": "New jewelry sales data provides a useful snapshot of US demand."
+            },
+            "judge": {
+              "scores": {
+                "significance": 4,
+                "substance": 4,
+                "insight": 3,
+                "writing": 3,
+                "independence": 3
+              },
+              "quality": 3.55,
+              "why": "November jewelry sales rose 5% despite falling volumes, highlighting higher-ticket dependence heading into December; panel methodology is unspecified."
+            },
+            "editorWhy": "November growth masks declining volumes, highlighting retailers’ dependence on higher transaction values.",
+            "paywall": "not_paywalled"
+          },
+          "aiSummary": "Jewellery sales rose 5% in November after a flat October, as higher spending per purchase offset fewer pieces sold.",
+          "translations": {
+            "da": {
+              "title": "Smykkesalget vendte tilbage til vækst i november med en stigning på 5 % efter en flad oktober",
+              "summary": "Smykkesalget steg 5 % i november efter en flad oktober, da højere forbrug pr. køb opvejede, at der blev solgt færre smykker."
+            },
+            "es": {
+              "title": "Las ventas de joyería volvieron a crecer en noviembre, con un alza del 5 % tras un octubre sin cambios",
+              "summary": "Las ventas de joyería aumentaron un 5 % en noviembre tras un octubre sin cambios, ya que el mayor gasto por compra compensó la venta de menos piezas."
+            }
+          }
+        },
+        {
+          "id": "wd5mcs",
+          "title": "RJC issues new guidance on laboratory-grown diamond traceability",
+          "url": "https://www.retail-jeweller.com/news-and-insight/rjc-issues-new-guidance-on-laboratory-grown-diamond-traceability-04-12-2026/",
+          "source": "Retail Jeweller UK",
+          "published_at": "2026-12-04T08:30:46.000Z",
+          "ingested_at": "2026-12-05T14:34:33.821Z",
+          "snippet": "Retail Jeweller\nRJC issues new guidance on laboratory-grown diamond traceability\nThe Responsible Jewellery Council (RJC) has published new supplementary guidance on laboratory-grown diamond traceability claims, alongside announcing additional time for affected members to implement its Laboratory Grown Materials Standard (LGMS).\nRJC issues new guidance on laboratory-grown diamond traceability\nRuth Faulkner",
+          "sourceType": "rss",
+          "categoryHint": "Jewellery Industry",
+          "relevance": {
+            "scoreTotal": 0,
+            "recencyScore": 0,
+            "sourceWeight": 0,
+            "keywordBoost": 0,
+            "insightSignalBoost": 0,
+            "penalty": 0,
+            "matchedKeywords": []
+          },
+          "selection": {
+            "funnelVersion": "v2",
+            "tier": "more",
+            "rank": 6,
+            "clusterId": "c1738",
+            "coverage": 1,
+            "triage": {
+              "type": "hard_news",
+              "significance": 4,
+              "adRisk": "low",
+              "reason": "RJC guidance and an implementation extension affect lab-grown diamond traceability claims."
+            },
+            "judge": {
+              "scores": {
+                "significance": 4,
+                "substance": 2,
+                "insight": 1,
+                "writing": 3,
+                "independence": 3
+              },
+              "quality": 2.75,
+              "why": "New traceability guidance and extended implementation timing affect compliance and claims for RJC members handling laboratory-grown diamonds."
+            },
+            "editorWhy": "New laboratory-grown diamond traceability guidance affects compliance planning and product claims.",
+            "paywall": "unknown"
+          },
+          "aiSummary": "The Responsible Jewellery Council published guidance on laboratory-grown diamond traceability claims and gave affected members more time to meet its Laboratory Grown Materials Standard.",
+          "translations": {
+            "da": {
+              "title": "RJC udgiver ny vejledning om sporbarhed for laboratoriedyrkede diamanter",
+              "summary": "Responsible Jewellery Council har offentliggjort vejledning om sporbarhedspåstande for laboratoriedyrkede diamanter og givet berørte medlemmer mere tid til at opfylde organisationens Laboratory Grown Materials Standard."
+            },
+            "es": {
+              "title": "RJC publica nuevas directrices sobre la trazabilidad de los diamantes cultivados en laboratorio",
+              "summary": "Responsible Jewellery Council publicó directrices sobre las declaraciones de trazabilidad de los diamantes cultivados en laboratorio y concedió más tiempo a los miembros afectados para cumplir su Laboratory Grown Materials Standard."
+            }
+          }
+        },
+        {
+          "id": "prijhl",
+          "title": "Luk Fook latest Hong Kong retailer to probe alleged data breach",
+          "url": "https://insideretail.asia/2026/12/01/luk-fook-latest-hong-kong-retailer-to-probe-alleged-data-breach/",
+          "source": "Inside Retail Asia",
+          "published_at": "2026-12-01T04:06:33.000Z",
+          "ingested_at": "2026-12-02T00:03:57.125Z",
+          "snippet": "The development follows separate data security incidents involving Chow Sang Sang and Sogo. \nThe post Luk Fook latest Hong Kong retailer to probe alleged data breach appeared first on Inside Retail Asia.",
+          "sourceType": "rss",
+          "relevance": {
+            "scoreTotal": 0,
+            "recencyScore": 0,
+            "sourceWeight": 0,
+            "keywordBoost": 0,
+            "insightSignalBoost": 0,
+            "penalty": 0,
+            "matchedKeywords": []
+          },
+          "selection": {
+            "funnelVersion": "v2",
+            "tier": "more",
+            "rank": 7,
+            "clusterId": "c0223",
+            "coverage": 1,
+            "triage": {
+              "type": "hard_news",
+              "significance": 3,
+              "adRisk": "low",
+              "reason": "Hong Kong jeweller Luk Fook investigates a data breach amid similar incidents at retailers."
+            },
+            "judge": {
+              "scores": {
+                "significance": 3,
+                "substance": 3,
+                "insight": 2,
+                "writing": 4,
+                "independence": 3
+              },
+              "quality": 2.9,
+              "why": "An alleged customer-data breach raises cybersecurity concerns for jewellery retailers, following similar incidents at other Hong Kong chains."
+            },
+            "editorWhy": "An alleged customer-data breach underscores cybersecurity risks for jewellery retailers.",
+            "paywall": "not_paywalled"
+          },
+          "aiSummary": "Luk Fook is investigating an alleged data breach following separate data security incidents at Chow Sang Sang and Sogo.",
+          "translations": {
+            "da": {
+              "title": "Luk Fook er den seneste detailhandler i Hongkong, der undersøger et påstået databrud",
+              "summary": "Luk Fook undersøger et påstået databrud efter separate datasikkerhedshændelser hos Chow Sang Sang og Sogo."
+            },
+            "es": {
+              "title": "Luk Fook, el último minorista de Hong Kong en investigar una supuesta filtración de datos",
+              "summary": "Luk Fook está investigando una supuesta filtración de datos tras incidentes de seguridad de datos independientes en Chow Sang Sang y Sogo."
+            }
+          }
+        }
+      ]
+    }
+  },
+  "oneSentenceSummary": "Inditex grew sales 8.4%. Blaming slow sales on shoppers is a poor excuse for selling things they don't want.",
+  "keyThemes": [
+    "Anthropic frontier model pause",
+    "Gemini 4 Live",
+    "Kering branded jewelry growth",
+    "Signet bridal sales slowdown",
+    "Cyber Monday online sales growth"
+  ],
+  "editorialTake": "Kering plans to double its jewellery business by 2030. Does current demand support that expansion?\n\nJewellery sales rose 5% in November after a flat October. Higher spending per purchase offset fewer pieces sold. Kering’s targets include €1 billion in sales for Boucheron and tripling Gucci jewellery sales.\n\nSignet reported weaker bridal sales and store traffic in its third quarter. Economic pressures weighed on its customers. The broader sales increase gives bridal jewellers no clear measure of demand for their own products.",
+  "editorialTakeFormat": "open-question",
+  "coverImageUrl": "/weekly-images/2026-W49.png",
+  "coverImageAlt": "Weekly cover illustration for 2026-W49"
+}

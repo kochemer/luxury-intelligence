@@ -1236,5 +1236,24 @@
     "cached_at": "2026-11-30T19:11:05.931Z",
     "model": "gpt-6-luna",
     "version": "3.2"
+  },
+  "2026-W49:bb9412235ba1": {
+    "keyThemes": [
+      "Anthropic frontier model pause",
+      "Gemini 4 Live",
+      "Kering branded jewelry growth",
+      "Signet bridal sales slowdown",
+      "Cyber Monday online sales growth"
+    ],
+    "oneSentenceSummary": "Inditex grew sales 8.4%. Blaming slow sales on shoppers is a poor excuse for selling things they don't want.",
+    "summaryCandidates": [
+      "Vinted is chasing a €16 billion price tag. Luxury brands will want their cut of every secondhand bag.",
+      "Kering wants more jewellery as Signet's bridal sales weaken. Buying growth gets expensive when shoppers pull back.",
+      "Inditex grew sales 8.4%. Blaming slow sales on shoppers is a poor excuse for selling things they don't want.",
+      "Westfield and shopping bots are chasing the same prize. There is more money in steering shoppers than in selling to them."
+    ],
+    "cached_at": "2026-12-07T19:15:31.146Z",
+    "model": "gpt-6-luna",
+    "version": "3.2"
   }
 }

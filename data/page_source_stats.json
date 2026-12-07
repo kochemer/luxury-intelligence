@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-11-30T18:49:22.203Z",
+  "timestamp": "2026-12-07T18:53:55.651Z",
   "sources": [
     {
       "sourceName": "BoF - News (The News in Brief)",
@@ -38,23 +38,23 @@
       "pagesFetched": 1,
       "fetchStatus": 200,
       "itemsMatched": 175,
-      "articlesExtracted": 2,
+      "articlesExtracted": 1,
       "rejectedNoDate": 0,
       "rejectedInvalidDate": 0,
       "rejectedNoTitle": 0,
       "rejectedNoUrl": 0,
-      "rejectedDuplicate": 173,
+      "rejectedDuplicate": 174,
       "rejectedSelectorMiss": 0,
-      "articlesKept": 2,
-      "yieldPercentage": 1.1428571428571428,
+      "articlesKept": 1,
+      "yieldPercentage": 0.5714285714285714,
       "failures": []
     }
   ],
   "summary": {
     "totalPagesFetched": 3,
     "totalItemsMatched": 199,
-    "totalArticlesExtracted": 2,
-    "totalArticlesKept": 2,
-    "overallYieldPercentage": 1.0050251256281406
+    "totalArticlesExtracted": 1,
+    "totalArticlesKept": 1,
+    "overallYieldPercentage": 0.5025125628140703
   }
 }

@@ -1,0 +1,108 @@
+{
+  "week": "2026-W49",
+  "generatedAt": "2026-12-07T19:17:42.811Z",
+  "weeklyQuote": "Inditex grew sales 8.4%. Blaming slow sales on shoppers is a poor excuse for selling things they don't want.",
+  "editorialTake": "Kering plans to double its jewellery business by 2030. Does current demand support that expansion?\n\nJewellery sales rose 5% in November after a flat October. Higher spending per purchase offset fewer pieces sold. Kering’s targets include €1 billion in sales for Boucheron and tripling Gucci jewellery sales.\n\nSignet reported weaker bridal sales and store traffic in its third quarter. Economic pressures weighed on its customers. The broader sales increase gives bridal jewellers no clear measure of demand for their own products.",
+  "readOneThing": {
+    "title": "Vinted in talks to raise funding at €16 billion valuation",
+    "url": "https://www.theindustry.fashion/vinted-in-talks-to-raise-funding-at-e16-billion-valuation/?utm_source=rss&utm_medium=rss&utm_campaign=vinted-in-talks-to-raise-funding-at-e16-billion-valuation"
+  },
+  "items": [
+    {
+      "rank": 1,
+      "title": "Vinted in talks to raise funding at €16 billion valuation",
+      "url": "https://www.theindustry.fashion/vinted-in-talks-to-raise-funding-at-e16-billion-valuation/?utm_source=rss&utm_medium=rss&utm_campaign=vinted-in-talks-to-raise-funding-at-e16-billion-valuation",
+      "source": "The Industry.fashion",
+      "bullets": [
+        "Bloomberg reported that Vinted is holding private talks about raising new equity funding, with the amount sought still unclear.",
+        "The proposed €16 billion valuation would double April’s €8 billion level, when an €880 million share sale benefited employees and existing investors.",
+        "Vinted’s 2025 revenue rose 38% to €1.1 billion, while net profit fell 19% to €62 million as the company increased investment."
+      ],
+      "summary": "Vinted is in talks to raise funding at a €16 billion valuation, double its €8 billion valuation in April."
+    },
+    {
+      "rank": 2,
+      "title": "How Kering Plans to Become a Challenger Force in Branded Jewelry",
+      "url": "https://wwd.com/business-news/financial/kering-jewelry-target-2030-1239474813/",
+      "source": "WWD - Business News",
+      "bullets": [
+        "Kering plans to double its jewelry business by 2030, from around 1.2 billion euros in 2025.",
+        "Kering aims to expand its directly operated jewelry stores to 275 in the medium term, from 210 in September.",
+        "Kering’s jewelry revenue rose 11 percent on a comparable basis in the third quarter, while group revenue fell 1 percent."
+      ],
+      "summary": "Kering plans to more than double its jewellery profit margin in the medium term while growing market share."
+    },
+    {
+      "rank": 3,
+      "title": "OpenAI and Anthropic say they are speeding up efforts to prevent cryptography attacks",
+      "url": "https://www.cnbc.com/2026/12/06/openai-anthropic-accelerating-efforts-to-prevent-cryptography-attacks.html",
+      "source": "CNBC Technology",
+      "bullets": [
+        "OpenAI and Anthropic separately discovered weaknesses in internet encryption while testing unreleased AI models, but said they posed no immediate public threat.",
+        "Both companies moved their encryption upgrades from several years away to the first half of 2027, with critical systems scheduled earlier.",
+        "The National Security Agency urged businesses on Wednesday to upgrade encryption systems against security risks from artificial intelligence."
+      ],
+      "summary": "OpenAI and Anthropic are speeding up work to prevent attacks on internet encryption after finding weaknesses while testing unreleased AI models."
+    },
+    {
+      "rank": 4,
+      "title": "Louis Vuitton names new CEO to succeed Pietro Beccari",
+      "url": "https://www.theindustry.fashion/louis-vuitton-damien-bertrand-ceo/?utm_source=rss&utm_medium=rss&utm_campaign=louis-vuitton-damien-bertrand-ceo",
+      "source": "The Industry.fashion",
+      "bullets": [
+        "LVMH appointed Damien Bertrand to lead Louis Vuitton from 1 January 2027, with Pietro Beccari remaining chairman.",
+        "Bertrand has served as Louis Vuitton’s deputy chief executive since June 2025, following four years as Loro Piana’s chief executive.",
+        "LVMH’s fashion and leather goods sales fell 5% excluding currency and acquisition effects in the third quarter, amid weaker Chinese demand."
+      ],
+      "summary": "Louis Vuitton named a new CEO to replace Pietro Beccari, who stays as chairman and will focus on LVMH Fashion Group."
+    },
+    {
+      "rank": 5,
+      "title": "EXCLUSIVE: Unibail-Rodamco-Westfield Rebrands as Westfield Group, Expands Data and AI Strategy",
+      "url": "https://wwd.com/business-news/retail/westfield-group-rebrands-expands-ai-data-retail-strategy-1239469369/",
+      "source": "WWD - Business News",
+      "bullets": [
+        "Westfield Group’s new business name takes effect immediately, while shareholders will vote on the legal change at the 2027 general meeting.",
+        "Westfield uses Digeiz camera technology to measure shopping behavior in 23 European centers without facial recognition.",
+        "Westfield plans to launch Rise Plus in the second quarter of 2027, giving retailers direct access to store performance data."
+      ],
+      "summary": "Unibail-Rodamco-Westfield is rebranding as Westfield Group and developing data services for retailers."
+    },
+    {
+      "rank": 6,
+      "title": "Anthropic pauses frontier model releases, seeks AI regulation",
+      "url": "https://www.computerworld.com/article/4255101/anthropic-pauses-frontier-model-releases-seeks-ai-regulation.html",
+      "source": "Computerworld - Ecommerce",
+      "bullets": [
+        "Anthropic delayed training its next model from November to January while raising safety and security requirements, CEO Dario Amodei said.",
+        "Anthropic fixed more than 18,000 internal security issues, using its AI models to speed up finding and repairing vulnerabilities.",
+        "Amodei proposed federal legislation giving regulators power to block advanced AI releases and internal training runs through an administrative process."
+      ],
+      "summary": "Anthropic paused new model releases and delayed training its next model by at least six weeks to raise safety and security standards."
+    },
+    {
+      "rank": 7,
+      "title": "Luk Fook latest Hong Kong retailer to probe alleged data breach",
+      "url": "https://insideretail.asia/2026/12/01/luk-fook-latest-hong-kong-retailer-to-probe-alleged-data-breach/",
+      "source": "Inside Retail Asia",
+      "bullets": [
+        "Luk Fook Holdings hired cybersecurity consultants after a dark web seller claimed to have obtained its customer records.",
+        "The company reported the incident to Hong Kong police and the privacy commissioner, but has not confirmed any customer data was compromised.",
+        "The case follows separate incidents at Chow Sang Sang and Sogo, where 820,000 loyalty program members were potentially affected."
+      ],
+      "summary": "Luk Fook is investigating an alleged data breach following separate data security incidents at Chow Sang Sang and Sogo."
+    },
+    {
+      "rank": 8,
+      "title": "Cyber Monday raked in sales as shoppers sought out electronics",
+      "url": "https://www.retaildive.com/news/cyber-monday-sales-growth-electronics-purchases-shoppers/875993/",
+      "source": "Retail Dive",
+      "bullets": [
+        "U.S. shoppers spent $15.6 billion online on Cyber Monday, up 9.5% from last year, according to Adobe Analytics.",
+        "Adobe recorded peak Cyber Monday discounts of 24% on computers and 23% on televisions, measured against listed prices.",
+        "Traffic from AI tools to U.S. retail sites rose 91% from Cyber Monday 2025, according to Adobe."
+      ],
+      "summary": "U.S. Cyber Monday spending rose 9.5% year over year to $15.6 billion as shoppers sought electronics."
+    }
+  ]
+}

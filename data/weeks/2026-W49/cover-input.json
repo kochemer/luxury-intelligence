@@ -1,0 +1,39 @@
+{
+  "weekLabel": "2026-W49",
+  "homepageTopArticles": [
+    {
+      "title": "Louis Vuitton names new CEO to succeed Pietro Beccari",
+      "topic": "Luxury & Consumer",
+      "source": "The Industry.fashion",
+      "snippet": "Beccari stays on as Chairman and will focus on LVMH Fashion Group, as the handover lands after a quarter in which Louis Vuitton trailed the division's average amid weak Chinese demand.",
+      "aiSummary": "Louis Vuitton named a new CEO to replace Pietro Beccari, who stays as chairman and will focus on LVMH Fashion Group."
+    },
+    {
+      "title": "Authentic Brands Group Negotiating $1B Deal to Acquire True Religion",
+      "topic": "Luxury & Consumer",
+      "source": "WWD - Business News",
+      "snippet": "The brand management firm is reportedly in exclusive negotiations to acquire the brand, with a deal possible in January.",
+      "aiSummary": "Authentic Brands Group is in exclusive talks to buy True Religion for $1 billion, with a deal possible in January."
+    },
+    {
+      "title": "How Kering Plans to Become a Challenger Force in Branded Jewelry",
+      "topic": "Jewellery Industry",
+      "source": "WWD - Business News",
+      "snippet": "The French luxury group wants to grow market share and more than double its profit margin in the segment in the medium term.",
+      "aiSummary": "Kering plans to more than double its jewellery profit margin in the medium term while growing market share."
+    },
+    {
+      "title": "Vinted in talks to raise funding at €16 billion valuation",
+      "topic": "Ecommerce & Retail Tech",
+      "source": "The Industry.fashion",
+      "snippet": "The second-hand marketplace was valued at €8 billion in an April share sale that raised no new capital. Profits dipped last year as it invested in shipping, payments and new markets.",
+      "aiSummary": "Vinted is in talks to raise funding at a €16 billion valuation, double its €8 billion valuation in April."
+    }
+  ],
+  "chosenStory": "Vinted in talks to raise funding at €16 billion valuation",
+  "model": "gpt-image-2.5-sunburst",
+  "finalPrompt": "Candid documentary photograph, shot on a real camera: An appointment-only luxury resale salon with pale plaster walls, oak flooring and soft window daylight. In the middle of the frame, lower half, a small limestone plinth holds a scuffed cognac leather handbag inflated almost spherical, its short handles perched on top. Beside it stands a plain brass hand pump, hose connected through the nearly closed zipper. The pair occupies less than a third of the image width. Blank wall above. Real leather creases, scratches, natural shadows. No writing.\n\nCRITICAL CONSTRAINTS (must be strictly avoided):\n- people, person, human, man, woman, child, crowd, hands, fingers, face, faces, body, silhouette, text, letters, numbers, signage, labels, price tags, screens, UI, dashboards, holograms, floating icons, watermarks, unrelated brand logos, cartoon, illustration, CGI, 3D render, anime, video game render, AI look, plastic, waxy skin, over-smooth, over-saturated, HDR glow, glossy studio, perfectly symmetrical, airbrushed, diamond, diamonds, gemstone, gemstones, precious stones, jewelry close-up, jewelry product shot, diamond ring, diamond necklace, diamond earring, jeweled, sparkling gemstone, dramatic spotlight, glowing edges, rim lighting, vignette, cinematic color grade, blurred background, bokeh, vehicles, warehouses, cardboard boxes, piles of handbags, extra pumps, balloon strings, rubber balloon\n\nThis must look like a genuine photograph taken by a person for a magazine — NOT AI-generated, not CGI, not a 3D render. Natural available light with real shadows and true reflections. Real materials with real texture: dust, wear, fingerprints, slight clutter, small imperfections and natural asymmetry. Slightly imperfect, candid framing. Avoid the AI look — no waxy/plastic surfaces, no over-smoothing, no over-saturation or HDR glow, no glossy studio perfection. Fill the entire frame edge to edge — no black bars, no empty edges.\n\nFraming: the subject of the photo is small and sits in the middle of the frame from left to right and in the lower half from top to bottom, with calm, empty background in the top third and generous space on both sides. Nothing important near the left or right edges or the top of the frame.\n\nDo not include: any people or human body parts; any text, labels, signage, screens, UI, or logos; diamonds or gemstones; CGI lighting, dramatic spotlights, or blurred vignette backgrounds.",
+  "imageSize": "1536x1024",
+  "outputPath": "/weekly-images/2026-W49.png",
+  "generatedAt": "2026-12-07T19:22:54.726Z"
+}
