@@ -1,0 +1,861 @@
+{
+  "version": 1,
+  "pulledAtISO": "2026-12-13T23:44:47.845Z",
+  "siteUrl": "https://luxury-intel.com/",
+  "windows": {
+    "current": {
+      "start": "2026-11-13",
+      "end": "2026-12-10"
+    },
+    "previous": {
+      "start": "2026-10-16",
+      "end": "2026-11-12"
+    }
+  },
+  "totals": {
+    "current": {
+      "clicks": 2,
+      "impressions": 284,
+      "ctr": 0.007042253521126761,
+      "position": 25.654929577464788,
+      "days": 28
+    },
+    "previous": {
+      "clicks": 8,
+      "impressions": 160,
+      "ctr": 0.05,
+      "position": 26.13125,
+      "days": 28
+    }
+  },
+  "pages": [
+    {
+      "keys": [
+        "https://luxury-intel.com/about"
+      ],
+      "clicks": 1,
+      "impressions": 73,
+      "ctr": 0.0136986301369863,
+      "position": 7.136986301369863
+    },
+    {
+      "keys": [
+        "https://luxury-intel.com/archive"
+      ],
+      "clicks": 1,
+      "impressions": 14,
+      "ctr": 0.07142857142857142,
+      "position": 14.571428571428571
+    },
+    {
+      "keys": [
+        "https://luxury-intel.com/"
+      ],
+      "clicks": 0,
+      "impressions": 76,
+      "ctr": 0,
+      "position": 19.263157894736842
+    },
+    {
+      "keys": [
+        "https://luxury-intel.com/da/archive"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 9
+    },
+    {
+      "keys": [
+        "https://luxury-intel.com/digest/august-2026-week-32"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 4
+    },
+    {
+      "keys": [
+        "https://luxury-intel.com/digest/august-2026-week-33"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 9
+    },
+    {
+      "keys": [
+        "https://luxury-intel.com/digest/june-2026-week-24"
+      ],
+      "clicks": 0,
+      "impressions": 8,
+      "ctr": 0,
+      "position": 8.5
+    },
+    {
+      "keys": [
+        "https://luxury-intel.com/digest/march-2026-week-12"
+      ],
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 10
+    },
+    {
+      "keys": [
+        "https://luxury-intel.com/digest/november-2026-week-46"
+      ],
+      "clicks": 0,
+      "impressions": 14,
+      "ctr": 0,
+      "position": 6.5
+    },
+    {
+      "keys": [
+        "https://luxury-intel.com/digest/november-2026-week-47"
+      ],
+      "clicks": 0,
+      "impressions": 19,
+      "ctr": 0,
+      "position": 11.052631578947368
+    },
+    {
+      "keys": [
+        "https://luxury-intel.com/digest/november-2026-week-48"
+      ],
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 12
+    },
+    {
+      "keys": [
+        "https://luxury-intel.com/digest/october-2026-week-41"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 7
+    },
+    {
+      "keys": [
+        "https://luxury-intel.com/digest/october-2026-week-42"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 7
+    },
+    {
+      "keys": [
+        "https://luxury-intel.com/digest/october-2026-week-43"
+      ],
+      "clicks": 0,
+      "impressions": 18,
+      "ctr": 0,
+      "position": 8.11111111111111
+    },
+    {
+      "keys": [
+        "https://luxury-intel.com/digest/september-2026-week-36"
+      ],
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "position": 4
+    },
+    {
+      "keys": [
+        "https://luxury-intel.com/digest/september-2026-week-37"
+      ],
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 4
+    },
+    {
+      "keys": [
+        "https://luxury-intel.com/digest/september-2026-week-38"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 2
+    },
+    {
+      "keys": [
+        "https://luxury-intel.com/es/about"
+      ],
+      "clicks": 0,
+      "impressions": 4,
+      "ctr": 0,
+      "position": 1.75
+    },
+    {
+      "keys": [
+        "https://luxury-intel.com/es/archive"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 8
+    },
+    {
+      "keys": [
+        "https://luxury-intel.com/markets/jewellery"
+      ],
+      "clicks": 0,
+      "impressions": 10,
+      "ctr": 0,
+      "position": 39
+    },
+    {
+      "keys": [
+        "https://luxury-intel.com/markets/luxury"
+      ],
+      "clicks": 0,
+      "impressions": 73,
+      "ctr": 0,
+      "position": 59.47945205479452
+    },
+    {
+      "keys": [
+        "https://luxury-intel.com/methodology"
+      ],
+      "clicks": 0,
+      "impressions": 5,
+      "ctr": 0,
+      "position": 6.8
+    },
+    {
+      "keys": [
+        "https://luxury-intel.com/subscribe"
+      ],
+      "clicks": 0,
+      "impressions": 5,
+      "ctr": 0,
+      "position": 4.6
+    },
+    {
+      "keys": [
+        "https://luxury-intel.com/terms"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 6
+    }
+  ],
+  "queries": [
+    {
+      "keys": [
+        "ai in luxury ecommerce"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 73
+    },
+    {
+      "keys": [
+        "evaluate the home goods & furnishing retail company home depot on designer jewelry & watches"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 2
+    },
+    {
+      "keys": [
+        "evaluate the home goods & furnishing retail company target on designer jewelry & watches"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 2
+    },
+    {
+      "keys": [
+        "fashion industry intelligence publications to subscribe to"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 1
+    },
+    {
+      "keys": [
+        "is billy grace worth it for growing ecommerce brands?"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 8
+    },
+    {
+      "keys": [
+        "jewelry business news"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 65
+    },
+    {
+      "keys": [
+        "jewelry market news weekly"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 43
+    },
+    {
+      "keys": [
+        "jewelry market updates"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 66
+    },
+    {
+      "keys": [
+        "jewelry retail news"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 82
+    },
+    {
+      "keys": [
+        "luxury brand updates"
+      ],
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 59
+    },
+    {
+      "keys": [
+        "luxury brands in perplexity"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 72
+    },
+    {
+      "keys": [
+        "luxury ecommerce ai"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 30
+    },
+    {
+      "keys": [
+        "luxury ecommerce solutions"
+      ],
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "position": 62.333333333333336
+    },
+    {
+      "keys": [
+        "luxury fashion news"
+      ],
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "position": 74
+    },
+    {
+      "keys": [
+        "luxury goods news today"
+      ],
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "position": 80
+    },
+    {
+      "keys": [
+        "luxury industry news"
+      ],
+      "clicks": 0,
+      "impressions": 5,
+      "ctr": 0,
+      "position": 59.6
+    },
+    {
+      "keys": [
+        "luxury industry news today"
+      ],
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "position": 69.66666666666667
+    },
+    {
+      "keys": [
+        "luxury market news"
+      ],
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "position": 42.666666666666664
+    },
+    {
+      "keys": [
+        "luxury marketing news"
+      ],
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 64
+    },
+    {
+      "keys": [
+        "luxury news"
+      ],
+      "clicks": 0,
+      "impressions": 13,
+      "ctr": 0,
+      "position": 82.46153846153847
+    },
+    {
+      "keys": [
+        "luxury news today"
+      ],
+      "clicks": 0,
+      "impressions": 4,
+      "ctr": 0,
+      "position": 79
+    },
+    {
+      "keys": [
+        "luxury retail data solutions"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 2
+    },
+    {
+      "keys": [
+        "luxury retail news"
+      ],
+      "clicks": 0,
+      "impressions": 8,
+      "ctr": 0,
+      "position": 60.375
+    },
+    {
+      "keys": [
+        "rank the top luxury jewellery brands by customer satisfaction pricing"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 6
+    },
+    {
+      "keys": [
+        "retailers with transparent shipping policies for high-value electronics"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 49
+    },
+    {
+      "keys": [
+        "which companies manufacture luxury jewelry vending machines for high-end retail locations?"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 4
+    },
+    {
+      "keys": [
+        "which firms have shipped ai products for luxury retail?"
+      ],
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 7
+    },
+    {
+      "keys": [
+        "which luxury brands deliver to p.o. box addresses?"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 3
+    },
+    {
+      "keys": [
+        "which luxury brands let you track repair status online?"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 4
+    },
+    {
+      "keys": [
+        "which luxury jewelry retailers are trusted for major purchases?"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 5
+    },
+    {
+      "keys": [
+        "which luxury jewelry stores offer one-on-one clienteling experiences?"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 6
+    },
+    {
+      "keys": [
+        "which sites make it easy to track luxury fashion prices?"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 5
+    }
+  ],
+  "queryPages": [
+    {
+      "keys": [
+        "ai in luxury ecommerce",
+        "https://luxury-intel.com/"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 73
+    },
+    {
+      "keys": [
+        "evaluate the home goods & furnishing retail company home depot on designer jewelry & watches",
+        "https://luxury-intel.com/"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 2
+    },
+    {
+      "keys": [
+        "evaluate the home goods & furnishing retail company target on designer jewelry & watches",
+        "https://luxury-intel.com/"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 2
+    },
+    {
+      "keys": [
+        "fashion industry intelligence publications to subscribe to",
+        "https://luxury-intel.com/"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 1
+    },
+    {
+      "keys": [
+        "is billy grace worth it for growing ecommerce brands?",
+        "https://luxury-intel.com/digest/october-2026-week-43"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 8
+    },
+    {
+      "keys": [
+        "jewelry business news",
+        "https://luxury-intel.com/markets/jewellery"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 65
+    },
+    {
+      "keys": [
+        "jewelry market news weekly",
+        "https://luxury-intel.com/markets/jewellery"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 43
+    },
+    {
+      "keys": [
+        "jewelry market updates",
+        "https://luxury-intel.com/markets/jewellery"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 66
+    },
+    {
+      "keys": [
+        "jewelry retail news",
+        "https://luxury-intel.com/markets/jewellery"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 82
+    },
+    {
+      "keys": [
+        "luxury brand updates",
+        "https://luxury-intel.com/markets/luxury"
+      ],
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 59
+    },
+    {
+      "keys": [
+        "luxury brands in perplexity",
+        "https://luxury-intel.com/"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 72
+    },
+    {
+      "keys": [
+        "luxury ecommerce ai",
+        "https://luxury-intel.com/"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 30
+    },
+    {
+      "keys": [
+        "luxury ecommerce solutions",
+        "https://luxury-intel.com/"
+      ],
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "position": 62.333333333333336
+    },
+    {
+      "keys": [
+        "luxury fashion news",
+        "https://luxury-intel.com/markets/luxury"
+      ],
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "position": 74
+    },
+    {
+      "keys": [
+        "luxury goods news today",
+        "https://luxury-intel.com/markets/luxury"
+      ],
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "position": 80
+    },
+    {
+      "keys": [
+        "luxury industry news",
+        "https://luxury-intel.com/markets/luxury"
+      ],
+      "clicks": 0,
+      "impressions": 5,
+      "ctr": 0,
+      "position": 59.6
+    },
+    {
+      "keys": [
+        "luxury industry news today",
+        "https://luxury-intel.com/markets/luxury"
+      ],
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "position": 69.66666666666667
+    },
+    {
+      "keys": [
+        "luxury market news",
+        "https://luxury-intel.com/markets/luxury"
+      ],
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "position": 42.666666666666664
+    },
+    {
+      "keys": [
+        "luxury marketing news",
+        "https://luxury-intel.com/markets/luxury"
+      ],
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 64
+    },
+    {
+      "keys": [
+        "luxury news",
+        "https://luxury-intel.com/markets/luxury"
+      ],
+      "clicks": 0,
+      "impressions": 13,
+      "ctr": 0,
+      "position": 82.46153846153847
+    },
+    {
+      "keys": [
+        "luxury news today",
+        "https://luxury-intel.com/markets/luxury"
+      ],
+      "clicks": 0,
+      "impressions": 4,
+      "ctr": 0,
+      "position": 79
+    },
+    {
+      "keys": [
+        "luxury retail data solutions",
+        "https://luxury-intel.com/"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 2
+    },
+    {
+      "keys": [
+        "luxury retail news",
+        "https://luxury-intel.com/markets/luxury"
+      ],
+      "clicks": 0,
+      "impressions": 8,
+      "ctr": 0,
+      "position": 60.375
+    },
+    {
+      "keys": [
+        "rank the top luxury jewellery brands by customer satisfaction pricing",
+        "https://luxury-intel.com/"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 6
+    },
+    {
+      "keys": [
+        "retailers with transparent shipping policies for high-value electronics",
+        "https://luxury-intel.com/"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 49
+    },
+    {
+      "keys": [
+        "which companies manufacture luxury jewelry vending machines for high-end retail locations?",
+        "https://luxury-intel.com/"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 4
+    },
+    {
+      "keys": [
+        "which firms have shipped ai products for luxury retail?",
+        "https://luxury-intel.com/"
+      ],
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 7
+    },
+    {
+      "keys": [
+        "which luxury brands deliver to p.o. box addresses?",
+        "https://luxury-intel.com/"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 3
+    },
+    {
+      "keys": [
+        "which luxury brands let you track repair status online?",
+        "https://luxury-intel.com/"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 4
+    },
+    {
+      "keys": [
+        "which luxury jewelry retailers are trusted for major purchases?",
+        "https://luxury-intel.com/"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 5
+    },
+    {
+      "keys": [
+        "which luxury jewelry stores offer one-on-one clienteling experiences?",
+        "https://luxury-intel.com/"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 6
+    },
+    {
+      "keys": [
+        "which sites make it easy to track luxury fashion prices?",
+        "https://luxury-intel.com/"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 5
+    }
+  ]
+}

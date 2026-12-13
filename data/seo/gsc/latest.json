@@ -1,69 +1,60 @@
 {
   "version": 1,
-  "pulledAtISO": "2026-12-06T17:02:12.471Z",
+  "pulledAtISO": "2026-12-13T23:44:47.845Z",
   "siteUrl": "https://luxury-intel.com/",
   "windows": {
     "current": {
-      "start": "2026-11-06",
-      "end": "2026-12-03"
+      "start": "2026-11-13",
+      "end": "2026-12-10"
     },
     "previous": {
-      "start": "2026-10-09",
-      "end": "2026-11-05"
+      "start": "2026-10-16",
+      "end": "2026-11-12"
     }
   },
   "totals": {
     "current": {
-      "clicks": 5,
-      "impressions": 248,
-      "ctr": 0.020161290322580645,
-      "position": 28.68951612903226,
+      "clicks": 2,
+      "impressions": 284,
+      "ctr": 0.007042253521126761,
+      "position": 25.654929577464788,
       "days": 28
     },
     "previous": {
-      "clicks": 5,
-      "impressions": 205,
-      "ctr": 0.024390243902439025,
-      "position": 12,
+      "clicks": 8,
+      "impressions": 160,
+      "ctr": 0.05,
+      "position": 26.13125,
       "days": 28
     }
   },
   "pages": [
     {
       "keys": [
-        "https://luxury-intel.com/"
-      ],
-      "clicks": 2,
-      "impressions": 72,
-      "ctr": 0.027777777777777776,
-      "position": 22.13888888888889
-    },
-    {
-      "keys": [
         "https://luxury-intel.com/about"
       ],
       "clicks": 1,
-      "impressions": 55,
-      "ctr": 0.01818181818181818,
-      "position": 5.509090909090909
+      "impressions": 73,
+      "ctr": 0.0136986301369863,
+      "position": 7.136986301369863
     },
     {
       "keys": [
         "https://luxury-intel.com/archive"
       ],
       "clicks": 1,
-      "impressions": 12,
-      "ctr": 0.08333333333333333,
-      "position": 3.9166666666666665
+      "impressions": 14,
+      "ctr": 0.07142857142857142,
+      "position": 14.571428571428571
     },
     {
       "keys": [
-        "https://luxury-intel.com/digest/october-2026-week-43"
+        "https://luxury-intel.com/"
       ],
-      "clicks": 1,
-      "impressions": 17,
-      "ctr": 0.058823529411764705,
-      "position": 6.823529411764706
+      "clicks": 0,
+      "impressions": 76,
+      "ctr": 0,
+      "position": 19.263157894736842
     },
     {
       "keys": [
@@ -73,6 +64,15 @@
       "impressions": 1,
       "ctr": 0,
       "position": 9
+    },
+    {
+      "keys": [
+        "https://luxury-intel.com/digest/august-2026-week-32"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 4
     },
     {
       "keys": [
@@ -88,9 +88,9 @@
         "https://luxury-intel.com/digest/june-2026-week-24"
       ],
       "clicks": 0,
-      "impressions": 6,
+      "impressions": 8,
       "ctr": 0,
-      "position": 10.333333333333334
+      "position": 8.5
     },
     {
       "keys": [
@@ -115,9 +115,9 @@
         "https://luxury-intel.com/digest/november-2026-week-47"
       ],
       "clicks": 0,
-      "impressions": 18,
+      "impressions": 19,
       "ctr": 0,
-      "position": 11.61111111111111
+      "position": 11.052631578947368
     },
     {
       "keys": [
@@ -148,10 +148,19 @@
     },
     {
       "keys": [
+        "https://luxury-intel.com/digest/october-2026-week-43"
+      ],
+      "clicks": 0,
+      "impressions": 18,
+      "ctr": 0,
+      "position": 8.11111111111111
+    },
+    {
+      "keys": [
         "https://luxury-intel.com/digest/september-2026-week-36"
       ],
       "clicks": 0,
-      "impressions": 2,
+      "impressions": 3,
       "ctr": 0,
       "position": 4
     },
@@ -160,9 +169,9 @@
         "https://luxury-intel.com/digest/september-2026-week-37"
       ],
       "clicks": 0,
-      "impressions": 4,
+      "impressions": 2,
       "ctr": 0,
-      "position": 7
+      "position": 4
     },
     {
       "keys": [
@@ -193,21 +202,30 @@
     },
     {
       "keys": [
+        "https://luxury-intel.com/markets/jewellery"
+      ],
+      "clicks": 0,
+      "impressions": 10,
+      "ctr": 0,
+      "position": 39
+    },
+    {
+      "keys": [
         "https://luxury-intel.com/markets/luxury"
       ],
       "clicks": 0,
-      "impressions": 76,
+      "impressions": 73,
       "ctr": 0,
-      "position": 63.4078947368421
+      "position": 59.47945205479452
     },
     {
       "keys": [
         "https://luxury-intel.com/methodology"
       ],
       "clicks": 0,
-      "impressions": 6,
+      "impressions": 5,
       "ctr": 0,
-      "position": 5.833333333333333
+      "position": 6.8
     },
     {
       "keys": [
@@ -231,12 +249,12 @@
   "queries": [
     {
       "keys": [
-        "luxury intelligence"
+        "ai in luxury ecommerce"
       ],
-      "clicks": 1,
+      "clicks": 0,
       "impressions": 1,
-      "ctr": 1,
-      "position": 2
+      "ctr": 0,
+      "position": 73
     },
     {
       "keys": [
@@ -261,9 +279,9 @@
         "fashion industry intelligence publications to subscribe to"
       ],
       "clicks": 0,
-      "impressions": 2,
+      "impressions": 1,
       "ctr": 0,
-      "position": 40
+      "position": 1
     },
     {
       "keys": [
@@ -276,21 +294,57 @@
     },
     {
       "keys": [
-        "luxury brand updates"
+        "jewelry business news"
       ],
       "clicks": 0,
       "impressions": 1,
       "ctr": 0,
-      "position": 60
+      "position": 65
     },
     {
       "keys": [
-        "luxury database price comparison"
+        "jewelry market news weekly"
       ],
       "clicks": 0,
       "impressions": 1,
       "ctr": 0,
-      "position": 5
+      "position": 43
+    },
+    {
+      "keys": [
+        "jewelry market updates"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 66
+    },
+    {
+      "keys": [
+        "jewelry retail news"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 82
+    },
+    {
+      "keys": [
+        "luxury brand updates"
+      ],
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 59
+    },
+    {
+      "keys": [
+        "luxury brands in perplexity"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 72
     },
     {
       "keys": [
@@ -306,18 +360,18 @@
         "luxury ecommerce solutions"
       ],
       "clicks": 0,
-      "impressions": 11,
+      "impressions": 3,
       "ctr": 0,
-      "position": 71.9090909090909
+      "position": 62.333333333333336
     },
     {
       "keys": [
         "luxury fashion news"
       ],
       "clicks": 0,
-      "impressions": 2,
+      "impressions": 3,
       "ctr": 0,
-      "position": 86.5
+      "position": 74
     },
     {
       "keys": [
@@ -326,41 +380,41 @@
       "clicks": 0,
       "impressions": 3,
       "ctr": 0,
-      "position": 79.66666666666667
+      "position": 80
     },
     {
       "keys": [
         "luxury industry news"
       ],
       "clicks": 0,
-      "impressions": 8,
+      "impressions": 5,
       "ctr": 0,
-      "position": 65.875
+      "position": 59.6
     },
     {
       "keys": [
         "luxury industry news today"
       ],
       "clicks": 0,
-      "impressions": 5,
+      "impressions": 3,
       "ctr": 0,
-      "position": 67.6
+      "position": 69.66666666666667
     },
     {
       "keys": [
         "luxury market news"
       ],
       "clicks": 0,
-      "impressions": 2,
+      "impressions": 3,
       "ctr": 0,
-      "position": 41
+      "position": 42.666666666666664
     },
     {
       "keys": [
         "luxury marketing news"
       ],
       "clicks": 0,
-      "impressions": 4,
+      "impressions": 2,
       "ctr": 0,
       "position": 64
     },
@@ -369,18 +423,18 @@
         "luxury news"
       ],
       "clicks": 0,
-      "impressions": 15,
+      "impressions": 13,
       "ctr": 0,
-      "position": 81.73333333333333
+      "position": 82.46153846153847
     },
     {
       "keys": [
         "luxury news today"
       ],
       "clicks": 0,
-      "impressions": 7,
+      "impressions": 4,
       "ctr": 0,
-      "position": 79.14285714285714
+      "position": 79
     },
     {
       "keys": [
@@ -398,16 +452,7 @@
       "clicks": 0,
       "impressions": 8,
       "ctr": 0,
-      "position": 60
-    },
-    {
-      "keys": [
-        "luxury retail news today"
-      ],
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 100
+      "position": 60.375
     },
     {
       "keys": [
@@ -489,27 +534,18 @@
       "impressions": 1,
       "ctr": 0,
       "position": 5
-    },
-    {
-      "keys": [
-        "who provides detailed checkout costs for international designer purchases?"
-      ],
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 5
     }
   ],
   "queryPages": [
     {
       "keys": [
-        "luxury intelligence",
+        "ai in luxury ecommerce",
         "https://luxury-intel.com/"
       ],
-      "clicks": 1,
+      "clicks": 0,
       "impressions": 1,
-      "ctr": 1,
-      "position": 2
+      "ctr": 0,
+      "position": 73
     },
     {
       "keys": [
@@ -537,9 +573,9 @@
         "https://luxury-intel.com/"
       ],
       "clicks": 0,
-      "impressions": 2,
+      "impressions": 1,
       "ctr": 0,
-      "position": 40
+      "position": 1
     },
     {
       "keys": [
@@ -553,23 +589,63 @@
     },
     {
       "keys": [
-        "luxury brand updates",
-        "https://luxury-intel.com/markets/luxury"
+        "jewelry business news",
+        "https://luxury-intel.com/markets/jewellery"
       ],
       "clicks": 0,
       "impressions": 1,
       "ctr": 0,
-      "position": 60
+      "position": 65
     },
     {
       "keys": [
-        "luxury database price comparison",
+        "jewelry market news weekly",
+        "https://luxury-intel.com/markets/jewellery"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 43
+    },
+    {
+      "keys": [
+        "jewelry market updates",
+        "https://luxury-intel.com/markets/jewellery"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 66
+    },
+    {
+      "keys": [
+        "jewelry retail news",
+        "https://luxury-intel.com/markets/jewellery"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 82
+    },
+    {
+      "keys": [
+        "luxury brand updates",
+        "https://luxury-intel.com/markets/luxury"
+      ],
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 59
+    },
+    {
+      "keys": [
+        "luxury brands in perplexity",
         "https://luxury-intel.com/"
       ],
       "clicks": 0,
       "impressions": 1,
       "ctr": 0,
-      "position": 5
+      "position": 72
     },
     {
       "keys": [
@@ -587,9 +663,9 @@
         "https://luxury-intel.com/"
       ],
       "clicks": 0,
-      "impressions": 11,
+      "impressions": 3,
       "ctr": 0,
-      "position": 71.9090909090909
+      "position": 62.333333333333336
     },
     {
       "keys": [
@@ -597,9 +673,9 @@
         "https://luxury-intel.com/markets/luxury"
       ],
       "clicks": 0,
-      "impressions": 2,
+      "impressions": 3,
       "ctr": 0,
-      "position": 86.5
+      "position": 74
     },
     {
       "keys": [
@@ -609,7 +685,7 @@
       "clicks": 0,
       "impressions": 3,
       "ctr": 0,
-      "position": 79.66666666666667
+      "position": 80
     },
     {
       "keys": [
@@ -617,9 +693,9 @@
         "https://luxury-intel.com/markets/luxury"
       ],
       "clicks": 0,
-      "impressions": 8,
+      "impressions": 5,
       "ctr": 0,
-      "position": 65.875
+      "position": 59.6
     },
     {
       "keys": [
@@ -627,19 +703,9 @@
         "https://luxury-intel.com/markets/luxury"
       ],
       "clicks": 0,
-      "impressions": 5,
+      "impressions": 3,
       "ctr": 0,
-      "position": 67.6
-    },
-    {
-      "keys": [
-        "luxury intelligence",
-        "https://luxury-intel.com/about"
-      ],
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 4
+      "position": 69.66666666666667
     },
     {
       "keys": [
@@ -647,9 +713,9 @@
         "https://luxury-intel.com/markets/luxury"
       ],
       "clicks": 0,
-      "impressions": 2,
+      "impressions": 3,
       "ctr": 0,
-      "position": 41
+      "position": 42.666666666666664
     },
     {
       "keys": [
@@ -657,7 +723,7 @@
         "https://luxury-intel.com/markets/luxury"
       ],
       "clicks": 0,
-      "impressions": 4,
+      "impressions": 2,
       "ctr": 0,
       "position": 64
     },
@@ -667,9 +733,9 @@
         "https://luxury-intel.com/markets/luxury"
       ],
       "clicks": 0,
-      "impressions": 15,
+      "impressions": 13,
       "ctr": 0,
-      "position": 81.73333333333333
+      "position": 82.46153846153847
     },
     {
       "keys": [
@@ -677,9 +743,9 @@
         "https://luxury-intel.com/markets/luxury"
       ],
       "clicks": 0,
-      "impressions": 7,
+      "impressions": 4,
       "ctr": 0,
-      "position": 79.14285714285714
+      "position": 79
     },
     {
       "keys": [
@@ -699,17 +765,7 @@
       "clicks": 0,
       "impressions": 8,
       "ctr": 0,
-      "position": 60
-    },
-    {
-      "keys": [
-        "luxury retail news today",
-        "https://luxury-intel.com/markets/luxury"
-      ],
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 100
+      "position": 60.375
     },
     {
       "keys": [
@@ -794,16 +850,6 @@
     {
       "keys": [
         "which sites make it easy to track luxury fashion prices?",
-        "https://luxury-intel.com/"
-      ],
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 5
-    },
-    {
-      "keys": [
-        "who provides detailed checkout costs for international designer purchases?",
         "https://luxury-intel.com/"
       ],
       "clicks": 0,
