@@ -1,0 +1,111 @@
+{
+  "week": "2026-W50",
+  "generatedAt": "2026-12-15T01:42:23.897Z",
+  "model": "gpt-6.1-sol",
+  "posts": [
+    {
+      "slot": "linkedin-issue",
+      "channel": "linkedin",
+      "day": "mon",
+      "localTime": "10:00",
+      "dueAtISO": "2026-12-14T09:00:00.000Z",
+      "parts": [
+        "Women buying jewellery for themselves helped Watches of Switzerland grow jewellery sales 20% to £123 million. Jewellers waiting for husbands risk missing those sales.\n\n→ Lululemon CEO Heidi O’Neill called for fewer product variants, putting pressure on the brand to fix product problems she described as structural.\n\n→ Affirm won FDIC approval to open its own bank, which could lower its funding costs as interest rates rise.\n\n→ Richemont reportedly withdrew from talks to buy a stake in De Beers, leaving the proposed purchase without that potential luxury investor.\n\nRead, listen or watch the full issue, free every Monday: https://luxury-intel.com/digest/december-2026-week-50?utm_source=linkedin&utm_medium=social&utm_campaign=2026-W50&utm_content=issue-post\n\n#luxury #ecommerce #jewelry"
+      ],
+      "storyIds": [
+        "hcun25",
+        "uzofoa",
+        "wabym7"
+      ],
+      "status": "ready",
+      "image": {
+        "url": "https://luxury-intel.com/weekly-images/2026-W50.png",
+        "alt": "Weekly cover illustration for 2026-W50"
+      }
+    },
+    {
+      "slot": "x-thread",
+      "channel": "x",
+      "day": "mon",
+      "localTime": "10:30",
+      "dueAtISO": "2026-12-14T09:30:00.000Z",
+      "parts": [
+        "Watches of Switzerland’s jewellery sales rose 20% to £123 million, helped by women buying for themselves. Jewellers waiting for husbands risk missing that spending.",
+        "Lululemon CEO Heidi O’Neill wants fewer product versions and calls its product problems “structural and systemic.” A smaller range puts more pressure on each product to sell.",
+        "Affirm won FDIC approval to open its own bank. That could lower the cost of funding its business as interest rates rise.",
+        "OpenAI launched GPT-6.3 Astra, which processes audio and video directly and can work independently for more than a day. Businesses testing longer runs will need to decide when a person must check its work.",
+        "Read, listen or watch the full issue, free every Monday: https://luxury-intel.com/digest/december-2026-week-50?utm_source=x&utm_medium=social&utm_campaign=2026-W50&utm_content=thread"
+      ],
+      "storyIds": [
+        "hcun25",
+        "uzofoa",
+        "7gc1vi"
+      ],
+      "status": "ready",
+      "image": {
+        "url": "https://luxury-intel.com/weekly-images/2026-W50.png",
+        "alt": "Weekly cover illustration for 2026-W50"
+      }
+    },
+    {
+      "slot": "x-story-tue",
+      "channel": "x",
+      "day": "tue",
+      "localTime": "12:00",
+      "dueAtISO": "2026-12-15T11:00:00.000Z",
+      "parts": [
+        "Frasers Group’s operating profit rose 25.9% to £268.1m in the 26 weeks to 25 October. The retailer has reinstated full-year profit guidance.",
+        "More in this week's issue: https://luxury-intel.com/digest/december-2026-week-50?utm_source=x&utm_medium=social&utm_campaign=2026-W50&utm_content=story-tue"
+      ],
+      "storyIds": [
+        "sptu23"
+      ],
+      "status": "ready"
+    },
+    {
+      "slot": "x-story-wed",
+      "channel": "x",
+      "day": "wed",
+      "localTime": "12:00",
+      "dueAtISO": "2026-12-16T11:00:00.000Z",
+      "parts": [
+        "DoorDash’s data breach exposed home and email addresses for more than 273 million users. Luxury retailers need to protect delivery details with the same care as other sensitive customer data.",
+        "More in this week's issue: https://luxury-intel.com/digest/december-2026-week-50?utm_source=x&utm_medium=social&utm_campaign=2026-W50&utm_content=story-wed"
+      ],
+      "storyIds": [
+        "kqtvje"
+      ],
+      "status": "ready"
+    },
+    {
+      "slot": "x-story-thu",
+      "channel": "x",
+      "day": "thu",
+      "localTime": "12:00",
+      "dueAtISO": "2026-12-17T11:00:00.000Z",
+      "parts": [
+        "Watches of Switzerland’s jewellery sales rose 20% to £123 million in the six months to November 1. US women buying for themselves helped jewellery grow faster than watches.",
+        "More in this week's issue: https://luxury-intel.com/digest/december-2026-week-50?utm_source=x&utm_medium=social&utm_campaign=2026-W50&utm_content=story-thu"
+      ],
+      "storyIds": [
+        "pc7xkr"
+      ],
+      "status": "ready"
+    },
+    {
+      "slot": "x-story-fri",
+      "channel": "x",
+      "day": "fri",
+      "localTime": "12:00",
+      "dueAtISO": "2026-12-18T11:00:00.000Z",
+      "parts": [
+        "Nvidia cut CEO Jensen Huang's pay to $1 amid a scandal involving customer Megaspeed, Economic Times reports. Luxury and retail AI buyers should check how their suppliers are run.",
+        "More in this week's issue: https://luxury-intel.com/digest/december-2026-week-50?utm_source=x&utm_medium=social&utm_campaign=2026-W50&utm_content=story-fri"
+      ],
+      "storyIds": [
+        "y0whme"
+      ],
+      "status": "ready"
+    }
+  ]
+}
