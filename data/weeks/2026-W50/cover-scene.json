@@ -1,0 +1,21 @@
+{
+  "chosenStory": "Richemont Reportedly Drops Out of De Beers Acquisition Talks",
+  "whyThisStory": "Richemont abandoning a jewellery acquisition lends itself to a luxury-specific proposal-and-escape joke, with a clearer visual punchline than earnings, banking approvals or assortment rationalisation.",
+  "concept": "the-proposal-has-an-emergency-exit",
+  "setting": "a watchmaking maison’s sunlit boardroom",
+  "primaryHumorDriver": "scale absurdity",
+  "secondaryEnhancer": "implied motion or \"just happened\" moment",
+  "sceneDescription": "An engagement-style presentation box has acquired a ridiculously tiny emergency escape slide, with a gold watch already evacuated at the bottom—Richemont has bailed out of the jewellery proposal. On a pale oak boardroom table, an open ivory leather ring box stands empty except for its slotted cream insert. A miniature yellow inflatable evacuation slide runs from its front lip to the tabletop, where one plain gold bracelet watch rests face-up, its bracelet still touching the slide. The small arrangement is surrounded by otherwise empty table; a warm plaster wall fills the upper background. Everything is unbranded, slightly imperfect and entirely unpeopled.",
+  "finalImagePrompt": "A sunlit watchmaking maison’s boardroom, pale oak table beneath a plain warm plaster wall. In the middle of the frame, lower half, an open ivory leather ring box has a miniature yellow inflatable emergency evacuation slide attached to its front lip. A plain gold bracelet watch with an unmarked dial rests at the slide’s foot. The arrangement occupies less than a third of the image width. Real leather creases, faint tabletop scratches, natural shadows. No writing or logos.",
+  "negativePrompt": [
+    "people, person, human, man, woman, child, crowd, hands, fingers, face, faces, body, silhouette",
+    "text, letters, numbers, signage, labels, price tags",
+    "screens, UI, dashboards, holograms, floating icons",
+    "watermarks, unrelated brand logos",
+    "cartoon, illustration, CGI, 3D render, anime, video game render",
+    "AI look, plastic, waxy skin, over-smooth, over-saturated, HDR glow, glossy studio, perfectly symmetrical, airbrushed",
+    "diamond, diamonds, gemstone, gemstones, precious stones, jewelry close-up, jewelry product shot, diamond ring, diamond necklace, diamond earring, jeweled, sparkling gemstone",
+    "dramatic spotlight, glowing edges, rim lighting, vignette, cinematic color grade, blurred background, bokeh"
+  ],
+  "confidence": 0.66
+}

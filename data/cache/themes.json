@@ -1255,5 +1255,24 @@
     "cached_at": "2026-12-07T19:15:31.146Z",
     "model": "gpt-6-luna",
     "version": "3.2"
+  },
+  "2026-W50:b7a9cac61d82": {
+    "keyThemes": [
+      "GPT-6.3 Astra",
+      "Amazon same-day grocery delivery",
+      "Gucci revival",
+      "Watches of Switzerland jewelry sales",
+      "unsold fashion stock waste"
+    ],
+    "oneSentenceSummary": "Women buying their own jewellery drove 20% growth at Watches of Switzerland. Waiting for husbands means losing sales.",
+    "summaryCandidates": [
+      "YouTube will sell the watch before the buyer reaches your website. Luxury brands will pay Google for the privilege.",
+      "Nscale has $100 billion in AI deals and still needs cash. Someone else has to pay to build what it sold.",
+      "Women buying their own jewellery drove 20% growth at Watches of Switzerland. Waiting for husbands means losing sales.",
+      "Google wants the checkout. Affirm wants a bank. Luxury brands are paying other companies to own more of each sale."
+    ],
+    "cached_at": "2026-12-15T01:28:01.822Z",
+    "model": "gpt-6-luna",
+    "version": "3.2"
   }
 }

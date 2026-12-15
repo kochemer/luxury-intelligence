@@ -1,0 +1,77 @@
+{
+  "digestWeek": "2026-W50",
+  "ingestionWeek": "2026-W50",
+  "startedAt": "2026-12-15T01:04:11.763Z",
+  "finishedAt": "2026-12-15T01:35:57.794Z",
+  "steps": [
+    {
+      "name": "rss",
+      "ok": true,
+      "startedAt": "2026-12-15T01:04:11.781Z",
+      "finishedAt": "2026-12-15T01:07:07.330Z"
+    },
+    {
+      "name": "pages",
+      "ok": true,
+      "startedAt": "2026-12-15T01:07:07.330Z",
+      "finishedAt": "2026-12-15T01:07:08.750Z"
+    },
+    {
+      "name": "discovery",
+      "ok": true,
+      "startedAt": "2026-12-15T01:07:08.801Z",
+      "finishedAt": "2026-12-15T01:22:25.488Z"
+    },
+    {
+      "name": "classification",
+      "ok": true,
+      "startedAt": "2026-12-15T01:22:25.488Z",
+      "finishedAt": "2026-12-15T01:22:25.766Z"
+    },
+    {
+      "name": "digest",
+      "ok": true,
+      "startedAt": "2026-12-15T01:22:25.766Z",
+      "finishedAt": "2026-12-15T01:29:17.346Z"
+    },
+    {
+      "name": "email",
+      "ok": true,
+      "startedAt": "2026-12-15T01:29:17.347Z",
+      "finishedAt": "2026-12-15T01:30:41.092Z"
+    },
+    {
+      "name": "podcast",
+      "ok": true,
+      "startedAt": "2026-12-15T01:30:41.092Z",
+      "finishedAt": "2026-12-15T01:34:30.163Z"
+    },
+    {
+      "name": "cover",
+      "ok": true,
+      "startedAt": "2026-12-15T01:34:30.164Z",
+      "finishedAt": "2026-12-15T01:35:57.791Z"
+    }
+  ],
+  "health": {
+    "warnings": [],
+    "metrics": {
+      "paywallPercent": 0,
+      "podcastWordCount": 2359
+    }
+  },
+  "contentQuality": {
+    "ok": true,
+    "errors": [],
+    "summaryCoverage": 1,
+    "selectedCount": 28,
+    "summarizedCount": 28,
+    "hasCover": true,
+    "hasInsight": true,
+    "themeCount": 5
+  },
+  "versions": {
+    "node": "v20.20.2",
+    "gitCommit": "a5f0f676b3dd2bbb2136db2ee9d8689c69f1a996"
+  }
+}

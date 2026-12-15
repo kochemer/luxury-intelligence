@@ -1,0 +1,39 @@
+{
+  "weekLabel": "2026-W50",
+  "homepageTopArticles": [
+    {
+      "title": "Lululemon CEO outlines ‘reset year’",
+      "topic": "Luxury & Consumer",
+      "source": "Retail Dive",
+      "snippet": "In her first earnings call at the helm, Heidi O’Neill called for a SKU reduction and said the brand’s product issues are “structural and systemic.”",
+      "aiSummary": "Lululemon CEO Heidi O’Neill called for fewer product variants and said the brand’s product problems were “structural and systemic.”"
+    },
+    {
+      "title": "Frasers Group profits jump as it reinstates guidance",
+      "topic": "Luxury & Consumer",
+      "source": "Drapers",
+      "snippet": "Drapers\nFrasers Group profits jump as it reinstates guidance\nOperating profit jumped 25.9% to £268.1m at Frasers Group in the 26 weeks to 25 October, as the retailer reinstated its full-year profit guidance.\nThe post Frasers Group profits jump as it reinstates guidance appeared first on Drapers.",
+      "aiSummary": "Frasers Group’s operating profit rose 25.9% to £268.1m in the 26 weeks to 25 October as it reinstated full-year profit guidance."
+    },
+    {
+      "title": "Richemont Reportedly Drops Out of De Beers Acquisition Talks",
+      "topic": "Jewellery Industry",
+      "source": "JCK - Editorial",
+      "snippet": "Richemont, the luxury conglomerate that owns Cartier and Van Cleef & Arpels, has reportedly withdrawn from negotiations to acquire a stake in De Beers, potentially complicating efforts to sell the diamond company to a consortium of industry investors and African governments. Two sources familiar with the negotiations told Rapaport News Dec. 8 that Richemont reconsidered…",
+      "aiSummary": "Richemont has reportedly withdrawn from talks to buy a stake in De Beers."
+    },
+    {
+      "title": "Affirm wins FDIC approval to establish its own bank as Fed raises interest rates",
+      "topic": "Ecommerce & Retail Tech",
+      "source": "CNBC Technology",
+      "snippet": "Affirm receives FDIC approval to establish its own bank, giving the BNPL lender a potentially cheaper source of funding as interest rates rise.",
+      "aiSummary": "Affirm won FDIC approval to open its own bank, potentially lowering its funding costs as interest rates rise."
+    }
+  ],
+  "chosenStory": "Richemont Reportedly Drops Out of De Beers Acquisition Talks",
+  "model": "gpt-image-2.5-sunburst",
+  "finalPrompt": "Candid documentary photograph, shot on a real camera: A sunlit watchmaking maison’s boardroom, pale oak table beneath a plain warm plaster wall. In the middle of the frame, lower half, an open ivory leather ring box has a miniature yellow inflatable emergency evacuation slide attached to its front lip. A plain gold bracelet watch with an unmarked dial rests at the slide’s foot. The arrangement occupies less than a third of the image width. Real leather creases, faint tabletop scratches, natural shadows. No writing or logos.\n\nCRITICAL CONSTRAINTS (must be strictly avoided):\n- people, person, human, man, woman, child, crowd, hands, fingers, face, faces, body, silhouette, text, letters, numbers, signage, labels, price tags, screens, UI, dashboards, holograms, floating icons, watermarks, unrelated brand logos, cartoon, illustration, CGI, 3D render, anime, video game render, AI look, plastic, waxy skin, over-smooth, over-saturated, HDR glow, glossy studio, perfectly symmetrical, airbrushed, diamond, diamonds, gemstone, gemstones, precious stones, jewelry close-up, jewelry product shot, diamond ring, diamond necklace, diamond earring, jeweled, sparkling gemstone, dramatic spotlight, glowing edges, rim lighting, vignette, cinematic color grade, blurred background, bokeh\n\nThis must look like a genuine photograph taken by a person for a magazine — NOT AI-generated, not CGI, not a 3D render. Natural available light with real shadows and true reflections. Real materials with real texture: dust, wear, fingerprints, slight clutter, small imperfections and natural asymmetry. Slightly imperfect, candid framing. Avoid the AI look — no waxy/plastic surfaces, no over-smoothing, no over-saturation or HDR glow, no glossy studio perfection. Fill the entire frame edge to edge — no black bars, no empty edges.\n\nFraming: the subject of the photo is small and sits in the middle of the frame from left to right and in the lower half from top to bottom, with calm, empty background in the top third and generous space on both sides. Nothing important near the left or right edges or the top of the frame.\n\nDo not include: any people or human body parts; any text, labels, signage, screens, UI, or logos; diamonds or gemstones; CGI lighting, dramatic spotlights, or blurred vignette backgrounds.",
+  "imageSize": "1536x1024",
+  "outputPath": "/weekly-images/2026-W50.png",
+  "generatedAt": "2026-12-15T01:35:57.789Z"
+}

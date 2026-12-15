@@ -15321,5 +15321,313 @@
       "summary": "Luk Fook está investigando una supuesta filtración de datos tras incidentes de seguridad de datos independientes en Chow Sang Sang y Sogo."
     },
     "translatedAt": "2026-12-07T19:14:29.180Z"
+  },
+  "bdb6b0f94577b0b8": {
+    "da": {
+      "title": "OpenAI lancerer GPT-6.3 Astra med direkte lyd- og videobehandling samt en vedvarende tilstand, der varer en hel dag",
+      "summary": "OpenAI lancerede GPT-6.3 Astra, som behandler lyd og video direkte og kan arbejde selvstændigt i mere end et døgn."
+    },
+    "es": {
+      "title": "OpenAI lanza GPT-6.3 Astra con procesamiento directo de audio y vídeo y un modo persistente de un día entero",
+      "summary": "OpenAI lanzó GPT-6.3 Astra, que procesa audio y vídeo directamente y puede trabajar de forma independiente durante más de un día."
+    },
+    "translatedAt": "2026-12-15T01:26:14.943Z"
+  },
+  "15e05b257ce6f2ea": {
+    "da": {
+      "title": "Vigtigste pointer fra Nvidias forsinkede kvartalsregnskab og lønnedgangen for CEO Jensen Huang",
+      "summary": "Nvidia sænkede CEO Jensen Huangs løn til 1 dollar midt i en skandale, der involverer ham og den Singapore-baserede kunde Megaspeed."
+    },
+    "es": {
+      "title": "Conclusiones de la presentación trimestral retrasada de Nvidia y del recorte salarial de su CEO, Jensen Huang",
+      "summary": "Nvidia redujo el sueldo del CEO Jensen Huang a 1 dólar en medio de un escándalo que lo involucra a él y al cliente Megaspeed, con sede en Singapur."
+    },
+    "translatedAt": "2026-12-15T01:26:14.943Z"
+  },
+  "0acd7d2539c78bfc": {
+    "da": {
+      "title": "Nvidia-støttede Nscale har indgået AI-aftaler for 100 milliarder dollar. Nu kæmper virksomheden for at finde finansiering",
+      "summary": "Nvidia-støttede Nscale har sat byggeriet på pause på sit flagskibscampus for AI i West Virginia, mens virksomheden søger finansiering efter at have indgået AI-aftaler for 100 milliarder dollar."
+    },
+    "es": {
+      "title": "Nscale, respaldada por Nvidia, firmó acuerdos de IA por 100.000 millones de dólares. Ahora busca financiación a contrarreloj",
+      "summary": "Nscale, respaldada por Nvidia, ha paralizado las obras de su campus insignia de IA en Virginia Occidental mientras busca financiación, tras firmar acuerdos de IA por 100.000 millones de dólares."
+    },
+    "translatedAt": "2026-12-15T01:26:14.943Z"
+  },
+  "452b649badd873eb": {
+    "da": {
+      "title": "Google går efter Photoshop med sin nye billedmodel Nano Banana 3",
+      "summary": "Google lancerer Nano Banana 3, en billedmodel, der opdeler færdige billeder i op til seks redigerbare lag, uden at priserne ændres."
+    },
+    "es": {
+      "title": "Google apunta a Photoshop con su nuevo modelo de imágenes Nano Banana 3",
+      "summary": "Google lanza Nano Banana 3, un modelo de imágenes que divide las imágenes terminadas en hasta seis capas editables, sin cambios en los precios."
+    },
+    "translatedAt": "2026-12-15T01:26:14.943Z"
+  },
+  "ec02bfb9d988623b": {
+    "da": {
+      "title": "DeepSeek overvejer en børsnoteringsværdiansættelse på 250 mia. dollar med indsendelse af ansøgning inden begyndelsen af februar",
+      "summary": "DeepSeek overvejer en børsnoteringsværdiansættelse på 250 mia. dollar efter at være blevet værdiansat til over 90 mia. dollar i oktober."
+    },
+    "es": {
+      "title": "DeepSeek sopesa una valoración de 250.000 millones de dólares para su salida a bolsa, con la presentación prevista para principios de febrero",
+      "summary": "DeepSeek sopesa una valoración de 250.000 millones de dólares para su salida a bolsa, tras haber sido valorada en más de 90.000 millones de dólares en octubre."
+    },
+    "translatedAt": "2026-12-15T01:26:14.943Z"
+  },
+  "66e87154b024ecc1": {
+    "da": {
+      "title": "Anthropic forbyder brug af Claude til at undersøge sårbarheder i udbredt kryptering",
+      "summary": "Anthropic har indført begrænsninger for at forhindre Claude-brugere i at undersøge metoder til at bryde udbredte krypteringsalgoritmer."
+    },
+    "es": {
+      "title": "Anthropic prohíbe usar Claude para investigar vulnerabilidades en sistemas de cifrado ampliamente utilizados",
+      "summary": "Anthropic ha establecido restricciones para impedir que los usuarios de Claude investiguen formas de vulnerar algoritmos de cifrado ampliamente utilizados."
+    },
+    "translatedAt": "2026-12-15T01:26:17.098Z"
+  },
+  "e87628e9eaf173f2": {
+    "da": {
+      "title": "AMD er under lup for sin forbindelse til Kina, men analytikere siger, at det ikke er endnu en Nvidia",
+      "summary": "AMD bliver mødt med spørgsmål om indtægter fra Kina, mens Nvidia-chef Jensen Huangs vidneudsagn retter opmærksomheden mod forsyningskæden for chips."
+    },
+    "es": {
+      "title": "AMD está bajo escrutinio por China, pero los analistas dicen que no es otro Nvidia",
+      "summary": "AMD afronta preguntas sobre sus ingresos procedentes de China, mientras que el testimonio del CEO de Nvidia, Jensen Huang, centra la atención en la cadena de suministro de chips."
+    },
+    "translatedAt": "2026-12-15T01:26:17.098Z"
+  },
+  "6eb8fea498d37b05": {
+    "da": {
+      "title": "Affirm får FDIC-godkendelse til at etablere sin egen bank, mens Fed hæver renten",
+      "summary": "Affirm har fået FDIC-godkendelse til at åbne sin egen bank, hvilket potentielt kan sænke virksomhedens finansieringsomkostninger, mens renten stiger."
+    },
+    "es": {
+      "title": "Affirm obtiene la aprobación de la FDIC para crear su propio banco mientras la Fed sube los tipos de interés",
+      "summary": "Affirm obtuvo la aprobación de la FDIC para abrir su propio banco, lo que podría reducir sus costes de financiación mientras suben los tipos de interés."
+    },
+    "translatedAt": "2026-12-15T01:26:17.098Z"
+  },
+  "d75e4fea2001bde3": {
+    "da": {
+      "title": "Databrud hos DoorDash afslører adresser på over 273 millioner brugere",
+      "summary": "Et databrud hos DoorDash afslørede hjemme- og e-mailadresser på mere end 273 millioner brugere."
+    },
+    "es": {
+      "title": "Una filtración de datos de DoorDash expone las direcciones de más de 273 millones de usuarios",
+      "summary": "Una filtración de datos de DoorDash expuso las direcciones particulares y de correo electrónico de más de 273 millones de usuarios."
+    },
+    "translatedAt": "2026-12-15T01:26:17.098Z"
+  },
+  "4754c19f5a4b3cd2": {
+    "da": {
+      "title": "M&S og Ocado afslutter strid om 190 mio. pund, mens partnerne gentænker samarbejdet med vækst for øje",
+      "summary": "Marks & Spencer og Ocado bilagde deres strid om 190 mio. pund og indgik en ny flerårig aftale."
+    },
+    "es": {
+      "title": "M&S y Ocado ponen fin a una disputa de 190 millones de libras y reorientan su relación para crecer",
+      "summary": "Marks & Spencer y Ocado resolvieron su disputa de 190 millones de libras y acordaron un nuevo acuerdo plurianual."
+    },
+    "translatedAt": "2026-12-15T01:26:17.098Z"
+  },
+  "2967135c84198650": {
+    "da": {
+      "title": "Google opdaterer sin shoppingprotokol, så brugere kan købe direkte fra YouTube-annoncer",
+      "summary": "Google gør det muligt for brugere i USA at købe direkte fra YouTube-annoncer på mobil og tv med få trin."
+    },
+    "es": {
+      "title": "Google actualiza su protocolo de compras para que los usuarios puedan comprar directamente desde los anuncios de YouTube",
+      "summary": "Google permitirá a los usuarios de EE. UU. comprar directamente desde los anuncios de YouTube en móviles y televisores con unos pocos pasos."
+    },
+    "translatedAt": "2026-12-15T01:26:19.234Z"
+  },
+  "e9fad55283c254c9": {
+    "da": {
+      "title": "Depop-topchef Peter Semple træder tilbage, mens eBay udvider sin lederrolle i Storbritannien",
+      "summary": "Depop-topchef Peter Semple forlader virksomheden efter otte år, og eBays britiske chef Eve Williams overtager ansvaret for Depops forretning i Storbritannien."
+    },
+    "es": {
+      "title": "El CEO de Depop, Peter Semple, deja el cargo mientras eBay amplía su liderazgo en Reino Unido",
+      "summary": "El CEO de Depop, Peter Semple, se marcha tras ocho años, y Eve Williams, directora de eBay en Reino Unido, asumirá la responsabilidad del negocio de Depop en el país."
+    },
+    "translatedAt": "2026-12-15T01:26:19.234Z"
+  },
+  "2bceb5445ad7a88e": {
+    "da": {
+      "title": "Lovforslag om Amazons leveringstjeneste, støttet af Mamdani, skal til afstemning i næste uge og retter sig mod techgigantens netværk i NYC",
+      "summary": "Amazon sagde, at kunder i NYC kan blive pålagt et tillæg på 5 dollar, hvis et leveringslovforslag støttet af Mamdani vedtages ved en afstemning i næste uge."
+    },
+    "es": {
+      "title": "El proyecto de ley sobre entregas de Amazon, respaldado por Mamdani, se someterá a votación la próxima semana y apunta a la red de la tecnológica en NYC",
+      "summary": "Amazon dijo que los clientes de NYC podrían tener que pagar un recargo de 5 dólares si se aprueba en una votación la próxima semana un proyecto de ley sobre entregas respaldado por Mamdani."
+    },
+    "translatedAt": "2026-12-15T01:26:19.234Z"
+  },
+  "c68c230fe59db451": {
+    "da": {
+      "title": "Amazon udvider levering af dagligvarer samme dag til mere end 3.000 amerikanske byer",
+      "summary": "Amazon har udvidet levering af friske dagligvarer samme dag til mere end 3.000 amerikanske byer og lokalsamfund og tilbyder flere leveringstidspunkter."
+    },
+    "es": {
+      "title": "Amazon amplía la entrega de comestibles en el mismo día a más de 3.000 ciudades de EE. UU.",
+      "summary": "Amazon amplió la entrega de comestibles frescos en el mismo día a más de 3.000 ciudades y localidades de EE. UU., con más opciones de franjas horarias de entrega."
+    },
+    "translatedAt": "2026-12-15T01:26:19.234Z"
+  },
+  "79bb624afb49b02a": {
+    "da": {
+      "title": "Lululemon-chefen skitserer et »år med nulstilling«",
+      "summary": "Lululemon-chefen Heidi O’Neill efterlyste færre produktvarianter og sagde, at brandets produktproblemer var »strukturelle og systemiske«."
+    },
+    "es": {
+      "title": "La CEO de Lululemon presenta un «año de reajuste»",
+      "summary": "La CEO de Lululemon, Heidi O’Neill, pidió menos variantes de productos y dijo que los problemas de productos de la marca eran «estructurales y sistémicos»."
+    },
+    "translatedAt": "2026-12-15T01:26:19.234Z"
+  },
+  "97d092beeca048c2": {
+    "da": {
+      "title": "Frasers Groups overskud stiger, da selskabet genindfører sin prognose",
+      "summary": "Frasers Groups driftsoverskud steg 25,9 % til 268,1 mio. pund i de 26 uger frem til 25. oktober, da selskabet genindførte sin overskudsprognose for hele året."
+    },
+    "es": {
+      "title": "El beneficio de Frasers Group se dispara al restablecer sus previsiones",
+      "summary": "El beneficio operativo de Frasers Group aumentó un 25,9 % hasta los 268,1 millones de libras en las 26 semanas hasta el 25 de octubre, al restablecer sus previsiones de beneficios para todo el año."
+    },
+    "translatedAt": "2026-12-15T01:26:21.635Z"
+  },
+  "336473b2c2b3aa96": {
+    "da": {
+      "title": "Birkenstock-aktier falder 23 %, efter chefen indrømmer, at bestseller blev «for populær»",
+      "summary": "Birkenstock-aktierne faldt 23 %, efter at topchefen indrømmede, at Boston-clogs var blevet for bredt tilgængelige, hvilket truede premiumpriserne."
+    },
+    "es": {
+      "title": "Las acciones de Birkenstock se desploman un 23 % y el jefe admite que su superventas «se volvió demasiado popular»",
+      "summary": "Las acciones de Birkenstock cayeron un 23 % después de que su director ejecutivo admitiera que los zuecos Boston se habían vuelto demasiado accesibles, lo que amenazaba los precios prémium."
+    },
+    "translatedAt": "2026-12-15T01:26:21.635Z"
+  },
+  "47613da3afc427a8": {
+    "da": {
+      "title": "Kering køber minoritetsandel i Willy Chavarria",
+      "summary": "Kering erhvervede tidligere i år en minoritetsandel i Willy Chavarrias eponyme mærke; de økonomiske vilkår blev ikke offentliggjort."
+    },
+    "es": {
+      "title": "Kering adquiere una participación minoritaria en Willy Chavarria",
+      "summary": "Kering adquirió a principios de este año una participación minoritaria en la marca homónima de Willy Chavarria; no se revelaron los términos financieros."
+    },
+    "translatedAt": "2026-12-15T01:26:21.635Z"
+  },
+  "215722b7b4459153": {
+    "da": {
+      "title": "EU tvinger detailhandlen til at afsløre omfanget af spild fra usolgte varer, da de første tal viser, at 1.480 ton er kasseret",
+      "summary": "Detailhandlere oplyste, at 1.480 ton kasseret modevarer indgik i de første rapporter, som de nye EU-regler kræver."
+    },
+    "es": {
+      "title": "La UE obliga a los minoristas a revelar la magnitud del desperdicio de existencias no vendidas: las primeras cifras muestran que se desecharon 1.480 toneladas",
+      "summary": "Los minoristas declararon 1.480 toneladas de existencias de moda desechadas en los primeros informes exigidos por las nuevas normas de la UE."
+    },
+    "translatedAt": "2026-12-15T01:26:21.635Z"
+  },
+  "7525300eb7fc0664": {
+    "da": {
+      "title": "Kering har svært ved at få fremgang med Gucci",
+      "summary": "Kering har endnu ikke fået Gucci på fode igen, mere end et år efter at Luca de Meo tiltrådte som administrerende direktør, mens den globale efterspørgsel efter luksusvarer fortsat er svag."
+    },
+    "es": {
+      "title": "Kering tiene dificultades para impulsar Gucci",
+      "summary": "Kering aún no ha logrado revitalizar Gucci, más de un año después de que Luca de Meo asumiera el cargo de CEO, mientras la demanda mundial de artículos de lujo sigue siendo débil."
+    },
+    "translatedAt": "2026-12-15T01:26:21.635Z"
+  },
+  "4b837d887209a56e": {
+    "da": {
+      "title": "Familien bag CHANEL udnævner Arthur Heilbronn (40) til præsident",
+      "summary": "Familien bag Chanel har udnævnt den 40-årige Arthur Heilbronn til præsident for Mousse, hvor han fortsat er administrerende direktør."
+    },
+    "es": {
+      "title": "La familia propietaria de CHANEL nombra presidente a Arthur Heilbronn (40)",
+      "summary": "La familia propietaria de Chanel nombró presidente de Mousse a Arthur Heilbronn, de 40 años, quien continúa como director general."
+    },
+    "translatedAt": "2026-12-15T01:26:23.753Z"
+  },
+  "0d560f4ea514be74": {
+    "da": {
+      "title": "Richemont trækker sig angiveligt fra forhandlinger om at købe De Beers",
+      "summary": "Richemont har angiveligt trukket sig fra forhandlingerne om at købe en andel i De Beers."
+    },
+    "es": {
+      "title": "Según informes, Richemont abandona las negociaciones para adquirir De Beers",
+      "summary": "Según informes, Richemont se ha retirado de las negociaciones para adquirir una participación en De Beers."
+    },
+    "translatedAt": "2026-12-15T01:26:23.753Z"
+  },
+  "7d99294cd3d68d53": {
+    "da": {
+      "title": "Smykker vokser 20 % i første halvår hos Watches of Switzerland, drevet af amerikanske kvinder, der køber til sig selv",
+      "summary": "Watches of Switzerlands smykkesalg steg 20 % til 123 millioner pund i de seks måneder frem til 1. november og voksede dermed hurtigere end ursalget."
+    },
+    "es": {
+      "title": "La joyería crece un 20 % en el primer semestre en Watches of Switzerland, impulsada por mujeres estadounidenses que compran para sí mismas",
+      "summary": "Las ventas de joyería de Watches of Switzerland aumentaron un 20 %, hasta los 123 millones de libras, en los seis meses hasta el 1 de noviembre, superando el crecimiento de las ventas de relojes."
+    },
+    "translatedAt": "2026-12-15T01:26:23.753Z"
+  },
+  "b8af508759e6dd04": {
+    "da": {
+      "title": "Smykkesalget falder hos Signet i den seneste rapport",
+      "summary": "Signet Jewelers rapporterede om lavere salg i tredje kvartal, især på grund af lavere forbrug på brudesmykker."
+    },
+    "es": {
+      "title": "Las ventas de joyería de Signet caen en el último informe",
+      "summary": "Signet Jewelers informó de menores ventas en el tercer trimestre, principalmente debido a una reducción del gasto en joyería nupcial."
+    },
+    "translatedAt": "2026-12-15T01:26:23.753Z"
+  },
+  "5951ed68247f8080": {
+    "da": {
+      "title": "Swarovski skruer op for luksusambitionerne med laboratoriedyrkede diamanter og en oplevelsesrig butik på Champs-Élysées",
+      "summary": "Swarovski har åbnet en flagskibsbutik på Champs-Élysées, samtidig med at virksomheden udvider sit smykkesortiment med laboratoriedyrkede diamanter og går efter yngre kunder."
+    },
+    "es": {
+      "title": "Swarovski eleva sus ambiciones de lujo con diamantes cultivados en laboratorio y una tienda inmersiva en los Campos Elíseos",
+      "summary": "Swarovski ha abierto una tienda insignia en los Campos Elíseos mientras amplía su oferta de joyería con diamantes cultivados en laboratorio y busca atraer a compradores más jóvenes."
+    },
+    "translatedAt": "2026-12-15T01:26:23.753Z"
+  },
+  "dd47f05903245de7": {
+    "da": {
+      "title": "Lovisa står over for endnu et aktionæroprør over ledelsens aflønning",
+      "summary": "Lovisa står over for endnu et aktionæroprør over lederlønninger, hvilket øger presset på den australske smykkeforhandlers bestyrelse."
+    },
+    "es": {
+      "title": "Lovisa afronta una segunda protesta de accionistas por la remuneración de sus directivos",
+      "summary": "Lovisa afronta una segunda protesta de accionistas por los salarios de sus directivos, lo que aumenta la presión sobre la junta directiva del minorista australiano de joyería."
+    },
+    "translatedAt": "2026-12-15T01:26:25.702Z"
+  },
+  "65b959d8dd4f1473": {
+    "da": {
+      "title": "Phillips sætter amerikansk auktionsrekord for ure med et salg på 110 millioner dollar",
+      "summary": "Phillips satte sin tredje amerikanske auktionsrekord for ure i år med et salg på 110,1 millioner dollar i New York."
+    },
+    "es": {
+      "title": "Phillips bate el récord estadounidense de subastas de relojes con una venta de 110 millones de dólares",
+      "summary": "Phillips estableció este año su tercer récord estadounidense de subastas de relojes con una venta de 110,1 millones de dólares en Nueva York."
+    },
+    "translatedAt": "2026-12-15T01:26:25.702Z"
+  },
+  "db570aefc88a0277": {
+    "da": {
+      "title": "British Fashion Council og Pandora lancerer en fond for nye smykkedesignere",
+      "summary": "Pandora og British Fashion Council har lanceret BFC Jewellery Fund, der tilbyder nye britiske smykkedesignere mentorordninger og forretningsstøtte."
+    },
+    "es": {
+      "title": "British Fashion Council y Pandora lanzan un fondo para diseñadores emergentes de joyería",
+      "summary": "Pandora y British Fashion Council han lanzado el BFC Jewellery Fund, que ofrece mentoría y apoyo empresarial a diseñadores británicos emergentes de joyería."
+    },
+    "translatedAt": "2026-12-15T01:26:25.702Z"
   }
 }

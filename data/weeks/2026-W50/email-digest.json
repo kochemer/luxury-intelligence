@@ -1,0 +1,108 @@
+{
+  "week": "2026-W50",
+  "generatedAt": "2026-12-15T01:30:41.092Z",
+  "weeklyQuote": "Women buying their own jewellery drove 20% growth at Watches of Switzerland. Waiting for husbands means losing sales.",
+  "editorialTake": "Watches of Switzerland recorded £123 million in jewellery sales, up 20%. Purchases by women buying for themselves helped fuel growth as bridal spending weakened at Signet.\n\nThe increase covered the six months to November 1. Jewellery sales grew faster than watch sales at Watches of Switzerland. Signet reported lower third-quarter sales, led by reduced spending on bridal jewellery.\n\nA jeweller dependent on engagement and wedding purchases has less exposure to the spending that supported Watches of Switzerland’s growth.",
+  "readOneThing": {
+    "title": "Affirm wins FDIC approval to establish its own bank as Fed raises interest rates",
+    "url": "https://www.cnbc.com/2026/12/10/affirm-fdic-bank-approval.html"
+  },
+  "items": [
+    {
+      "rank": 1,
+      "title": "Affirm wins FDIC approval to establish its own bank as Fed raises interest rates",
+      "url": "https://www.cnbc.com/2026/12/10/affirm-fdic-bank-approval.html",
+      "source": "CNBC Technology",
+      "bullets": [
+        "The FDIC conditionally approved deposit insurance for Affirm's proposed Nevada industrial bank, which will accept deposits and issue loans directly.",
+        "Affirm currently funds its lending through partner banks and roughly 200 capital markets investors that buy or finance its loans.",
+        "Rival Klarna held $12.7 billion in customer deposits as of September, accounting for 88% of its funding."
+      ],
+      "summary": "Affirm won FDIC approval to open its own bank, potentially lowering its funding costs as interest rates rise."
+    },
+    {
+      "rank": 2,
+      "title": "Jewelry Grows 20% in H1 at Watches of Switzerland, Fueled by U.S. Women Buying for Themselves",
+      "url": "https://wwd.com/accessories-news/jewelry/jewelry-grows-20-percent-first-half-watches-of-switzerland-1239489198/",
+      "source": "WWD - Women's Wear Daily",
+      "bullets": [
+        "Watches of Switzerland reported first-half revenue of £974 million, up 15 percent, with jewelry sales growing faster than watches.",
+        "U.S. sales rose 23 percent to £501 million, while U.K. sales increased 9 percent to £473 million.",
+        "The company maintained its full-year forecast for revenue growth of 7 to 10 percent, excluding exchange-rate changes."
+      ],
+      "summary": "Watches of Switzerland’s jewellery sales rose 20% to £123 million in the six months to November 1, outpacing watch sales growth."
+    },
+    {
+      "rank": 3,
+      "title": "OpenAI launches GPT-6.3 Astra with direct audio-video processing and a day-long persistent mode",
+      "url": "https://the-decoder.com/openai-launches-gpt-6-3-astra-with-direct-audio-video-processing-and-a-day-long-persistent-mode/",
+      "source": "The Decoder",
+      "bullets": [
+        "OpenAI released GPT-6.3 Astra less than a month after its predecessor, reporting better coding performance and 25 percent faster API processing.",
+        "In OpenAI's internal tests, persistent mode raised the share of difficult math problems solved from 67.3 percent to 78.5 percent.",
+        "Artificial Analysis measured a 64 percent hallucination rate for Astra, five percentage points higher than its predecessor."
+      ],
+      "summary": "OpenAI launched GPT-6.3 Astra, which processes audio and video directly and can work independently for more than a day."
+    },
+    {
+      "rank": 4,
+      "title": "Lululemon CEO outlines ‘reset year’",
+      "url": "https://www.retaildive.com/news/lululemon-ceo-outlines-strategy-reset-year/876823/",
+      "source": "Retail Dive",
+      "bullets": [
+        "Lululemon CEO Heidi O’Neill announced plans to exit footwear and reduce the company’s product range starting in 2027.",
+        "Lululemon’s third-quarter revenue fell 9% to $2.3 billion, and the company now expects annual sales to decline as much as 8%.",
+        "Lululemon plans to cut product development time from 90 weeks to 60 weeks by fall 2028."
+      ],
+      "summary": "Lululemon CEO Heidi O’Neill called for fewer product variants and said the brand’s product problems were “structural and systemic.”"
+    },
+    {
+      "rank": 5,
+      "title": "DoorDash data breach leaks over 273M users’ addresses",
+      "url": "https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses/",
+      "source": "TechCrunch - Commerce",
+      "bullets": [
+        "DoorDash said hackers used AI tools during a November attack that exploited an unspecified vulnerability, which the company later patched.",
+        "Have I Been Pwned obtained stolen records covering more than 273 million DoorDash customers, including phone numbers and delivery locations.",
+        "DoorDash disclosed its first known breach in 2019, almost a year after hackers stole 4.9 million records."
+      ],
+      "summary": "A DoorDash data breach exposed home and email addresses for more than 273 million users."
+    },
+    {
+      "rank": 6,
+      "title": "Takeaways from Nvidia's delayed quarterly filing and CEO Jensen Huang's pay cut ",
+      "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/takeaways-from-nvidias-delayed-quarterly-filing-and-ceo-jensen-huangs-pay-cut/articleshow/136609269.cms",
+      "source": "Economic Times - Technology",
+      "bullets": [
+        "Nvidia's delayed quarterly filing disclosed investigations by US authorities into its relationship with Singapore-based customer Megaspeed and export-control compliance.",
+        "Jensen Huang forfeited unvested equity awards worth up to $189 million and accepted a $1 annual salary through fiscal 2028.",
+        "Nvidia's maximum exposure under customer financing guarantees rose by $9.5 billion to $118 billion, including $105 billion tied to SB Energy."
+      ],
+      "summary": "Nvidia cut CEO Jensen Huang's pay to $1 amid a scandal involving him and Singapore-based customer Megaspeed."
+    },
+    {
+      "rank": 7,
+      "title": "Swarovski Ups Luxury Ambitions With Lab-Grown Diamonds, Immersive Champs-Élysées Store",
+      "url": "https://wwd.com/business-news/retail/swarovski-champs-elysees-flagship-lab-grown-diamonds-1239483151/",
+      "source": "WWD - Business News",
+      "bullets": [
+        "Swarovski opened a 1,380-square-foot Paris store using its WonderLux design, which lets shoppers handle jewelry and receive individual styling advice.",
+        "Swarovski’s lab-grown diamonds are now available across about 80 percent of its global store network and represent its fastest-growing category.",
+        "Swarovski operates around 2,200 boutiques worldwide, including approximately 1,300 directly operated stores, within a network of about 7,000 sales locations."
+      ],
+      "summary": "Swarovski opened a Champs-Élysées flagship as it expands its jewellery offer with lab-grown diamonds and courts younger shoppers."
+    },
+    {
+      "rank": 8,
+      "title": "Google updates its shopping protocol to let users buy directly from YouTube ads",
+      "url": "https://techcrunch.com/2026/12/10/google-updates-its-shopping-protocol-to-let-users-buy-directly-from-youtube-ads/",
+      "source": "TechCrunch - Commerce",
+      "bullets": [
+        "Google updated its Universal Commerce Protocol, an open standard for AI shopping assistants, to simplify merchant signups through services including PayPal.",
+        "Google Pay checkout in YouTube ads becomes generally available in the United States this week on mobile devices and televisions.",
+        "Adyen said AI agents handled less than 0.5% of online retail transactions during Black Friday and Cyber Monday sales."
+      ],
+      "summary": "Google will let U.S. users buy directly from YouTube ads on mobile and TV in a few steps."
+    }
+  ]
+}

@@ -1,0 +1,3687 @@
+{
+  "funnelVersion": "v2",
+  "week": "2026-W50",
+  "generatedAt": "2026-12-15T01:26:04.853Z",
+  "models": {
+    "triage": "gpt-6-luna",
+    "judge": "gpt-6.1-sol",
+    "editor": "gpt-6.1-sol",
+    "embedding": "text-embedding-3-small"
+  },
+  "counts": {
+    "pool": 2117,
+    "hardFilterDropped": 5,
+    "hardFilterDroppedByReason": {
+      "url:spons": 5
+    },
+    "noSummaryDropped": 51,
+    "triaged": 2061,
+    "clusters": 1969,
+    "multiSourceClusters": 48,
+    "triage": {
+      "byCategory": {
+        "AI_and_Strategy": 341,
+        "Ecommerce_Retail_Tech": 191,
+        "Luxury_and_Consumer": 630,
+        "Jewellery_Industry": 293
+      },
+      "null": 606,
+      "byType": {
+        "hard_news": 716,
+        "analysis": 400,
+        "opinion": 116,
+        "other": 168,
+        "feature_profile": 145,
+        "podcast_video": 62,
+        "listicle_roundup": 98,
+        "sponsored": 62,
+        "review": 71,
+        "event_promo": 32,
+        "interview": 70,
+        "how_to_explainer": 39,
+        "press_release": 82
+      },
+      "fallbacks": 0,
+      "cached": 0,
+      "failedCalls": 0
+    },
+    "shortlist": {
+      "AI_and_Strategy": 25,
+      "Ecommerce_Retail_Tech": 25,
+      "Luxury_and_Consumer": 25,
+      "Jewellery_Industry": 25
+    },
+    "fulltext": {
+      "fetched": 79,
+      "snippet_only": 21
+    },
+    "judgeFallbacks": {
+      "Luxury_and_Consumer": 0,
+      "Jewellery_Industry": 0,
+      "AI_and_Strategy": 0,
+      "Ecommerce_Retail_Tech": 0
+    },
+    "picks": {
+      "Luxury_and_Consumer": {
+        "count": 7,
+        "barMet": true,
+        "llmFailed": false,
+        "leadCount": 5
+      },
+      "AI_and_Strategy": {
+        "count": 7,
+        "barMet": true,
+        "llmFailed": false,
+        "leadCount": 5
+      },
+      "Ecommerce_Retail_Tech": {
+        "count": 7,
+        "barMet": true,
+        "llmFailed": false,
+        "leadCount": 5
+      },
+      "Jewellery_Industry": {
+        "count": 7,
+        "barMet": true,
+        "llmFailed": false,
+        "leadCount": 5
+      }
+    }
+  },
+  "warnings": [],
+  "tokenUsage": {
+    "embedding": {
+      "calls": 1,
+      "promptTokens": 104804,
+      "completionTokens": 0
+    },
+    "triage": {
+      "calls": 53,
+      "promptTokens": 311046,
+      "completionTokens": 87230
+    },
+    "judge": {
+      "calls": 100,
+      "promptTokens": 213319,
+      "completionTokens": 8195
+    },
+    "editor": {
+      "calls": 4,
+      "promptTokens": 12161,
+      "completionTokens": 1560
+    }
+  },
+  "timingsMs": {
+    "hardFilters": 26,
+    "cluster": 11001,
+    "triage": 138835,
+    "shortlist": 4,
+    "fullText": 11577,
+    "judge": 44117,
+    "editor": 15331,
+    "judgeAndEditorWall": 57355
+  },
+  "categories": {
+    "Luxury_and_Consumer": [
+      {
+        "title": "Lululemon exits footwear as third-quarter revenue falls 9 percent",
+        "source": "FashionUnited",
+        "url": "https://fashionunited.com/news/business/lululemon-exits-footwear-as-third-quarter-revenue-falls-9-percent/2026120976220",
+        "clusterId": "c0124",
+        "coverage": 4,
+        "shortlistScore": 49,
+        "triage": {
+          "type": "hard_news",
+          "significance": 4,
+          "adRisk": "low",
+          "reason": "Lululemon exits footwear as sales fall and guidance weakens."
+        },
+        "fulltext": {
+          "status": "fetched",
+          "paywall": "not_paywalled",
+          "wordCount": 375,
+          "disclosures": []
+        },
+        "judge": {
+          "scores": {
+            "significance": 4,
+            "substance": 3,
+            "insight": 2,
+            "writing": 4,
+            "independence": 3
+          },
+          "quality": 3.25,
+          "hiddenAd": false,
+          "why": "Footwear exit, sharp Americas declines and reduced guidance signal a significant strategic retrenchment at a major global activewear brand.",
+          "mainCompany": "Lululemon"
+        },
+        "sameEvent": "e1",
+        "dropReason": "same-event"
+      },
+      {
+        "title": "Kering buys minority stake in Willy Chavarria",
+        "source": "FashionUnited",
+        "url": "https://fashionunited.com/news/business/kering-buys-minority-stake-in-willy-chavarria/2026120776168",
+        "clusterId": "c0122",
+        "coverage": 3,
+        "shortlistScore": 47,
+        "triage": {
+          "type": "hard_news",
+          "significance": 4,
+          "adRisk": "low",
+          "reason": "Kering’s investment in a rising designer label is a notable strategic move."
+        },
+        "fulltext": {
+          "status": "fetched",
+          "paywall": "not_paywalled",
+          "wordCount": 422,
+          "disclosures": []
+        },
+        "judge": {
+          "scores": {
+            "significance": 4,
+            "substance": 3,
+            "insight": 3,
+            "writing": 3,
+            "independence": 4
+          },
+          "quality": 3.5,
+          "hiddenAd": false,
+          "why": "Kering’s minority investment signals selective support for emerging labels despite its stated focus on developing existing houses.",
+          "mainCompany": "Kering"
+        },
+        "picked": {
+          "rank": 4,
+          "tier": "lead",
+          "editorWhy": "Kering’s emerging-label investment signals selective dealmaking despite its focus on existing luxury houses."
+        }
+      },
+      {
+        "title": "Frasers profits jump 30.9% as luxury strategy gathers pace",
+        "source": "Retail Gazette",
+        "url": "https://www.retailgazette.co.uk/blog/2026/12/frasers-profits-jump-30-9/",
+        "clusterId": "c0289",
+        "coverage": 3,
+        "shortlistScore": 47,
+        "triage": {
+          "type": "hard_news",
+          "significance": 4,
+          "adRisk": "low",
+          "reason": "Frasers interim results and luxury expansion are important to fashion retail."
+        },
+        "fulltext": {
+          "status": "fetched",
+          "paywall": "not_paywalled",
+          "wordCount": 1185,
+          "disclosures": []
+        },
+        "judge": {
+          "scores": {
+            "significance": 4,
+            "substance": 4,
+            "insight": 3,
+            "writing": 4,
+            "independence": 3
+          },
+          "quality": 3.65,
+          "hiddenAd": false,
+          "why": "Profit growth and reinstated guidance signal expanding international scale, while falling luxury sales complicate Frasers’ premium retail ambitions.",
+          "mainCompany": "Frasers Group"
+        },
+        "sameEvent": "e2",
+        "dropReason": "domain-cap"
+      },
+      {
+        "title": "Frasers Group profits jump as it reinstates guidance",
+        "source": "Drapers",
+        "url": "https://www.drapersonline.com/news/frasers-group-profits-jump-as-it-reinstates-guidance",
+        "clusterId": "c0113",
+        "coverage": 2,
+        "shortlistScore": 45,
+        "triage": {
+          "type": "hard_news",
+          "significance": 4,
+          "adRisk": "low",
+          "reason": "Frasers reports strong interim profit growth and restores full-year guidance."
+        },
+        "fulltext": {
+          "status": "fetched",
+          "paywall": "not_paywalled",
+          "wordCount": 467,
+          "disclosures": []
+        },
+        "judge": {
+          "scores": {
+            "significance": 4,
+            "substance": 4,
+            "insight": 3,
+            "writing": 4,
+            "independence": 4
+          },
+          "quality": 3.8,
+          "hiddenAd": false,
+          "why": "Results reveal acquisition-led international growth, weaker underlying retail profit and rising debt as Frasers reinstates guidance.",
+          "mainCompany": "Frasers Group"
+        },
+        "sameEvent": "e2",
+        "picked": {
+          "rank": 2,
+          "tier": "lead",
+          "editorWhy": "Frasers’ results expose acquisition-led growth, weaker underlying profitability and rising debt behind its international expansion."
+        }
+      },
+      {
+        "title": "Birkenstock achieves 12 percent revenue growth in 2026 despite falling net profit",
+        "source": "FashionUnited",
+        "url": "https://fashionunited.com/news/business/birkenstock-achieves-12-percent-revenue-growth-in-2026-despite-falling-net-profit/2026121076254",
+        "clusterId": "c0099",
+        "coverage": 1,
+        "shortlistScore": 43,
+        "triage": {
+          "type": "hard_news",
+          "significance": 4,
+          "adRisk": "low",
+          "reason": "Full-year results and outlook from a major listed footwear brand."
+        },
+        "fulltext": {
+          "status": "fetched",
+          "paywall": "not_paywalled",
+          "wordCount": 510,
+          "disclosures": []
+        },
+        "judge": {
+          "scores": {
+            "significance": 4,
+            "substance": 4,
+            "insight": 3,
+            "writing": 4,
+            "independence": 3
+          },
+          "quality": 3.65,
+          "hiddenAd": false,
+          "why": "Sharply slower growth guidance and US inventory pressures signal challenges for full-price footwear brands despite strong annual sales.",
+          "mainCompany": "Birkenstock"
+        },
+        "sameEvent": "e3",
+        "dropReason": "same-event"
+      },
+      {
+        "title": "Lululemon CEO Heidi O’Neill Sets Course for the Future",
+        "source": "WWD - Business News",
+        "url": "https://wwd.com/business-news/financial/lululemon-q3-2026-ceo-heidi-oneill-1239485926/",
+        "clusterId": "c0644",
+        "coverage": 1,
+        "shortlistScore": 43,
+        "triage": {
+          "type": "analysis",
+          "significance": 4,
+          "adRisk": "low",
+          "reason": "Lululemon’s new CEO sets priorities and begins restructuring footwear."
+        },
+        "fulltext": {
+          "status": "fetched",
+          "paywall": "not_paywalled",
+          "wordCount": 1642,
+          "disclosures": []
+        },
+        "judge": {
+          "scores": {
+            "significance": 4,
+            "substance": 4,
+            "insight": 4,
+            "writing": 4,
+            "independence": 5
+          },
+          "quality": 4.15,
+          "hiddenAd": false,
+          "why": "Falling sales and a footwear exit signal a major reset at a global activewear brand, with implications for competitors.",
+          "mainCompany": "Lululemon"
+        },
+        "sameEvent": "e1",
+        "dropReason": "same-event"
+      },
+      {
+        "title": "Birkenstock Shares Down After Warning of Slower Growth Ahead as U.S. Business Slows",
+        "source": "Footwear News",
+        "url": "https://wwd.com/footwear-news/shoe-industry-news/birkenstock-birk-q4-2026-earnings-us-market-slower-growth-1239489315/",
+        "clusterId": "c0687",
+        "coverage": 1,
+        "shortlistScore": 43,
+        "triage": {
+          "type": "hard_news",
+          "significance": 4,
+          "adRisk": "low",
+          "reason": "Birkenstock's weaker growth outlook and US slowdown are material trading news."
+        },
+        "fulltext": {
+          "status": "fetched",
+          "paywall": "not_paywalled",
+          "wordCount": 741,
+          "disclosures": []
+        },
+        "judge": {
+          "scores": {
+            "significance": 4,
+            "substance": 4,
+            "insight": 3,
+            "writing": 3,
+            "independence": 3
+          },
+          "quality": 3.55,
+          "hiddenAd": false,
+          "why": "Weaker US demand and excess clog inventory drive a growth warning, highlighting full-price footwear pressures and product concentration risk.",
+          "mainCompany": "Birkenstock"
+        },
+        "sameEvent": "e3",
+        "dropReason": "same-event"
+      },
+      {
+        "title": "Lululemon’s New CEO, A Nike Veteran, Is Scrapping Footwear",
+        "source": "Footwear News",
+        "url": "https://wwd.com/footwear-news/shoe-industry-news/lululemon-shoes-exit-details-ceo-heidi-oneill-1239486022/",
+        "clusterId": "c0699",
+        "coverage": 1,
+        "shortlistScore": 43,
+        "triage": {
+          "type": "hard_news",
+          "significance": 4,
+          "adRisk": "low",
+          "reason": "Coverage of Lululemon's footwear exit and new CEO adds detail to a major brand update."
+        },
+        "fulltext": {
+          "status": "fetched",
+          "paywall": "not_paywalled",
+          "wordCount": 611,
+          "disclosures": []
+        },
+        "judge": {
+          "scores": {
+            "significance": 4,
+            "substance": 3,
+            "insight": 2,
+            "writing": 3,
+            "independence": 3
+          },
+          "quality": 3.15,
+          "hiddenAd": false,
+          "why": "Footwear exit signals a strategic retreat under new leadership, with $30 million–$35 million in expected restructuring charges.",
+          "mainCompany": "Lululemon"
+        },
+        "sameEvent": "e1",
+        "dropReason": "same-event"
+      },
+      {
+        "title": "Kering Struggles to Gain Traction With Gucci",
+        "source": "Business of Fashion (via Bing News)",
+        "url": "https://www.businessoffashion.com/articles/luxury/kering-gucci-luca-de-meo/",
+        "clusterId": "c1076",
+        "coverage": 1,
+        "shortlistScore": 43,
+        "triage": {
+          "type": "analysis",
+          "significance": 4,
+          "adRisk": "low",
+          "reason": "Reports on Kering's ongoing difficulty reviving Gucci amid weak luxury demand."
+        },
+        "fulltext": {
+          "status": "snippet_only",
+          "paywall": "unknown",
+          "wordCount": 29,
+          "disclosures": []
+        },
+        "judge": {
+          "scores": {
+            "significance": 4,
+            "substance": 2,
+            "insight": 2,
+            "writing": 4,
+            "independence": 4
+          },
+          "quality": 3.2,
+          "hiddenAd": false,
+          "why": "Gucci’s stalled turnaround remains important for Kering and the wider luxury sector, but the snippet provides little supporting evidence.",
+          "mainCompany": "Kering"
+        },
+        "picked": {
+          "rank": 6,
+          "tier": "more",
+          "editorWhy": "Gucci’s stalled turnaround remains important for Kering and the wider luxury sector, but the snippet provides little supporting evidence."
+        }
+      },
+      {
+        "title": "Nike Faces Its First Earnings Test Post-Investor Day",
+        "source": "Business of Fashion (via Bing News)",
+        "url": "https://www.businessoffashion.com/briefings/sports/nike-faces-its-first-earnings-test-post-investor-day/",
+        "clusterId": "c1087",
+        "coverage": 1,
+        "shortlistScore": 43,
+        "triage": {
+          "type": "analysis",
+          "significance": 4,
+          "adRisk": "low",
+          "reason": "Nike’s forthcoming earnings test is important for a major global brand."
+        },
+        "fulltext": {
+          "status": "snippet_only",
+          "paywall": "unknown",
+          "wordCount": 38,
+          "disclosures": []
+        },
+        "judge": {
+          "scores": {
+            "significance": 3,
+            "substance": 2,
+            "insight": 2,
+            "writing": 3,
+            "independence": 4
+          },
+          "quality": 2.75,
+          "hiddenAd": false,
+          "why": "Nike’s upcoming earnings will test its promised recovery, but the snippet provides no results or substantive analysis.",
+          "mainCompany": "Nike"
+        },
+        "dropReason": "not_selected"
+      },
+      {
+        "title": "Frasers Group Sees Record Profit, Mulls Property Spinoff",
+        "source": "Business of Fashion (via Bing News)",
+        "url": "https://www.businessoffashion.com/news/retail/frasers-group-sees-record-profit-mulls-property-spinoff/",
+        "clusterId": "c1104",
+        "coverage": 1,
+        "shortlistScore": 43,
+        "triage": {
+          "type": "hard_news",
+          "significance": 4,
+          "adRisk": "low",
+          "reason": "Frasers reports record-profit expectations and considers a property-arm spinoff."
+        },
+        "fulltext": {
+          "status": "snippet_only",
+          "paywall": "unknown",
+          "wordCount": 24,
+          "disclosures": []
+        },
+        "judge": {
+          "scores": {
+            "significance": 4,
+            "substance": 2,
+            "insight": 1,
+            "writing": 4,
+            "independence": 3
+          },
+          "quality": 2.85,
+          "hiddenAd": false,
+          "why": "A potential property spinoff and record profit outlook signal strategic and financial changes at a major international retailer.",
+          "mainCompany": "Frasers Group"
+        },
+        "sameEvent": "e2",
+        "dropReason": "not_selected"
+      },
+      {
+        "title": "Lululemon Cuts Annual Revenue Forecast, Plans to Exit Footwear Business",
+        "source": "Business of Fashion (via Bing News)",
+        "url": "https://www.businessoffashion.com/news/sports/lululemon-cuts-annual-revenue-forecast-plans-to-exit-footwear-business/",
+        "clusterId": "c1106",
+        "coverage": 1,
+        "shortlistScore": 43,
+        "triage": {
+          "type": "hard_news",
+          "significance": 4,
+          "adRisk": "low",
+          "reason": "A lowered revenue forecast and footwear exit are significant developments at a direct peer."
+        },
+        "fulltext": {
+          "status": "snippet_only",
+          "paywall": "unknown",
+          "wordCount": 25,
+          "disclosures": []
+        },
+        "judge": {
+          "scores": {
+            "significance": 4,
+            "substance": 2,
+            "insight": 1,
+            "writing": 4,
+            "independence": 4
+          },
+          "quality": 3,
+          "hiddenAd": false,
+          "why": "A revenue forecast cut and footwear exit signal a meaningful strategic reset at a major global activewear brand.",
+          "mainCompany": "Lululemon"
+        },
+        "sameEvent": "e1",
+        "dropReason": "same-event"
+      },
+      {
+        "title": "Birkenstock revenues rise",
+        "source": "Drapers",
+        "url": "https://www.drapersonline.com/news/birkenstock-revenue-and-profits-rise",
+        "clusterId": "c1311",
+        "coverage": 1,
+        "shortlistScore": 43,
+        "triage": {
+          "type": "hard_news",
+          "significance": 4,
+          "adRisk": "low",
+          "reason": "Birkenstock reported annual revenue and profit growth and flagged US market issues."
+        },
+        "fulltext": {
+          "status": "fetched",
+          "paywall": "not_paywalled",
+          "wordCount": 505,
+          "disclosures": []
+        },
+        "judge": {
+          "scores": {
+            "significance": 4,
+            "substance": 3,
+            "insight": 3,
+            "writing": 3,
+            "independence": 3
+          },
+          "quality": 3.35,
+          "hiddenAd": false,
+          "why": "Growth guidance slows as US inventory builds, highlighting promotional pressure and risks from reliance on a single footwear bestseller.",
+          "mainCompany": "Birkenstock"
+        },
+        "sameEvent": "e3",
+        "dropReason": "same-event"
+      },
+      {
+        "title": "Lululemon slashes guidance and cuts footwear",
+        "source": "Drapers",
+        "url": "https://www.drapersonline.com/news/lululemon-slashes-guidance-and-cuts-footwear",
+        "clusterId": "c1323",
+        "coverage": 1,
+        "shortlistScore": 43,
+        "triage": {
+          "type": "hard_news",
+          "significance": 4,
+          "adRisk": "low",
+          "reason": "Lululemon cuts guidance and exits footwear, a material update from a major brand."
+        },
+        "fulltext": {
+          "status": "fetched",
+          "paywall": "not_paywalled",
+          "wordCount": 329,
+          "disclosures": []
+        },
+        "judge": {
+          "scores": {
+            "significance": 4,
+            "substance": 3,
+            "insight": 2,
+            "writing": 3,
+            "independence": 3
+          },
+          "quality": 3.15,
+          "hiddenAd": false,
+          "why": "Sharp guidance cuts and a footwear exit signal significant retrenchment at a major international activewear retailer.",
+          "mainCompany": "Lululemon"
+        },
+        "sameEvent": "e1",
+        "dropReason": "same-event"
+      },
+      {
+        "title": "Rent the Runway Boosts Engagement With AI-Powered Personalization and Virtual Try-ons",
+        "source": "PYMNTS",
+        "url": "https://www.pymnts.com/earnings/2026/rent-the-runway-boosts-engagement-with-ai-powered-personalization-and-virtual-try-ons/",
+        "clusterId": "c1740",
+        "coverage": 1,
+        "shortlistScore": 43,
+        "triage": {
+          "type": "analysis",
+          "significance": 4,
+          "adRisk": "low",
+          "reason": "Rent the Runway’s quarterly results highlight engagement gains from AI personalization and virtual try-ons."
+        },
+        "fulltext": {
+          "status": "fetched",
+          "paywall": "not_paywalled",
+          "wordCount": 593,
+          "disclosures": [
+            "in partnership with"
+          ]
+        },
+        "judge": {
+          "scores": {
+            "significance": 3,
+            "substance": 2,
+            "insight": 2,
+            "writing": 3,
+            "independence": 3
+          },
+          "quality": 2.6,
+          "hiddenAd": false,
+          "why": "Offers fashion ecommerce engagement metrics and a technology leadership appointment, but no independent evidence of commercial impact.",
+          "mainCompany": "Rent the Runway"
+        },
+        "dropReason": "not_selected"
+      },
+      {
+        "title": "Lululemon CEO outlines ‘reset year’",
+        "source": "Retail Dive",
+        "url": "https://www.retaildive.com/news/lululemon-ceo-outlines-strategy-reset-year/876823/",
+        "clusterId": "c1809",
+        "coverage": 1,
+        "shortlistScore": 43,
+        "triage": {
+          "type": "hard_news",
+          "significance": 4,
+          "adRisk": "low",
+          "reason": "Lululemon CEO outlines a reset, SKU cuts and structural product issues."
+        },
+        "fulltext": {
+          "status": "fetched",
+          "paywall": "not_paywalled",
+          "wordCount": 703,
+          "disclosures": []
+        },
+        "judge": {
+          "scores": {
+            "significance": 4,
+            "substance": 4,
+            "insight": 4,
+            "writing": 4,
+            "independence": 5
+          },
+          "quality": 4.15,
+          "hiddenAd": false,
+          "why": "Falling sales, reduced guidance and a footwear exit signal a multiyear reset for a major global activewear brand.",
+          "mainCompany": "Lululemon"
+        },
+        "sameEvent": "e1",
+        "picked": {
+          "rank": 1,
+          "tier": "lead",
+          "editorWhy": "Lululemon’s footwear exit and guidance cuts reveal a major activewear reset with competitive implications."
+        }
+      },
+      {
+        "title": "Birkenstock shares plunge 23% as boss admits bestseller ‘became too popular’",
+        "source": "Retail Gazette",
+        "url": "https://www.retailgazette.co.uk/blog/2026/12/birkenstock-shares-plunge-23-as-boss-admits-bestseller-became-too-popular/",
+        "clusterId": "c1818",
+        "coverage": 1,
+        "shortlistScore": 43,
+        "triage": {
+          "type": "analysis",
+          "significance": 4,
+          "adRisk": "low",
+          "reason": "Birkenstock shares plunged after the CEO linked overdistribution to weakened premium positioning."
+        },
+        "fulltext": {
+          "status": "fetched",
+          "paywall": "not_paywalled",
+          "wordCount": 1850,
+          "disclosures": []
+        },
+        "judge": {
+          "scores": {
+            "significance": 4,
+            "substance": 4,
+            "insight": 4,
+            "writing": 4,
+            "independence": 4
+          },
+          "quality": 4,
+          "hiddenAd": false,
+          "why": "Sharp growth slowdown and share slump highlight overdistribution risks, pricing pressure and the trade-off between scarcity and retail expansion.",
+          "mainCompany": "Birkenstock"
+        },
+        "sameEvent": "e3",
+        "picked": {
+          "rank": 3,
+          "tier": "lead",
+          "editorWhy": "Birkenstock’s slowdown highlights overdistribution risks and the commercial limits of bestseller-driven growth."
+        }
+      },
+      {
+        "title": "EU forces retailers to reveal scale of unsold stock waste as first figures expose 1,480 tonnes discarded",
+        "source": "Retail Gazette",
+        "url": "https://www.retailgazette.co.uk/blog/2026/12/eu-unsold-stock-1480-tonnes/",
+        "clusterId": "c1823",
+        "coverage": 1,
+        "shortlistScore": 43,
+        "triage": {
+          "type": "hard_news",
+          "significance": 4,
+          "adRisk": "low",
+          "reason": "EU disclosures reveal unsold-stock waste, directly affecting fashion retailers."
+        },
+        "fulltext": {
+          "status": "fetched",
+          "paywall": "not_paywalled",
+          "wordCount": 1805,
+          "disclosures": []
+        },
+        "judge": {
+          "scores": {
+            "significance": 4,
+            "substance": 4,
+            "insight": 4,
+            "writing": 4,
+            "independence": 4
+          },
+          "quality": 4,
+          "hiddenAd": false,
+          "why": "First EU stock-waste disclosures expose reporting gaps and operational risks for international fashion brands managing surplus inventory.",
+          "mainCompany": null
+        },
+        "picked": {
+          "rank": 5,
+          "tier": "lead",
+          "editorWhy": "EU waste disclosures create reporting and inventory-management implications for fashion retailers and brands."
+        }
+      },
+      {
+        "title": "Frasers to report half-year results on Thursday amid luxury pivot and sportswear investments",
+        "source": "The Industry.fashion",
+        "url": "https://www.theindustry.fashion/frasers-to-report-half-year-results-on-thursday-amid-luxury-pivot-and-sportswear-investments/?utm_source=rss&utm_medium=rss&utm_campaign=frasers-to-report-half-year-results-on-thursday-amid-luxury-pivot-and-sportswear-investments",
+        "clusterId": "c1881",
+        "coverage": 1,
+        "shortlistScore": 43,
+        "triage": {
+          "type": "analysis",
+          "significance": 4,
+          "adRisk": "low",
+          "reason": "Frasers’ imminent half-year results follow major luxury investments and takeover activity."
+        },
+        "fulltext": {
+          "status": "fetched",
+          "paywall": "not_paywalled",
+          "wordCount": 1025,
+          "disclosures": []
+        },
+        "judge": {
+          "scores": {
+            "significance": 3,
+            "substance": 3,
+            "insight": 3,
+            "writing": 4,
+            "independence": 4
+          },
+          "quality": 3.25,
+          "hiddenAd": false,
+          "why": "Results preview highlights guidance uncertainty, luxury restructuring and Hugo Boss consolidation risks, but provides little new reporting.",
+          "mainCompany": "Frasers Group"
+        },
+        "sameEvent": "e2",
+        "dropReason": "same-event"
+      },
+      {
+        "title": "Princess Diana’s Iconic ‘Revenge Dress’ Just Sold for a Record $7.2 Million",
+        "source": "Robb Report",
+        "url": "https://robbreport.com/shelter/art-collectibles/princess-diana-revenge-dress-auction-record-1238902257/",
+        "clusterId": "c0169",
+        "coverage": 5,
+        "shortlistScore": 39,
+        "triage": {
+          "type": "hard_news",
+          "significance": 3,
+          "adRisk": "low",
+          "reason": "Record auction price for Princess Diana's dress is a notable fashion-market event."
+        },
+        "fulltext": {
+          "status": "fetched",
+          "paywall": "not_paywalled",
+          "wordCount": 722,
+          "disclosures": []
+        },
+        "judge": {
+          "scores": {
+            "significance": 3,
+            "substance": 3,
+            "insight": 2,
+            "writing": 3,
+            "independence": 3
+          },
+          "quality": 2.8,
+          "hiddenAd": false,
+          "why": "A record fashion auction highlights demand for celebrity provenance, but offers limited implications for the wider luxury industry.",
+          "mainCompany": "Sotheby's"
+        },
+        "dropReason": "not_selected"
+      },
+      {
+        "title": "Abercrombie & Fitch revives Ruehl after 17 years",
+        "source": "Drapers",
+        "url": "https://www.drapersonline.com/news/abercrombie-fitch-revives-ruehl-after-17-years",
+        "clusterId": "c0092",
+        "coverage": 4,
+        "shortlistScore": 39,
+        "triage": {
+          "type": "hard_news",
+          "significance": 3,
+          "adRisk": "low",
+          "reason": "Abercrombie revives a premium label, a notable brand strategy move."
+        },
+        "fulltext": {
+          "status": "fetched",
+          "paywall": "not_paywalled",
+          "wordCount": 158,
+          "disclosures": []
+        },
+        "judge": {
+          "scores": {
+            "significance": 3,
+            "substance": 2,
+            "insight": 2,
+            "writing": 3,
+            "independence": 3
+          },
+          "quality": 2.6,
+          "hiddenAd": false,
+          "why": "Ruehl’s revival signals a renewed premium push, but reporting provides little detail on strategy, rollout or commercial ambitions.",
+          "mainCompany": "Abercrombie & Fitch"
+        },
+        "dropReason": "not_selected"
+      },
+      {
+        "title": "Tesla and SpaceX End Merger Talks as Companies Disgree on Valuation",
+        "source": "NYTimes Technology",
+        "url": "https://www.nytimes.com/2026/12/07/business/tesla-spacex-merger-talks-musk.html",
+        "clusterId": "c0204",
+        "coverage": 5,
+        "shortlistScore": 39,
+        "triage": {
+          "type": "hard_news",
+          "significance": 3,
+          "adRisk": "low",
+          "reason": "Tesla and SpaceX ended merger talks, a notable but indirect corporate-strategy story."
+        },
+        "fulltext": {
+          "status": "snippet_only",
+          "paywall": "unknown",
+          "wordCount": 20,
+          "disclosures": []
+        },
+        "judge": {
+          "scores": {
+            "significance": 1,
+            "substance": 2,
+            "insight": 1,
+            "writing": 4,
+            "independence": 4
+          },
+          "quality": 1.95,
+          "hiddenAd": false,
+          "why": "Failed Tesla–SpaceX merger talks have little direct relevance to fashion, luxury, jewellery or ecommerce professionals.",
+          "mainCompany": null
+        },
+        "dropReason": "not_selected"
+      },
+      {
+        "title": "Balzac Paris Sets Its Sights on the U.K. With First London Flagship",
+        "source": "WWD - Business News",
+        "url": "https://wwd.com/business-news/retail/balzac-paris-london-flagship-uk-retail-expansion-1239489180/",
+        "clusterId": "c0650",
+        "coverage": 2,
+        "shortlistScore": 35,
+        "triage": {
+          "type": "hard_news",
+          "significance": 3,
+          "adRisk": "low",
+          "reason": "Digital-native French label opens its first London flagship in a key international market."
+        },
+        "fulltext": {
+          "status": "fetched",
+          "paywall": "not_paywalled",
+          "wordCount": 1586,
+          "disclosures": []
+        },
+        "judge": {
+          "scores": {
+            "significance": 2,
+            "substance": 4,
+            "insight": 3,
+            "writing": 4,
+            "independence": 3
+          },
+          "quality": 2.95,
+          "hiddenAd": false,
+          "why": "London opening illustrates a digital-first brand’s measured international retail expansion, but its immediate industry impact is limited.",
+          "mainCompany": "Balzac Paris"
+        },
+        "dropReason": "not_selected"
+      },
+      {
+        "title": "CHANEL-owning family appoints Arthur Heilbronn (40) to President",
+        "source": "CPP-Luxury",
+        "url": "https://cpp-luxury.com/chanel-owning-family-appoints-arthur-heilbronn-40-to-president/",
+        "clusterId": "c0003",
+        "coverage": 1,
+        "shortlistScore": 33,
+        "triage": {
+          "type": "hard_news",
+          "significance": 3,
+          "adRisk": "low",
+          "reason": "Leadership change at the family office that owns Chanel."
+        },
+        "fulltext": {
+          "status": "fetched",
+          "paywall": "not_paywalled",
+          "wordCount": 547,
+          "disclosures": []
+        },
+        "judge": {
+          "scores": {
+            "significance": 3,
+            "substance": 3,
+            "insight": 2,
+            "writing": 3,
+            "independence": 4
+          },
+          "quality": 2.95,
+          "hiddenAd": false,
+          "why": "Leadership succession at Chanel’s owners’ investment office matters for family governance, but does not change Chanel’s operational leadership.",
+          "mainCompany": "Mousse Partners"
+        },
+        "picked": {
+          "rank": 7,
+          "tier": "more",
+          "editorWhy": "Leadership succession at Chanel’s owners’ investment office matters for family governance, but does not change Chanel’s operational leadership."
+        }
+      },
+      {
+        "title": "Why Beauty Brands Are Cutting SKUs Instead of Launching More (Best of 2026)",
+        "source": "Fashionista",
+        "url": "https://fashionista.com/2026/12/beauty-brands-sku-reduction-retail-strategy-2",
+        "clusterId": "c0068",
+        "coverage": 1,
+        "shortlistScore": 33,
+        "triage": {
+          "type": "analysis",
+          "significance": 3,
+          "adRisk": "low",
+          "reason": "Explains beauty brands’ assortment reductions as a retail strategy trend, based on industry examples."
+        },
+        "fulltext": {
+          "status": "snippet_only",
+          "paywall": "unknown",
+          "wordCount": 25,
+          "disclosures": []
+        },
+        "judge": {
+          "scores": {
+            "significance": 3,
+            "substance": 1,
+            "insight": 2,
+            "writing": 4,
+            "independence": 4
+          },
+          "quality": 2.65,
+          "hiddenAd": false,
+          "why": "Beauty assortment rationalisation could affect retail strategy, but the snippet offers no examples or evidence of business impact.",
+          "mainCompany": null
+        },
+        "dropReason": "not_selected"
+      }
+    ],
+    "AI_and_Strategy": [
+      {
+        "title": "OpenAI launches GPT-6.3 Astra with direct audio-video processing and a day-long persistent mode",
+        "source": "The Decoder",
+        "url": "https://the-decoder.com/openai-launches-gpt-6-3-astra-with-direct-audio-video-processing-and-a-day-long-persistent-mode/",
+        "clusterId": "c0579",
+        "coverage": 2,
+        "shortlistScore": 55,
+        "triage": {
+          "type": "hard_news",
+          "significance": 5,
+          "adRisk": "low",
+          "reason": "A major OpenAI model release adds direct audio-video processing and persistent operation."
+        },
+        "fulltext": {
+          "status": "fetched",
+          "paywall": "not_paywalled",
+          "wordCount": 1910,
+          "disclosures": []
+        },
+        "judge": {
+          "scores": {
+            "significance": 5,
+            "substance": 4,
+            "insight": 4,
+            "writing": 4,
+            "independence": 5
+          },
+          "quality": 4.5,
+          "hiddenAd": false,
+          "why": "Frontier release advances multimodal processing and autonomous work, with independent tests revealing cost advantages, reliability risks and mixed persistence gains.",
+          "mainCompany": "OpenAI"
+        },
+        "sameEvent": "e1",
+        "picked": {
+          "rank": 1,
+          "tier": "lead",
+          "editorWhy": "Major multimodal upgrade could expand creative production and automation, with independent testing highlighting reliability risks."
+        }
+      },
+      {
+        "title": "OpenAI announces GPT-6.3 Astra after lukewarm reception to its previous model",
+        "source": "CNBC Technology",
+        "url": "https://www.cnbc.com/2026/12/11/openai-announces-gpt-6point3-astra-its-latest-ai-model.html",
+        "clusterId": "c1166",
+        "coverage": 1,
+        "shortlistScore": 53,
+        "triage": {
+          "type": "hard_news",
+          "significance": 5,
+          "adRisk": "low",
+          "reason": "Independent coverage of OpenAI’s latest frontier-model release."
+        },
+        "fulltext": {
+          "status": "fetched",
+          "paywall": "not_paywalled",
+          "wordCount": 721,
+          "disclosures": []
+        },
+        "judge": {
+          "scores": {
+            "significance": 5,
+            "substance": 3,
+            "insight": 3,
+            "writing": 4,
+            "independence": 4
+          },
+          "quality": 3.95,
+          "hiddenAd": false,
+          "why": "Frontier model release expands multimodal work capabilities and usage allowances, intensifying enterprise AI competition; performance claims remain unverified.",
+          "mainCompany": "OpenAI"
+        },
+        "sameEvent": "e1",
+        "dropReason": "not_selected"
+      },
+      {
+        "title": "Anthropic bans cryptanalysis with Claude as its own mathematician claims breakthroughs in number theory",
+        "source": "The Decoder",
+        "url": "https://the-decoder.com/anthropic-bans-cryptanalysis-with-claude-as-its-own-mathematician-claims-breakthroughs-in-number-theory/",
+        "clusterId": "c0019",
+        "coverage": 3,
+        "shortlistScore": 47,
+        "triage": {
+          "type": "analysis",
+          "significance": 4,
+          "adRisk": "low",
+          "reason": "Anthropic’s cryptanalysis restrictions reflect material cybersecurity and research implications for advanced AI."
+        },
+        "fulltext": {
+          "status": "fetched",
+          "paywall": "not_paywalled",
+          "wordCount": 1024,
+          "disclosures": []
+        },
+        "judge": {
+          "scores": {
+            "significance": 4,
+            "substance": 3,
+            "insight": 3,
+            "writing": 3,
+            "independence": 4
+          },
+          "quality": 3.5,
+          "hiddenAd": false,
+          "why": "Claude’s cryptanalysis restrictions signal emerging AI security risks, though the reported encryption weaknesses and mathematical breakthroughs remain insufficiently explained.",
+          "mainCompany": "Anthropic"
+        },
+        "sameEvent": "e2",
+        "dropReason": "not_selected"
+      },
+      {
+        "title": "Google brings rival AI models into its Gemini business agent while launching \"Minis\" as AI teammates",
+        "source": "The Decoder",
+        "url": "https://the-decoder.com/google-brings-rival-ai-models-into-its-gemini-business-agent-while-launching-minis-as-ai-teammates/",
+        "clusterId": "c0563",
+        "coverage": 2,
+        "shortlistScore": 45,
+        "triage": {
+          "type": "hard_news",
+          "significance": 4,
+          "adRisk": "low",
+          "reason": "Google’s worldwide business-agent rollout adds rival models and virtual AI teammates."
+        },
+        "fulltext": {
+          "status": "fetched",
+          "paywall": "not_paywalled",
+          "wordCount": 342,
+          "disclosures": []
+        },
+        "judge": {
+          "scores": {
+            "significance": 4,
+            "substance": 3,
+            "insight": 2,
+            "writing": 4,
+            "independence": 3
+          },
+          "quality": 3.25,
+          "hiddenAd": false,
+          "why": "Google’s enterprise agent adds rival models and shared AI assistants, expanding automation options across workplace and customer-management systems.",
+          "mainCompany": "Google"
+        },
+        "dropReason": "not_selected"
+      },
+      {
+        "title": "Google takes aim at Photoshop with its new Nano Banana 3 image model",
+        "source": "The Decoder",
+        "url": "https://the-decoder.com/google-takes-aim-at-photoshop-with-its-new-nano-banana-3-image-model/",
+        "clusterId": "c0494",
+        "coverage": 2,
+        "shortlistScore": 45,
+        "triage": {
+          "type": "hard_news",
+          "significance": 4,
+          "adRisk": "low",
+          "reason": "Google’s broadly distributed image-model release brings notable editing capabilities and integrations."
+        },
+        "fulltext": {
+          "status": "fetched",
+          "paywall": "not_paywalled",
+          "wordCount": 1846,
+          "disclosures": []
+        },
+        "judge": {
+          "scores": {
+            "significance": 4,
+            "substance": 4,
+            "insight": 4,
+            "writing": 3,
+            "independence": 4
+          },
+          "quality": 3.9,
+          "hiddenAd": false,
+          "why": "New image editing capabilities could reshape ecommerce creative workflows, with editable layers, product consistency and transparent API pricing.",
+          "mainCompany": "Google"
+        },
+        "picked": {
+          "rank": 4,
+          "tier": "lead",
+          "editorWhy": "Layered editing and product consistency could materially improve ecommerce imagery and campaign production."
+        }
+      },
+      {
+        "title": "DeepSeek weighs $250 billion IPO valuation, filing by early February ",
+        "source": "Economic Times - Technology",
+        "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february/articleshow/136620905.cms",
+        "clusterId": "c0028",
+        "coverage": 1,
+        "shortlistScore": 43,
+        "triage": {
+          "type": "analysis",
+          "significance": 4,
+          "adRisk": "low",
+          "reason": "A possible $250 billion DeepSeek IPO would be a major AI-industry financing development."
+        },
+        "fulltext": {
+          "status": "fetched",
+          "paywall": "not_paywalled",
+          "wordCount": 582,
+          "disclosures": []
+        },
+        "judge": {
+          "scores": {
+            "significance": 4,
+            "substance": 4,
+            "insight": 3,
+            "writing": 4,
+            "independence": 5
+          },
+          "quality": 3.95,
+          "hiddenAd": false,
+          "why": "A potential $250 billion listing signals major AI capital-market ambitions, despite chip restrictions and uncertain financial fundamentals.",
+          "mainCompany": "DeepSeek"
+        },
+        "picked": {
+          "rank": 5,
+          "tier": "lead",
+          "editorWhy": "Potential blockbuster listing signals shifting AI competition and capital needs despite chip constraints."
+        }
+      },
+      {
+        "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
+        "source": "TechCrunch - AI",
+        "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+        "clusterId": "c0486",
+        "coverage": 1,
+        "shortlistScore": 43,
+        "triage": {
+          "type": "analysis",
+          "significance": 4,
+          "adRisk": "low",
+          "reason": "Alleged Nvidia-government arrangements may have materially aided Chinese frontier AI development."
+        },
+        "fulltext": {
+          "status": "fetched",
+          "paywall": "not_paywalled",
+          "wordCount": 772,
+          "disclosures": []
+        },
+        "judge": {
+          "scores": {
+            "significance": 4,
+            "substance": 4,
+            "insight": 4,
+            "writing": 4,
+            "independence": 5
+          },
+          "quality": 4.15,
+          "hiddenAd": false,
+          "why": "Highlights weaknesses in AI chip export controls and Nvidia’s role in sustaining Chinese labs’ access to critical infrastructure.",
+          "mainCompany": "Nvidia"
+        },
+        "dropReason": "not_selected"
+      },
+      {
+        "title": "Nvidia just issued a slew of new warnings about problems with its business",
+        "source": "TechCrunch - AI",
+        "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
+        "clusterId": "c0518",
+        "coverage": 1,
+        "shortlistScore": 43,
+        "triage": {
+          "type": "analysis",
+          "significance": 4,
+          "adRisk": "low",
+          "reason": "Nvidia's filings disclose material business risks affecting the leading AI-chip supplier."
+        },
+        "fulltext": {
+          "status": "fetched",
+          "paywall": "not_paywalled",
+          "wordCount": 990,
+          "disclosures": []
+        },
+        "judge": {
+          "scores": {
+            "significance": 4,
+            "substance": 3,
+            "insight": 3,
+            "writing": 3,
+            "independence": 4
+          },
+          "quality": 3.5,
+          "hiddenAd": false,
+          "why": "Nvidia’s reported financial, export and infrastructure risks matter across AI, but sensational allegations lack adequate sourcing.",
+          "mainCompany": "Nvidia"
+        },
+        "sameEvent": "e3",
+        "dropReason": "not_selected"
+      },
+      {
+        "title": "Nvidia-backed Nscale signed $100 billion in AI deals. Now it’s scrambling for financing",
+        "source": "CNBC Technology",
+        "url": "https://www.cnbc.com/2026/12/11/the-tech-download-nscale-financing.html",
+        "clusterId": "c1169",
+        "coverage": 1,
+        "shortlistScore": 43,
+        "triage": {
+          "type": "analysis",
+          "significance": 4,
+          "adRisk": "low",
+          "reason": "Financing trouble and paused construction at a major AI campus signal industry-scale infrastructure risk."
+        },
+        "fulltext": {
+          "status": "fetched",
+          "paywall": "not_paywalled",
+          "wordCount": 975,
+          "disclosures": []
+        },
+        "judge": {
+          "scores": {
+            "significance": 4,
+            "substance": 5,
+            "insight": 4,
+            "writing": 4,
+            "independence": 5
+          },
+          "quality": 4.35,
+          "hiddenAd": false,
+          "why": "Financing delays expose risks behind massive AI infrastructure commitments, with implications for compute supply and investment sustainability.",
+          "mainCompany": "Nscale"
+        },
+        "picked": {
+          "rank": 3,
+          "tier": "lead",
+          "editorWhy": "Financing gaps behind enormous compute commitments raise questions about AI capacity and investment sustainability."
+        }
+      },
+      {
+        "title": "Europe seeks to halt global US controls on AI hardware",
+        "source": "Financial Times - Technology",
+        "url": "https://www.ft.com/content/a7889d28-94bf-4cbd-a622-0c0516730ba8?syn-25a6b1a6=1",
+        "clusterId": "c1437",
+        "coverage": 1,
+        "shortlistScore": 43,
+        "triage": {
+          "type": "hard_news",
+          "significance": 4,
+          "adRisk": "low",
+          "reason": "Proposed US hardware controls could constrain ASML sales and reshape access to AI chips."
+        },
+        "fulltext": {
+          "status": "snippet_only",
+          "paywall": "unknown",
+          "wordCount": 15,
+          "disclosures": []
+        },
+        "judge": {
+          "scores": {
+            "significance": 4,
+            "substance": 2,
+            "insight": 2,
+            "writing": 4,
+            "independence": 4
+          },
+          "quality": 3.2,
+          "hiddenAd": false,
+          "why": "Proposed US controls could restrict ASML sales to China, affecting global AI chip supply chains and transatlantic relations.",
+          "mainCompany": null
+        },
+        "dropReason": "not_selected"
+      },
+      {
+        "title": "Chinese lab restricts AI model after unexpected strength in cryptography",
+        "source": "Financial Times - Technology",
+        "url": "https://www.ft.com/content/da2dd63d-b656-4a22-80c3-26290bfcb209?syn-25a6b1a6=1",
+        "clusterId": "c1454",
+        "coverage": 1,
+        "shortlistScore": 43,
+        "triage": {
+          "type": "hard_news",
+          "significance": 4,
+          "adRisk": "low",
+          "reason": "AI lab restricts a model after unexpectedly strong cryptography capabilities, a material safety development."
+        },
+        "fulltext": {
+          "status": "snippet_only",
+          "paywall": "unknown",
+          "wordCount": 15,
+          "disclosures": []
+        },
+        "judge": {
+          "scores": {
+            "significance": 4,
+            "substance": 2,
+            "insight": 2,
+            "writing": 4,
+            "independence": 4
+          },
+          "quality": 3.2,
+          "hiddenAd": false,
+          "why": "Model restrictions over cryptography capabilities signal emerging AI security risks, potentially relevant to ecommerce infrastructure and data protection.",
+          "mainCompany": "MiniMax"
+        },
+        "dropReason": "not_selected"
+      },
+      {
+        "title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
+        "source": "The Verge",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
+        "clusterId": "c1897",
+        "coverage": 1,
+        "shortlistScore": 43,
+        "triage": {
+          "type": "hard_news",
+          "significance": 4,
+          "adRisk": "low",
+          "reason": "Major AI and technology firms are backing standards to connect agents across platforms."
+        },
+        "fulltext": {
+          "status": "fetched",
+          "paywall": "not_paywalled",
+          "wordCount": 567,
+          "disclosures": []
+        },
+        "judge": {
+          "scores": {
+            "significance": 4,
+            "substance": 2,
+            "insight": 2,
+            "writing": 4,
+            "independence": 3
+          },
+          "quality": 3.05,
+          "hiddenAd": false,
+          "why": "Major AI companies backing agent interoperability could reduce platform lock-in, but the announcement lacks implementation details or firm commitments.",
+          "mainCompany": null
+        },
+        "dropReason": "not_selected"
+      },
+      {
+        "title": "How Anthropic’s AI Discovery Ignited a Race to Protect the Internet",
+        "source": "NYTimes Technology",
+        "url": "https://www.nytimes.com/2026/12/09/us/anthropic-ai-encryption-internet-security.html",
+        "clusterId": "c1683",
+        "coverage": 1,
+        "shortlistScore": 41,
+        "triage": {
+          "type": "feature_profile",
+          "significance": 4,
+          "adRisk": "low",
+          "reason": "Reported account of an AI discovery prompting urgent internet-security work."
+        },
+        "fulltext": {
+          "status": "snippet_only",
+          "paywall": "unknown",
+          "wordCount": 22,
+          "disclosures": []
+        },
+        "judge": {
+          "scores": {
+            "significance": 4,
+            "substance": 2,
+            "insight": 1,
+            "writing": 3,
+            "independence": 4
+          },
+          "quality": 2.9,
+          "hiddenAd": false,
+          "why": "Signals a potentially consequential AI security development, but the snippet provides no technical details or independently verifiable findings.",
+          "mainCompany": "Anthropic"
+        },
+        "sameEvent": "e2",
+        "dropReason": "not_selected"
+      },
+      {
+        "title": "Takeaways from Nvidia's delayed quarterly filing and CEO Jensen Huang's pay cut ",
+        "source": "Economic Times - Technology",
+        "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/takeaways-from-nvidias-delayed-quarterly-filing-and-ceo-jensen-huangs-pay-cut/articleshow/136609269.cms",
+        "clusterId": "c0040",
+        "coverage": 3,
+        "shortlistScore": 37,
+        "triage": {
+          "type": "analysis",
+          "significance": 3,
+          "adRisk": "low",
+          "reason": "Nvidia filing and CEO pay news provide updates on a company scandal, not a major AI shift."
+        },
+        "fulltext": {
+          "status": "fetched",
+          "paywall": "not_paywalled",
+          "wordCount": 643,
+          "disclosures": [
+            "affiliate"
+          ]
+        },
+        "judge": {
+          "scores": {
+            "significance": 5,
+            "substance": 4,
+            "insight": 3,
+            "writing": 4,
+            "independence": 4
+          },
+          "quality": 4.15,
+          "hiddenAd": false,
+          "why": "Reports major governance, export-control and financing risks at the dominant AI chipmaker, with implications across AI infrastructure investment.",
+          "mainCompany": "Nvidia"
+        },
+        "sameEvent": "e3",
+        "picked": {
+          "rank": 2,
+          "tier": "lead",
+          "editorWhy": "Nvidia’s filing exposes governance and financing risks across the AI infrastructure underpinning business adoption."
+        }
+      },
+      {
+        "title": "The New York Times Sues SpaceX’s A.I. Unit for Copyright Infringement",
+        "source": "NYTimes Technology",
+        "url": "https://www.nytimes.com/2026/12/08/business/media/spacex-ai-new-york-times.html",
+        "clusterId": "c0504",
+        "coverage": 3,
+        "shortlistScore": 37,
+        "triage": {
+          "type": "hard_news",
+          "significance": 3,
+          "adRisk": "low",
+          "reason": "The Times’ lawsuit adds to major copyright disputes over generative AI training."
+        },
+        "fulltext": {
+          "status": "snippet_only",
+          "paywall": "unknown",
+          "wordCount": 24,
+          "disclosures": []
+        },
+        "judge": {
+          "scores": {
+            "significance": 4,
+            "substance": 2,
+            "insight": 1,
+            "writing": 4,
+            "independence": 3
+          },
+          "quality": 2.85,
+          "hiddenAd": false,
+          "why": "Adds to copyright litigation shaping AI training rights, content licensing costs and generative AI deployment.",
+          "mainCompany": "SpaceX"
+        },
+        "dropReason": "not_selected"
+      },
+      {
+        "title": "Canva launches Cora, its AI assistant ‘do-over’",
+        "source": "Computerworld - Ecommerce",
+        "url": "https://www.computerworld.com/article/4258043/canva-rebuilds-ai-assistant-from-ground-up-to-address-quality-and-cost-concerns.html",
+        "clusterId": "c0491",
+        "coverage": 2,
+        "shortlistScore": 35,
+        "triage": {
+          "type": "hard_news",
+          "significance": 3,
+          "adRisk": "low",
+          "reason": "Canva refreshes its AI assistant with agentic and content-generation features."
+        },
+        "fulltext": {
+          "status": "fetched",
+          "paywall": "not_paywalled",
+          "wordCount": 752,
+          "disclosures": []
+        },
+        "judge": {
+          "scores": {
+            "significance": 3,
+            "substance": 4,
+            "insight": 4,
+            "writing": 4,
+            "independence": 5
+          },
+          "quality": 3.8,
+          "hiddenAd": false,
+          "why": "Canva’s AI rebuild highlights agent complexity and cost trade-offs, with practical implications for brands’ creative workflows.",
+          "mainCompany": "Canva"
+        },
+        "dropReason": "not_selected"
+      },
+      {
+        "title": "AI agents overtake humans, account for 79% of OpenRouter token usage in November ",
+        "source": "Economic Times - Technology",
+        "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/ai-agents-overtake-humans-account-for-79-of-openrouter-token-usage-in-november/articleshow/136579894.cms",
+        "clusterId": "c0017",
+        "coverage": 1,
+        "shortlistScore": 33,
+        "triage": {
+          "type": "analysis",
+          "significance": 3,
+          "adRisk": "low",
+          "reason": "OpenRouter figures indicate agents drove most platform token usage in November."
+        },
+        "fulltext": {
+          "status": "fetched",
+          "paywall": "not_paywalled",
+          "wordCount": 474,
+          "disclosures": []
+        },
+        "judge": {
+          "scores": {
+            "significance": 4,
+            "substance": 3,
+            "insight": 3,
+            "writing": 4,
+            "independence": 3
+          },
+          "quality": 3.45,
+          "hiddenAd": false,
+          "why": "Platform data shows agents driving token demand and falling effective costs, though findings may not represent the broader AI market.",
+          "mainCompany": "OpenRouter"
+        },
+        "dropReason": "not_selected"
+      },
+      {
+        "title": "Anthropic says catastrophic risk from automated AI research now 'uncertain' ",
+        "source": "Economic Times - Technology",
+        "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/anthropic-says-catastrophic-risk-from-automated-ai-research-now-uncertain/articleshow/136640788.cms",
+        "clusterId": "c0020",
+        "coverage": 1,
+        "shortlistScore": 33,
+        "triage": {
+          "type": "analysis",
+          "significance": 3,
+          "adRisk": "low",
+          "reason": "Anthropic updates its assessment of catastrophic risks from automated AI research."
+        },
+        "fulltext": {
+          "status": "fetched",
+          "paywall": "not_paywalled",
+          "wordCount": 364,
+          "disclosures": []
+        },
+        "judge": {
+          "scores": {
+            "significance": 4,
+            "substance": 4,
+            "insight": 3,
+            "writing": 4,
+            "independence": 4
+          },
+          "quality": 3.8,
+          "hiddenAd": false,
+          "why": "Anthropic raises its automated AI research risk assessment, highlighting frontier-model safety uncertainty and security constraints on development.",
+          "mainCompany": "Anthropic"
+        },
+        "dropReason": "not_selected"
+      },
+      {
+        "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
+        "source": "TechCrunch - AI",
+        "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+        "clusterId": "c0490",
+        "coverage": 1,
+        "shortlistScore": 33,
+        "triage": {
+          "type": "hard_news",
+          "significance": 3,
+          "adRisk": "low",
+          "reason": "Anthropic adds safeguards on cryptography research, a relevant AI safety policy change."
+        },
+        "fulltext": {
+          "status": "fetched",
+          "paywall": "not_paywalled",
+          "wordCount": 551,
+          "disclosures": []
+        },
+        "judge": {
+          "scores": {
+            "significance": 4,
+            "substance": 3,
+            "insight": 3,
+            "writing": 4,
+            "independence": 4
+          },
+          "quality": 3.6,
+          "hiddenAd": false,
+          "why": "Claude’s cryptography restrictions signal emerging AI security risks, with implications for ecommerce encryption and legitimate cybersecurity research.",
+          "mainCompany": "Anthropic"
+        },
+        "sameEvent": "e2",
+        "picked": {
+          "rank": 6,
+          "tier": "more",
+          "editorWhy": "Cryptography restrictions highlight emerging security risks and limits on legitimate AI-assisted vulnerability research."
+        }
+      },
+      {
+        "title": "Inco AI wants to speed up AI inference using, you guessed it, AI agents",
+        "source": "TechCrunch - AI",
+        "url": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/",
+        "clusterId": "c0496",
+        "coverage": 1,
+        "shortlistScore": 33,
+        "triage": {
+          "type": "analysis",
+          "significance": 3,
+          "adRisk": "low",
+          "reason": "AI infrastructure startup raises $45 million to improve inference efficiency."
+        },
+        "fulltext": {
+          "status": "fetched",
+          "paywall": "not_paywalled",
+          "wordCount": 1130,
+          "disclosures": []
+        },
+        "judge": {
+          "scores": {
+            "significance": 3,
+            "substance": 4,
+            "insight": 4,
+            "writing": 4,
+            "independence": 4
+          },
+          "quality": 3.65,
+          "hiddenAd": false,
+          "why": "A $45 million funding round highlights inference-cost competition, with useful context on infrastructure economics but limited immediate retail impact.",
+          "mainCompany": "Inco AI"
+        },
+        "dropReason": "not_selected"
+      },
+      {
+        "title": "Mathematicians are not happy about Anthropic’s 'draconian' cryptography ban",
+        "source": "Business Insider - Tech",
+        "url": "https://www.businessinsider.com/anthropic-cryptography-ban-mathematicians-react-2026-12",
+        "clusterId": "c0943",
+        "coverage": 1,
+        "shortlistScore": 33,
+        "triage": {
+          "type": "hard_news",
+          "significance": 3,
+          "adRisk": "low",
+          "reason": "Anthropic’s cryptography-related restrictions on Claude prompt criticism from mathematicians."
+        },
+        "fulltext": {
+          "status": "snippet_only",
+          "paywall": "unknown",
+          "wordCount": 70,
+          "disclosures": []
+        },
+        "judge": {
+          "scores": {
+            "significance": 3,
+            "substance": 2,
+            "insight": 2,
+            "writing": 3,
+            "independence": 4
+          },
+          "quality": 2.75,
+          "hiddenAd": false,
+          "why": "Claude’s cryptography restrictions raise questions about AI access for legitimate research and cybersecurity work.",
+          "mainCompany": "Anthropic"
+        },
+        "sameEvent": "e2",
+        "dropReason": "not_selected"
+      },
+      {
+        "title": "Over 200 academics and industry leaders slam Anthropic’s cryptography research limits: 'We should all be worried'",
+        "source": "Business Insider - Tech",
+        "url": "https://www.businessinsider.com/anthropic-cryptography-research-ban-open-letter-academics-encryption-cybersecurity-2026-12",
+        "clusterId": "c0944",
+        "coverage": 1,
+        "shortlistScore": 33,
+        "triage": {
+          "type": "hard_news",
+          "significance": 3,
+          "adRisk": "low",
+          "reason": "A broad academic and industry challenge to Anthropic’s research restrictions raises consequential AI governance questions."
+        },
+        "fulltext": {
+          "status": "snippet_only",
+          "paywall": "unknown",
+          "wordCount": 74,
+          "disclosures": []
+        },
+        "judge": {
+          "scores": {
+            "significance": 3,
+            "substance": 2,
+            "insight": 2,
+            "writing": 3,
+            "independence": 4
+          },
+          "quality": 2.75,
+          "hiddenAd": false,
+          "why": "Research restrictions raise questions about AI labs’ control over cybersecurity research, but the snippet offers little detail.",
+          "mainCompany": "Anthropic"
+        },
+        "sameEvent": "e2",
+        "dropReason": "not_selected"
+      },
+      {
+        "title": "Microsoft’s president says deploying AI to crack encryption should be ‘off limits’",
+        "source": "Business Insider - Tech",
+        "url": "https://www.businessinsider.com/microsofts-brad-smith-ai-safety-break-encryption-2026-12",
+        "clusterId": "c1005",
+        "coverage": 1,
+        "shortlistScore": 33,
+        "triage": {
+          "type": "hard_news",
+          "significance": 3,
+          "adRisk": "low",
+          "reason": "Microsoft president calls for limits on AI-enabled encryption attacks, a material AI safety issue."
+        },
+        "fulltext": {
+          "status": "snippet_only",
+          "paywall": "unknown",
+          "wordCount": 74,
+          "disclosures": []
+        },
+        "judge": {
+          "scores": {
+            "significance": 3,
+            "substance": 2,
+            "insight": 2,
+            "writing": 3,
+            "independence": 3
+          },
+          "quality": 2.6,
+          "hiddenAd": false,
+          "why": "Microsoft’s call for AI restrictions highlights potential cybersecurity policy risks, but the snippet establishes no technical breakthrough or binding rules.",
+          "mainCompany": "Microsoft"
+        },
+        "dropReason": "not_selected"
+      },
+      {
+        "title": "OpenAI is hiring for its IPO team. The pay: $325,000.",
+        "source": "Business Insider - Tech",
+        "url": "https://www.businessinsider.com/openai-hires-investor-relations-staff-ahead-of-ipo-2026-12",
+        "clusterId": "c1019",
+        "coverage": 1,
+        "shortlistScore": 33,
+        "triage": {
+          "type": "hard_news",
+          "significance": 3,
+          "adRisk": "low",
+          "reason": "OpenAI’s IPO preparations and investor-relations hiring are a concrete company development."
+        },
+        "fulltext": {
+          "status": "snippet_only",
+          "paywall": "unknown",
+          "wordCount": 81,
+          "disclosures": []
+        },
+        "judge": {
+          "scores": {
+            "significance": 3,
+            "substance": 3,
+            "insight": 2,
+            "writing": 4,
+            "independence": 4
+          },
+          "quality": 3.05,
+          "hiddenAd": false,
+          "why": "Investor-relations hiring signals preparations for a potential 2027 IPO, but the snippet offers limited detail on financing or timing.",
+          "mainCompany": "OpenAI"
+        },
+        "dropReason": "not_selected"
+      },
+      {
+        "title": "AMD is under scrutiny over China, but analysts say it’s not another Nvidia",
+        "source": "CNBC Technology",
+        "url": "https://www.cnbc.com/2026/12/07/amd-china-export-controls-nvidia.html",
+        "clusterId": "c1112",
+        "coverage": 1,
+        "shortlistScore": 33,
+        "triage": {
+          "type": "analysis",
+          "significance": 3,
+          "adRisk": "low",
+          "reason": "AMD’s China exposure and chip supply-chain scrutiny matter to the AI hardware industry."
+        },
+        "fulltext": {
+          "status": "fetched",
+          "paywall": "not_paywalled",
+          "wordCount": 1351,
+          "disclosures": []
+        },
+        "judge": {
+          "scores": {
+            "significance": 4,
+            "substance": 5,
+            "insight": 4,
+            "writing": 4,
+            "independence": 5
+          },
+          "quality": 4.35,
+          "hiddenAd": false,
+          "why": "Distinguishes AMD’s actual AI export-control exposure from broader China sales, clarifying risks to a major AI infrastructure supplier.",
+          "mainCompany": "AMD"
+        },
+        "picked": {
+          "rank": 7,
+          "tier": "more",
+          "editorWhy": "Detailed analysis clarifies AMD’s export-control exposure and risks to alternative AI chip supplies."
+        }
+      }
+    ],
+    "Ecommerce_Retail_Tech": [
+      {
+        "title": "DoorDash data breach leaks over 273M users’ addresses",
+        "source": "TechCrunch - Commerce",
+        "url": "https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses/",
+        "clusterId": "c0484",
+        "coverage": 2,
+        "shortlistScore": 45,
+        "triage": {
+          "type": "hard_news",
+          "significance": 4,
+          "adRisk": "low",
+          "reason": "A major DoorDash data breach exposes extensive customer information, with serious consumer and platform implications."
+        },
+        "fulltext": {
+          "status": "fetched",
+          "paywall": "not_paywalled",
+          "wordCount": 542,
+          "disclosures": []
+        },
+        "judge": {
+          "scores": {
+            "significance": 4,
+            "substance": 4,
+            "insight": 3,
+            "writing": 4,
+            "independence": 5
+          },
+          "quality": 3.95,
+          "hiddenAd": false,
+          "why": "Reported exposure of 273 million customers’ addresses highlights major data-security and trust risks for ecommerce platforms.",
+          "mainCompany": "DoorDash"
+        },
+        "picked": {
+          "rank": 2,
+          "tier": "lead",
+          "editorWhy": "Massive address exposure highlights the security and customer-trust risks facing commerce platforms."
+        }
+      },
+      {
+        "title": "Google adds UCP support for purchases through YouTube Ads",
+        "source": "Digital Commerce 360",
+        "url": "https://www.digitalcommerce360.com/2026/12/10/google-adds-ucp-support-for-purchases-through-youtube-ads/",
+        "clusterId": "c1295",
+        "coverage": 1,
+        "shortlistScore": 43,
+        "triage": {
+          "type": "hard_news",
+          "significance": 4,
+          "adRisk": "low",
+          "reason": "Google expands agent-enabled checkout protocol into YouTube Ads, a significant commerce rollout."
+        },
+        "fulltext": {
+          "status": "fetched",
+          "paywall": "not_paywalled",
+          "wordCount": 505,
+          "disclosures": []
+        },
+        "judge": {
+          "scores": {
+            "significance": 4,
+            "substance": 3,
+            "insight": 2,
+            "writing": 4,
+            "independence": 3
+          },
+          "quality": 3.25,
+          "hiddenAd": false,
+          "why": "YouTube checkout rollout and broader platform integrations expand in-platform purchasing, affecting retailers’ advertising, checkout and commerce infrastructure choices.",
+          "mainCompany": "Google"
+        },
+        "sameEvent": "e1",
+        "dropReason": "not_selected"
+      },
+      {
+        "title": "EU Finalizes Framework for Digital Euro",
+        "source": "Payments Journal",
+        "url": "https://www.paymentsjournal.com/eu-finalizes-framework-for-digital-euro/",
+        "clusterId": "c1702",
+        "coverage": 1,
+        "shortlistScore": 43,
+        "triage": {
+          "type": "hard_news",
+          "significance": 4,
+          "adRisk": "low",
+          "reason": "EU agreement advances the digital euro framework, a consequential payments policy development."
+        },
+        "fulltext": {
+          "status": "fetched",
+          "paywall": "not_paywalled",
+          "wordCount": 415,
+          "disclosures": []
+        },
+        "judge": {
+          "scores": {
+            "significance": 4,
+            "substance": 3,
+            "insight": 3,
+            "writing": 3,
+            "independence": 4
+          },
+          "quality": 3.5,
+          "hiddenAd": false,
+          "why": "Digital euro plans could change European retailers’ payment acceptance, but the article overstates finality while legislative approval remains pending.",
+          "mainCompany": null
+        },
+        "dropReason": "not_selected"
+      },
+      {
+        "title": "Depop CEO Peter Semple steps down as eBay expands UK leadership role",
+        "source": "FashionUnited",
+        "url": "https://fashionunited.com/news/people/depop-ceo-peter-semple-steps-down-as-ebay-expands-uk-leadership-role/2026120976236",
+        "clusterId": "c0172",
+        "coverage": 4,
+        "shortlistScore": 39,
+        "triage": {
+          "type": "hard_news",
+          "significance": 3,
+          "adRisk": "low",
+          "reason": "CEO departure and closer eBay integration are meaningful developments for a major resale platform."
+        },
+        "fulltext": {
+          "status": "fetched",
+          "paywall": "not_paywalled",
+          "wordCount": 242,
+          "disclosures": []
+        },
+        "judge": {
+          "scores": {
+            "significance": 4,
+            "substance": 3,
+            "insight": 3,
+            "writing": 4,
+            "independence": 3
+          },
+          "quality": 3.45,
+          "hiddenAd": false,
+          "why": "Depop’s CEO departure and shared eBay leadership signal closer integration, with implications for fashion resale competition and platform strategy.",
+          "mainCompany": "Depop"
+        },
+        "picked": {
+          "rank": 5,
+          "tier": "lead",
+          "editorWhy": "Leadership changes signal closer eBay integration, with implications for fashion resale competition."
+        }
+      },
+      {
+        "title": "Lowe’s outlines plans to sell some products on Walmart Marketplace",
+        "source": "Digital Commerce 360",
+        "url": "https://www.digitalcommerce360.com/2026/12/11/lowes-selling-on-walmart-marketplace/",
+        "clusterId": "c1297",
+        "coverage": 2,
+        "shortlistScore": 35,
+        "triage": {
+          "type": "hard_news",
+          "significance": 3,
+          "adRisk": "low",
+          "reason": "Lowe’s plans to expand sales through Walmart Marketplace, a concrete channel move."
+        },
+        "fulltext": {
+          "status": "fetched",
+          "paywall": "not_paywalled",
+          "wordCount": 484,
+          "disclosures": []
+        },
+        "judge": {
+          "scores": {
+            "significance": 4,
+            "substance": 3,
+            "insight": 2,
+            "writing": 3,
+            "independence": 3
+          },
+          "quality": 3.15,
+          "hiddenAd": false,
+          "why": "A major retailer joining Walmart Marketplace expands its appliance offering and shows how established chains can leverage competing platforms.",
+          "mainCompany": "Lowe’s"
+        },
+        "dropReason": "not_selected"
+      },
+      {
+        "title": "Amazon Expands Same-Day Grocery Delivery to More Than 3,000 US Cities",
+        "source": "Total Retail",
+        "url": "https://www.mytotalretail.com/article/amazon-expands-same-day-grocery-delivery-to-more-than-3000-us-cities/",
+        "clusterId": "c1656",
+        "coverage": 2,
+        "shortlistScore": 35,
+        "triage": {
+          "type": "hard_news",
+          "significance": 3,
+          "adRisk": "low",
+          "reason": "Amazon expands grocery delivery across thousands of US locations, a substantial fulfillment move."
+        },
+        "fulltext": {
+          "status": "fetched",
+          "paywall": "not_paywalled",
+          "wordCount": 346,
+          "disclosures": []
+        },
+        "judge": {
+          "scores": {
+            "significance": 4,
+            "substance": 3,
+            "insight": 3,
+            "writing": 4,
+            "independence": 3
+          },
+          "quality": 3.45,
+          "hiddenAd": false,
+          "why": "Amazon’s grocery delivery expansion raises competitive pressure on US retailers and expectations for low-cost, same-day fulfillment.",
+          "mainCompany": "Amazon"
+        },
+        "picked": {
+          "rank": 7,
+          "tier": "more",
+          "editorWhy": "Same-day grocery expansion raises competitive pressure on retailers and shoppers' delivery expectations."
+        }
+      },
+      {
+        "title": "Regulators Take Closer Look at Banks’ Agentic AI Policies",
+        "source": "PYMNTS",
+        "url": "https://www.pymnts.com/legal/bank-regulation/2026/regulators-take-closer-look-at-banks-agentic-ai-policies/",
+        "clusterId": "c1708",
+        "coverage": 2,
+        "shortlistScore": 35,
+        "triage": {
+          "type": "hard_news",
+          "significance": 3,
+          "adRisk": "low",
+          "reason": "Regulatory scrutiny of banks’ AI-agent liability policies affects financial services and consumer protection."
+        },
+        "fulltext": {
+          "status": "fetched",
+          "paywall": "not_paywalled",
+          "wordCount": 588,
+          "disclosures": []
+        },
+        "judge": {
+          "scores": {
+            "significance": 3,
+            "substance": 3,
+            "insight": 3,
+            "writing": 3,
+            "independence": 4
+          },
+          "quality": 3.15,
+          "hiddenAd": false,
+          "why": "Scrutiny of banks’ AI-agent liability clauses signals emerging risks for agentic payments, though direct retail implications remain limited.",
+          "mainCompany": null
+        },
+        "dropReason": "not_selected"
+      },
+      {
+        "title": "Wing and DoorDash are expanding drone delivery to seven new cities in 2027",
+        "source": "The Verge",
+        "url": "https://www.theverge.com/tech/1051170/wing-doordash-drone-delivery-expansion-2027-cities",
+        "clusterId": "c1755",
+        "coverage": 2,
+        "shortlistScore": 35,
+        "triage": {
+          "type": "hard_news",
+          "significance": 3,
+          "adRisk": "low",
+          "reason": "Named delivery platforms expand drone fulfilment to seven US cities."
+        },
+        "fulltext": {
+          "status": "fetched",
+          "paywall": "not_paywalled",
+          "wordCount": 779,
+          "disclosures": []
+        },
+        "judge": {
+          "scores": {
+            "significance": 3,
+            "substance": 3,
+            "insight": 3,
+            "writing": 4,
+            "independence": 4
+          },
+          "quality": 3.25,
+          "hiddenAd": false,
+          "why": "Drone delivery expansion signals growing last-mile automation, though evidence of retailer benefits remains limited and company-sourced.",
+          "mainCompany": "DoorDash"
+        },
+        "dropReason": "not_selected"
+      },
+      {
+        "title": "Apparel technology investments and innovation in Q3 2026",
+        "source": "FashionUnited",
+        "url": "https://fashionunited.com/news/business/apparel-technology-investments-and-innovation-in-q3-2026/2026120876216",
+        "clusterId": "c0094",
+        "coverage": 1,
+        "shortlistScore": 33,
+        "triage": {
+          "type": "analysis",
+          "significance": 3,
+          "adRisk": "low",
+          "reason": "Summarizes measurable retail AI and technology developments, including commerce applications."
+        },
+        "fulltext": {
+          "status": "fetched",
+          "paywall": "not_paywalled",
+          "wordCount": 860,
+          "disclosures": []
+        },
+        "judge": {
+          "scores": {
+            "significance": 3,
+            "substance": 3,
+            "insight": 2,
+            "writing": 3,
+            "independence": 3
+          },
+          "quality": 2.8,
+          "hiddenAd": false,
+          "why": "Rounds up relevant fashion technology developments, including AI shopping metrics and acquisitions, but offers little prioritisation or analysis.",
+          "mainCompany": null
+        },
+        "dropReason": "not_selected"
+      },
+      {
+        "title": "As EU duties hit low-value parcels, HiCCUP raises 42 million dollars to simplify cross-border retail",
+        "source": "FashionUnited",
+        "url": "https://fashionunited.com/news/business/as-eu-duties-hit-low-value-parcels-hiccup-raises-42-million-dollars-to-simplify-cross-border-retail/2026120876199",
+        "clusterId": "c0095",
+        "coverage": 1,
+        "shortlistScore": 33,
+        "triage": {
+          "type": "hard_news",
+          "significance": 3,
+          "adRisk": "low",
+          "reason": "Cross-border commerce funding and EU parcel duties directly affect online retail."
+        },
+        "fulltext": {
+          "status": "fetched",
+          "paywall": "not_paywalled",
+          "wordCount": 558,
+          "disclosures": []
+        },
+        "judge": {
+          "scores": {
+            "significance": 3,
+            "substance": 3,
+            "insight": 2,
+            "writing": 4,
+            "independence": 2
+          },
+          "quality": 2.75,
+          "hiddenAd": true,
+          "why": "Funding highlights demand for cross-border retail infrastructure amid EU import changes, but growth and AI claims lack independent scrutiny.",
+          "mainCompany": "HiCCUP"
+        },
+        "dropReason": "hiddenAd"
+      },
+      {
+        "title": "Klarna partners with BestSecret to offer flexible payments across 16 European markets",
+        "source": "FashionUnited",
+        "url": "https://fashionunited.com/news/business/klarna-partners-with-bestsecret-to-offer-flexible-payments-across-16-european-markets/2026121076259",
+        "clusterId": "c0123",
+        "coverage": 1,
+        "shortlistScore": 33,
+        "triage": {
+          "type": "hard_news",
+          "significance": 3,
+          "adRisk": "low",
+          "reason": "Klarna checkout partnership expands across 16 European ecommerce markets."
+        },
+        "fulltext": {
+          "status": "fetched",
+          "paywall": "not_paywalled",
+          "wordCount": 289,
+          "disclosures": []
+        },
+        "judge": {
+          "scores": {
+            "significance": 3,
+            "substance": 3,
+            "insight": 2,
+            "writing": 4,
+            "independence": 2
+          },
+          "quality": 2.75,
+          "hiddenAd": true,
+          "why": "Adds Klarna checkout options at BestSecret across 16 markets, but offers no evidence of sales impact or payment risks.",
+          "mainCompany": "Klarna"
+        },
+        "dropReason": "hiddenAd"
+      },
+      {
+        "title": "TikTok Shop to launch in South Korea next year",
+        "source": "Inside Retail Asia",
+        "url": "https://insideretail.asia/2026/12/11/tiktok-shop-to-launch-in-south-korea-next-year/",
+        "clusterId": "c0237",
+        "coverage": 1,
+        "shortlistScore": 33,
+        "triage": {
+          "type": "hard_news",
+          "significance": 3,
+          "adRisk": "low",
+          "reason": "TikTok Shop’s planned South Korea launch expands a major commerce platform into a key market."
+        },
+        "fulltext": {
+          "status": "fetched",
+          "paywall": "not_paywalled",
+          "wordCount": 390,
+          "disclosures": []
+        },
+        "judge": {
+          "scores": {
+            "significance": 3,
+            "substance": 2,
+            "insight": 2,
+            "writing": 3,
+            "independence": 2
+          },
+          "quality": 2.45,
+          "hiddenAd": false,
+          "why": "South Korea expansion offers brands another social-commerce channel, but launch details and competitive implications remain thin.",
+          "mainCompany": "TikTok"
+        },
+        "dropReason": "independence<3"
+      },
+      {
+        "title": "Consumer enthusiasm for retail AI wanes despite growing investment from retailers",
+        "source": "Internet Retailing",
+        "url": "https://internetretailing.net/consumer-enthusiasm-for-retail-ai-wanes-despite-growing-investment-from-retailers/",
+        "clusterId": "c0288",
+        "coverage": 1,
+        "shortlistScore": 33,
+        "triage": {
+          "type": "analysis",
+          "significance": 3,
+          "adRisk": "low",
+          "reason": "New consumer data on retail AI enthusiasm offers useful insight, though details and scale are unspecified."
+        },
+        "fulltext": {
+          "status": "fetched",
+          "paywall": "not_paywalled",
+          "wordCount": 1170,
+          "disclosures": []
+        },
+        "judge": {
+          "scores": {
+            "significance": 3,
+            "substance": 3,
+            "insight": 3,
+            "writing": 4,
+            "independence": 3
+          },
+          "quality": 3.1,
+          "hiddenAd": false,
+          "why": "Falling shopper interest challenges retail AI investment priorities, though missing survey methodology limits confidence in the findings.",
+          "mainCompany": null
+        },
+        "dropReason": "not_selected"
+      },
+      {
+        "title": "Moonpig profits rise, but investors want faster growth",
+        "source": "Internet Retailing",
+        "url": "https://internetretailing.net/moonpig-profits-rise-but-investors-want-faster-growth/",
+        "clusterId": "c0291",
+        "coverage": 1,
+        "shortlistScore": 33,
+        "triage": {
+          "type": "analysis",
+          "significance": 3,
+          "adRisk": "low",
+          "reason": "Moonpig reports half-year revenue and profit growth alongside investor concerns about growth pace."
+        },
+        "fulltext": {
+          "status": "fetched",
+          "paywall": "not_paywalled",
+          "wordCount": 1102,
+          "disclosures": []
+        },
+        "judge": {
+          "scores": {
+            "significance": 3,
+            "substance": 4,
+            "insight": 4,
+            "writing": 4,
+            "independence": 5
+          },
+          "quality": 3.8,
+          "hiddenAd": false,
+          "why": "Moonpig’s results show higher order values supporting profits while weak experiences demand and sluggish growth concern investors.",
+          "mainCompany": "Moonpig"
+        },
+        "dropReason": "not_selected"
+      },
+      {
+        "title": "M&S and Ocado end £190m dispute as partners reset relationship for growth",
+        "source": "Internet Retailing",
+        "url": "https://internetretailing.net/ms-and-ocado-end-190m-dispute-as-partners-reset-relationship-for-growth/",
+        "clusterId": "c0292",
+        "coverage": 1,
+        "shortlistScore": 33,
+        "triage": {
+          "type": "hard_news",
+          "significance": 3,
+          "adRisk": "low",
+          "reason": "M&S and Ocado settle a substantial dispute and renew their commercial partnership."
+        },
+        "fulltext": {
+          "status": "fetched",
+          "paywall": "not_paywalled",
+          "wordCount": 1368,
+          "disclosures": []
+        },
+        "judge": {
+          "scores": {
+            "significance": 4,
+            "substance": 4,
+            "insight": 3,
+            "writing": 4,
+            "independence": 3
+          },
+          "quality": 3.65,
+          "hiddenAd": false,
+          "why": "Settlement removes a major obstacle to M&S and Ocado’s online grocery expansion, unlocking fulfilment investment and potential store-based rapid delivery.",
+          "mainCompany": null
+        },
+        "picked": {
+          "rank": 3,
+          "tier": "lead",
+          "editorWhy": "£190 million dispute settlement clears a major obstacle to online grocery investment and expansion."
+        }
+      },
+      {
+        "title": "Instinct and DoorDash team up for agent-led deliveries",
+        "source": "TechCrunch - AI",
+        "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
+        "clusterId": "c0485",
+        "coverage": 1,
+        "shortlistScore": 33,
+        "triage": {
+          "type": "hard_news",
+          "significance": 3,
+          "adRisk": "low",
+          "reason": "DoorDash partnership explores agent-led ordering and delivery."
+        },
+        "fulltext": {
+          "status": "fetched",
+          "paywall": "not_paywalled",
+          "wordCount": 603,
+          "disclosures": []
+        },
+        "judge": {
+          "scores": {
+            "significance": 3,
+            "substance": 4,
+            "insight": 3,
+            "writing": 4,
+            "independence": 5
+          },
+          "quality": 3.6,
+          "hiddenAd": false,
+          "why": "DoorDash integration extends agent-led shopping, but competitor usage figures suggest consumer adoption remains minimal.",
+          "mainCompany": "Instinct"
+        },
+        "dropReason": "not_selected"
+      },
+      {
+        "title": "Google updates its shopping protocol to let users buy directly from YouTube ads",
+        "source": "TechCrunch - Commerce",
+        "url": "https://techcrunch.com/2026/12/10/google-updates-its-shopping-protocol-to-let-users-buy-directly-from-youtube-ads/",
+        "clusterId": "c0525",
+        "coverage": 1,
+        "shortlistScore": 33,
+        "triage": {
+          "type": "hard_news",
+          "significance": 3,
+          "adRisk": "low",
+          "reason": "Google enables direct checkout from YouTube ads, a concrete commerce-platform development."
+        },
+        "fulltext": {
+          "status": "fetched",
+          "paywall": "not_paywalled",
+          "wordCount": 518,
+          "disclosures": []
+        },
+        "judge": {
+          "scores": {
+            "significance": 4,
+            "substance": 4,
+            "insight": 3,
+            "writing": 4,
+            "independence": 4
+          },
+          "quality": 3.8,
+          "hiddenAd": false,
+          "why": "YouTube checkout and wider merchant integrations expand Google's commerce reach, although agent-led payments remain a tiny share of transactions.",
+          "mainCompany": "Google"
+        },
+        "sameEvent": "e1",
+        "picked": {
+          "rank": 4,
+          "tier": "lead",
+          "editorWhy": "Direct purchasing through YouTube ads expands Google's influence over product discovery and checkout."
+        }
+      },
+      {
+        "title": "Rocket Money promised subscription savings — now it’s paying $27.5M to settle FTC claims",
+        "source": "TechCrunch - Commerce",
+        "url": "https://techcrunch.com/2026/12/10/rocket-money-promised-subscription-savings-now-its-paying-27-5m-to-settle-ftc-claims/",
+        "clusterId": "c0532",
+        "coverage": 1,
+        "shortlistScore": 33,
+        "triage": {
+          "type": "hard_news",
+          "significance": 3,
+          "adRisk": "low",
+          "reason": "The FTC settlement addresses deceptive subscription practices and difficult cancellation flows."
+        },
+        "fulltext": {
+          "status": "fetched",
+          "paywall": "not_paywalled",
+          "wordCount": 804,
+          "disclosures": []
+        },
+        "judge": {
+          "scores": {
+            "significance": 3,
+            "substance": 4,
+            "insight": 3,
+            "writing": 4,
+            "independence": 5
+          },
+          "quality": 3.6,
+          "hiddenAd": false,
+          "why": "FTC settlement reinforces subscription cancellation and savings-claim compliance risks, though its direct impact on fashion and retail is limited.",
+          "mainCompany": "Rocket Money"
+        },
+        "dropReason": "not_selected"
+      },
+      {
+        "title": "Nearly $1 Million in Goods Purchased Through Compromised Amazon Accounts",
+        "source": "WWD - Women's Wear Daily",
+        "url": "https://wwd.com/sourcing-journal/industry-news/amazon-whole-foods-organized-retail-crime-macys-1239492034/",
+        "clusterId": "c0757",
+        "coverage": 1,
+        "shortlistScore": 33,
+        "triage": {
+          "type": "hard_news",
+          "significance": 3,
+          "adRisk": "low",
+          "reason": "Large-scale account compromise enabled organized retail theft involving Amazon and Macy's."
+        },
+        "fulltext": {
+          "status": "fetched",
+          "paywall": "not_paywalled",
+          "wordCount": 506,
+          "disclosures": []
+        },
+        "judge": {
+          "scores": {
+            "significance": 3,
+            "substance": 3,
+            "insight": 2,
+            "writing": 3,
+            "independence": 4
+          },
+          "quality": 2.95,
+          "hiddenAd": false,
+          "why": "Account-takeover fraud exposes ecommerce security and pickup vulnerabilities, though this report covers a relatively narrow criminal investigation.",
+          "mainCompany": "Amazon"
+        },
+        "dropReason": "not_selected"
+      },
+      {
+        "title": "There's a hot new job title in marketing",
+        "source": "Business Insider - Tech",
+        "url": "https://www.businessinsider.com/agentic-commerce-emerging-hottest-new-marketing-role-2026-12",
+        "clusterId": "c0937",
+        "coverage": 1,
+        "shortlistScore": 33,
+        "triage": {
+          "type": "analysis",
+          "significance": 3,
+          "adRisk": "low",
+          "reason": "Brands are creating agentic-commerce roles to improve visibility in shopping assistants."
+        },
+        "fulltext": {
+          "status": "snippet_only",
+          "paywall": "unknown",
+          "wordCount": 79,
+          "disclosures": []
+        },
+        "judge": {
+          "scores": {
+            "significance": 3,
+            "substance": 3,
+            "insight": 2,
+            "writing": 3,
+            "independence": 4
+          },
+          "quality": 2.95,
+          "hiddenAd": false,
+          "why": "Named brands creating agentic-commerce roles signal changing ecommerce skills and priorities as AI shopping channels emerge.",
+          "mainCompany": null
+        },
+        "dropReason": "not_selected"
+      },
+      {
+        "title": "Kai Cenat Inks Multiyear Deal With Amazon",
+        "source": "Business of Fashion (via Bing News)",
+        "url": "https://www.businessoffashion.com/news/marketing-pr/kai-cenat-amazon-deal/",
+        "clusterId": "c1101",
+        "coverage": 1,
+        "shortlistScore": 33,
+        "triage": {
+          "type": "hard_news",
+          "significance": 3,
+          "adRisk": "low",
+          "reason": "Amazon’s multiyear creator partnership expands livestream and original-content commerce."
+        },
+        "fulltext": {
+          "status": "snippet_only",
+          "paywall": "unknown",
+          "wordCount": 26,
+          "disclosures": []
+        },
+        "judge": {
+          "scores": {
+            "significance": 3,
+            "substance": 2,
+            "insight": 1,
+            "writing": 4,
+            "independence": 3
+          },
+          "quality": 2.5,
+          "hiddenAd": false,
+          "why": "Amazon’s multiyear creator partnership expands its livestream entertainment reach, with potential relevance to fashion marketing but no stated commerce implications.",
+          "mainCompany": "Amazon"
+        },
+        "dropReason": "not_selected"
+      },
+      {
+        "title": "UK’s Sweeping Social Media Ban for Under-16s to Begin May 2027",
+        "source": "Business of Fashion (via Bing News)",
+        "url": "https://www.businessoffashion.com/news/marketing-pr/uks-sweeping-social-media-ban-for-under-16s-to-begin-may-2027/",
+        "clusterId": "c1102",
+        "coverage": 1,
+        "shortlistScore": 33,
+        "triage": {
+          "type": "hard_news",
+          "significance": 3,
+          "adRisk": "low",
+          "reason": "UK social-media restrictions could affect platforms, though the article gives limited commerce impact."
+        },
+        "fulltext": {
+          "status": "snippet_only",
+          "paywall": "unknown",
+          "wordCount": 18,
+          "disclosures": []
+        },
+        "judge": {
+          "scores": {
+            "significance": 4,
+            "substance": 2,
+            "insight": 1,
+            "writing": 3,
+            "independence": 3
+          },
+          "quality": 2.75,
+          "hiddenAd": false,
+          "why": "A UK under-16 social media ban would reshape youth marketing and audience access for international fashion and ecommerce brands.",
+          "mainCompany": null
+        },
+        "dropReason": "not_selected"
+      },
+      {
+        "title": "Amazon testing four-legged delivery robots in Austin",
+        "source": "CNBC Technology",
+        "url": "https://www.cnbc.com/2026/12/08/amazon-delivery-robot-test-austin.html",
+        "clusterId": "c1120",
+        "coverage": 1,
+        "shortlistScore": 33,
+        "triage": {
+          "type": "hard_news",
+          "significance": 3,
+          "adRisk": "low",
+          "reason": "Amazon is testing delivery robots that could assist drivers in fulfilment."
+        },
+        "fulltext": {
+          "status": "fetched",
+          "paywall": "not_paywalled",
+          "wordCount": 548,
+          "disclosures": [
+            "in partnership with"
+          ]
+        },
+        "judge": {
+          "scores": {
+            "significance": 3,
+            "substance": 4,
+            "insight": 3,
+            "writing": 4,
+            "independence": 4
+          },
+          "quality": 3.45,
+          "hiddenAd": false,
+          "why": "Amazon’s limited robot pilot signals further last-mile automation, but provides no evidence yet of cost savings or scalability.",
+          "mainCompany": "Amazon"
+        },
+        "dropReason": "not_selected"
+      },
+      {
+        "title": "Affirm wins FDIC approval to establish its own bank as Fed raises interest rates",
+        "source": "CNBC Technology",
+        "url": "https://www.cnbc.com/2026/12/10/affirm-fdic-bank-approval.html",
+        "clusterId": "c1146",
+        "coverage": 1,
+        "shortlistScore": 33,
+        "triage": {
+          "type": "hard_news",
+          "significance": 3,
+          "adRisk": "low",
+          "reason": "Affirm's bank approval is a notable development in payments and buy-now-pay-later."
+        },
+        "fulltext": {
+          "status": "fetched",
+          "paywall": "not_paywalled",
+          "wordCount": 744,
+          "disclosures": []
+        },
+        "judge": {
+          "scores": {
+            "significance": 4,
+            "substance": 4,
+            "insight": 4,
+            "writing": 4,
+            "independence": 4
+          },
+          "quality": 4,
+          "hiddenAd": false,
+          "why": "Bank approval could lower Affirm’s funding costs and reshape BNPL competition, with implications for merchant financing and checkout offers.",
+          "mainCompany": "Affirm"
+        },
+        "picked": {
+          "rank": 1,
+          "tier": "lead",
+          "editorWhy": "Bank approval could reshape BNPL economics, merchant financing and competition at checkout."
+        }
+      },
+      {
+        "title": "Mamdani-backed Amazon delivery bill faces vote next week, targeting tech giant’s NYC network",
+        "source": "CNBC Technology",
+        "url": "https://www.cnbc.com/2026/12/10/amazon-nyc-delivery-protection-act-vote.html",
+        "clusterId": "c1147",
+        "coverage": 1,
+        "shortlistScore": 33,
+        "triage": {
+          "type": "hard_news",
+          "significance": 3,
+          "adRisk": "low",
+          "reason": "Proposed New York delivery rules could materially affect Amazon's urban operations."
+        },
+        "fulltext": {
+          "status": "fetched",
+          "paywall": "not_paywalled",
+          "wordCount": 1088,
+          "disclosures": []
+        },
+        "judge": {
+          "scores": {
+            "significance": 4,
+            "substance": 5,
+            "insight": 4,
+            "writing": 4,
+            "independence": 5
+          },
+          "quality": 4.35,
+          "hiddenAd": false,
+          "why": "NYC’s proposed delivery rules challenge Amazon’s subcontractor model, potentially raising fulfillment costs and inspiring similar regulation elsewhere.",
+          "mainCompany": "Amazon"
+        },
+        "picked": {
+          "rank": 6,
+          "tier": "more",
+          "editorWhy": "Proposed delivery rules challenge Amazon's subcontractor model and could influence fulfillment regulation elsewhere."
+        }
+      }
+    ],
+    "Jewellery_Industry": [
+      {
+        "title": "Watches of Switzerland first half 2026 profit ip 15 percent",
+        "source": "CPP-Luxury",
+        "url": "https://cpp-luxury.com/watches-of-switzerland-first-half-2026-profit-ip-15-percent/",
+        "clusterId": "c0015",
+        "coverage": 1,
+        "shortlistScore": 43,
+        "triage": {
+          "type": "analysis",
+          "significance": 4,
+          "adRisk": "low",
+          "reason": "Half-year profit growth from a major international watch retailer."
+        },
+        "fulltext": {
+          "status": "fetched",
+          "paywall": "not_paywalled",
+          "wordCount": 839,
+          "disclosures": []
+        },
+        "judge": {
+          "scores": {
+            "significance": 4,
+            "substance": 4,
+            "insight": 4,
+            "writing": 3,
+            "independence": 3
+          },
+          "quality": 3.75,
+          "hiddenAd": false,
+          "why": "Strong US jewellery growth and UK margin recovery signal improving luxury retail performance, though guidance implies a slower second half.",
+          "mainCompany": "Watches of Switzerland"
+        },
+        "sameEvent": "e1",
+        "dropReason": "not_selected"
+      },
+      {
+        "title": "Jewelry Grows 20% in H1 at Watches of Switzerland, Fueled by U.S. Women Buying for Themselves",
+        "source": "WWD - Women's Wear Daily",
+        "url": "https://wwd.com/accessories-news/jewelry/jewelry-grows-20-percent-first-half-watches-of-switzerland-1239489198/",
+        "clusterId": "c0637",
+        "coverage": 1,
+        "shortlistScore": 43,
+        "triage": {
+          "type": "analysis",
+          "significance": 4,
+          "adRisk": "low",
+          "reason": "Watches of Switzerland reports strong jewellery growth in its half-year results."
+        },
+        "fulltext": {
+          "status": "fetched",
+          "paywall": "not_paywalled",
+          "wordCount": 1489,
+          "disclosures": [
+            "in partnership with"
+          ]
+        },
+        "judge": {
+          "scores": {
+            "significance": 4,
+            "substance": 4,
+            "insight": 3,
+            "writing": 4,
+            "independence": 3
+          },
+          "quality": 3.65,
+          "hiddenAd": false,
+          "why": "Strong US sales and faster jewellery growth provide a useful luxury-demand signal, alongside increased profits and reaffirmed guidance.",
+          "mainCompany": "Watches of Switzerland"
+        },
+        "sameEvent": "e1",
+        "picked": {
+          "rank": 2,
+          "tier": "lead",
+          "editorWhy": "Strong jewellery growth and female self-purchasing reveal important shifts in luxury retail demand."
+        }
+      },
+      {
+        "title": "Swarovski Ups Luxury Ambitions With Lab-Grown Diamonds, Immersive Champs-Élysées Store",
+        "source": "WWD - Business News",
+        "url": "https://wwd.com/business-news/retail/swarovski-champs-elysees-flagship-lab-grown-diamonds-1239483151/",
+        "clusterId": "c0665",
+        "coverage": 1,
+        "shortlistScore": 43,
+        "triage": {
+          "type": "analysis",
+          "significance": 4,
+          "adRisk": "low",
+          "reason": "Swarovski’s luxury push combines lab-grown diamonds with a prominent Paris flagship."
+        },
+        "fulltext": {
+          "status": "fetched",
+          "paywall": "not_paywalled",
+          "wordCount": 1752,
+          "disclosures": []
+        },
+        "judge": {
+          "scores": {
+            "significance": 4,
+            "substance": 4,
+            "insight": 3,
+            "writing": 4,
+            "independence": 3
+          },
+          "quality": 3.65,
+          "hiddenAd": false,
+          "why": "Swarovski reports strong lab-grown diamond growth and outlines its global retail expansion and luxury repositioning.",
+          "mainCompany": "Swarovski"
+        },
+        "picked": {
+          "rank": 4,
+          "tier": "lead",
+          "editorWhy": "Lab-grown diamond growth and retail expansion illuminate Swarovski’s push into higher-end luxury."
+        }
+      },
+      {
+        "title": "Watches of Switzerland Optimistic as Jewellery Sales Boost Revenue",
+        "source": "Business of Fashion (via Bing News)",
+        "url": "https://www.businessoffashion.com/news/luxury/watches-of-switzerland-optimistic-as-jewellery-sales-boost-revenue/",
+        "clusterId": "c1100",
+        "coverage": 1,
+        "shortlistScore": 43,
+        "triage": {
+          "type": "hard_news",
+          "significance": 4,
+          "adRisk": "low",
+          "reason": "Direct-peer retailer reiterates revenue guidance as jewellery sales support growth."
+        },
+        "fulltext": {
+          "status": "snippet_only",
+          "paywall": "unknown",
+          "wordCount": 25,
+          "disclosures": []
+        },
+        "judge": {
+          "scores": {
+            "significance": 4,
+            "substance": 3,
+            "insight": 1,
+            "writing": 4,
+            "independence": 3
+          },
+          "quality": 3.05,
+          "hiddenAd": false,
+          "why": "The major luxury watch retailer reaffirmed 7–10 percent revenue growth guidance, with jewellery supporting sales.",
+          "mainCompany": "Watches of Switzerland"
+        },
+        "sameEvent": "e1",
+        "dropReason": "not_selected"
+      },
+      {
+        "title": "Phillips Sets U.S. Watch Auction Record With $110 Million Sale",
+        "source": "JCK - Editorial",
+        "url": "https://www.jckonline.com/editorial-article/phillips-us-watch-auction-record/",
+        "clusterId": "c1605",
+        "coverage": 1,
+        "shortlistScore": 43,
+        "triage": {
+          "type": "hard_news",
+          "significance": 4,
+          "adRisk": "low",
+          "reason": "Record-setting $110 million U.S. watch auction is an important market signal."
+        },
+        "fulltext": {
+          "status": "fetched",
+          "paywall": "not_paywalled",
+          "wordCount": 785,
+          "disclosures": []
+        },
+        "judge": {
+          "scores": {
+            "significance": 3,
+            "substance": 3,
+            "insight": 2,
+            "writing": 4,
+            "independence": 3
+          },
+          "quality": 2.9,
+          "hiddenAd": false,
+          "why": "Record auction totals and strong independent-watchmaker prices offer a notable signal for the high-end watch resale market.",
+          "mainCompany": "Phillips"
+        },
+        "sameEvent": "e2",
+        "picked": {
+          "rank": 6,
+          "tier": "more",
+          "editorWhy": "Record auction proceeds offer a useful benchmark for high-end watch resale demand."
+        }
+      },
+      {
+        "title": "Richemont Reportedly Drops Out of De Beers Acquisition Talks",
+        "source": "JCK - Editorial",
+        "url": "https://www.jckonline.com/editorial-article/richemont-drops-out-de-beers/",
+        "clusterId": "c1608",
+        "coverage": 1,
+        "shortlistScore": 43,
+        "triage": {
+          "type": "hard_news",
+          "significance": 4,
+          "adRisk": "low",
+          "reason": "Richemont’s reported exit complicates the potential sale of major diamond producer De Beers."
+        },
+        "fulltext": {
+          "status": "fetched",
+          "paywall": "not_paywalled",
+          "wordCount": 758,
+          "disclosures": []
+        },
+        "judge": {
+          "scores": {
+            "significance": 4,
+            "substance": 3,
+            "insight": 4,
+            "writing": 4,
+            "independence": 5
+          },
+          "quality": 3.95,
+          "hiddenAd": false,
+          "why": "Richemont’s reported withdrawal complicates De Beers’ sale, with implications for diamond-sector ownership, financing and marketing.",
+          "mainCompany": "Richemont"
+        },
+        "picked": {
+          "rank": 1,
+          "tier": "lead",
+          "editorWhy": "Richemont’s reported withdrawal complicates De Beers’ sale and the diamond industry’s ownership outlook."
+        }
+      },
+      {
+        "title": "JCK Take 3: Watches of Switzerland, Suna Bros., ASHI Diamonds",
+        "source": "JCK - Editorial",
+        "url": "https://www.jckonline.com/editorial-article/take-3-watches-suna-ashi/",
+        "clusterId": "c1614",
+        "coverage": 1,
+        "shortlistScore": 43,
+        "triage": {
+          "type": "analysis",
+          "significance": 4,
+          "adRisk": "low",
+          "reason": "Watches of Switzerland reports 15% sales growth and stronger U.S. jewellery demand."
+        },
+        "fulltext": {
+          "status": "fetched",
+          "paywall": "not_paywalled",
+          "wordCount": 1431,
+          "disclosures": []
+        },
+        "judge": {
+          "scores": {
+            "significance": 4,
+            "substance": 4,
+            "insight": 3,
+            "writing": 3,
+            "independence": 4
+          },
+          "quality": 3.7,
+          "hiddenAd": false,
+          "why": "Watches of Switzerland’s strong U.S. jewelry growth and PGI office closures signal shifts in retail demand and platinum support.",
+          "mainCompany": null
+        },
+        "sameEvent": "e1",
+        "dropReason": "not_selected"
+      },
+      {
+        "title": "Jewellery sales decline for Signet in latest report",
+        "source": "Jeweller - Business News",
+        "url": "https://www.jewellermagazine.com/Article/15680/Jewellery-sales-decline-for-Signet-in-latest-report",
+        "clusterId": "c1616",
+        "coverage": 1,
+        "shortlistScore": 43,
+        "triage": {
+          "type": "analysis",
+          "significance": 4,
+          "adRisk": "low",
+          "reason": "Signet’s quarterly sales decline and bridal weakness matter to a direct peer."
+        },
+        "fulltext": {
+          "status": "fetched",
+          "paywall": "not_paywalled",
+          "wordCount": 1621,
+          "disclosures": []
+        },
+        "judge": {
+          "scores": {
+            "significance": 4,
+            "substance": 4,
+            "insight": 3,
+            "writing": 4,
+            "independence": 3
+          },
+          "quality": 3.65,
+          "hiddenAd": false,
+          "why": "Signet’s declining bridal sales and revised outlook signal pressure on jewellery demand heading into the critical holiday season.",
+          "mainCompany": "Signet"
+        },
+        "picked": {
+          "rank": 3,
+          "tier": "lead",
+          "editorWhy": "Signet’s bridal weakness and revised outlook flag demand pressures ahead of holiday trading."
+        }
+      },
+      {
+        "title": "Watches of Switzerland profit jumps 42% as more women buy watches and jewellery for themselves",
+        "source": "The Industry.fashion",
+        "url": "https://www.theindustry.fashion/watches-of-switzerland-profit-jumps-42-as-more-women-buy-watches-and-jewellery-for-themselves/?utm_source=rss&utm_medium=rss&utm_campaign=watches-of-switzerland-profit-jumps-42-as-more-women-buy-watches-and-jewellery-for-themselves",
+        "clusterId": "c1894",
+        "coverage": 1,
+        "shortlistScore": 43,
+        "triage": {
+          "type": "analysis",
+          "significance": 4,
+          "adRisk": "low",
+          "reason": "Watches of Switzerland reports sharply higher profit and highlights changing jewellery-buying behaviour."
+        },
+        "fulltext": {
+          "status": "fetched",
+          "paywall": "not_paywalled",
+          "wordCount": 756,
+          "disclosures": []
+        },
+        "judge": {
+          "scores": {
+            "significance": 4,
+            "substance": 4,
+            "insight": 3,
+            "writing": 4,
+            "independence": 3
+          },
+          "quality": 3.65,
+          "hiddenAd": false,
+          "why": "Strong UK and US results highlight growing jewellery demand, female self-purchasing and improving luxury retail margins.",
+          "mainCompany": "Watches of Switzerland"
+        },
+        "sameEvent": "e1",
+        "dropReason": "not_selected"
+      },
+      {
+        "title": "Tiffany & Co. Opens at 100 Champs-Élysées, Honoring Its Paris History",
+        "source": "JCK - Editorial",
+        "url": "https://www.jckonline.com/editorial-article/tiffany-champs-elysees-store/",
+        "clusterId": "c0014",
+        "coverage": 3,
+        "shortlistScore": 37,
+        "triage": {
+          "type": "hard_news",
+          "significance": 3,
+          "adRisk": "low",
+          "reason": "Tiffany opens a prominent Paris flagship, a notable luxury retail move."
+        },
+        "fulltext": {
+          "status": "fetched",
+          "paywall": "not_paywalled",
+          "wordCount": 735,
+          "disclosures": []
+        },
+        "judge": {
+          "scores": {
+            "significance": 3,
+            "substance": 2,
+            "insight": 2,
+            "writing": 3,
+            "independence": 2
+          },
+          "quality": 2.45,
+          "hiddenAd": true,
+          "why": "Paris flagship relocation showcases Tiffany’s luxury retail positioning, but provides no investment figures, commercial context or independent assessment.",
+          "mainCompany": "Tiffany & Co."
+        },
+        "dropReason": "hiddenAd"
+      },
+      {
+        "title": "Introducing: The New A. Lange & Söhne Odysseus In Platinum",
+        "source": "Fratello Watches",
+        "url": "https://www.fratellowatches.com/introducing-the-new-a-lange-sohne-odysseus-in-platinum/",
+        "clusterId": "c0324",
+        "coverage": 5,
+        "shortlistScore": 35,
+        "triage": {
+          "type": "hard_news",
+          "significance": 3,
+          "adRisk": "medium",
+          "reason": "A limited platinum release from prestigious watchmaker A. Lange & Söhne."
+        },
+        "fulltext": {
+          "status": "fetched",
+          "paywall": "not_paywalled",
+          "wordCount": 1483,
+          "disclosures": []
+        },
+        "judge": {
+          "scores": {
+            "significance": 2,
+            "substance": 3,
+            "insight": 2,
+            "writing": 3,
+            "independence": 2
+          },
+          "quality": 2.3,
+          "hiddenAd": true,
+          "why": "A limited platinum watch launch offers product-positioning detail but little consequential news for the wider jewellery industry.",
+          "mainCompany": "A. Lange & Söhne"
+        },
+        "dropReason": "hiddenAd"
+      },
+      {
+        "title": "Lovisa faces second shareholder strike over executive remuneration",
+        "source": "Jeweller - Business News",
+        "url": "https://www.jewellermagazine.com/Article/15688/Lovisa-faces-second-shareholder-strike-over-executive-remuneration",
+        "clusterId": "c1624",
+        "coverage": 2,
+        "shortlistScore": 35,
+        "triage": {
+          "type": "hard_news",
+          "significance": 3,
+          "adRisk": "low",
+          "reason": "Lovisa faces renewed investor dissent over executive pay and board accountability."
+        },
+        "fulltext": {
+          "status": "fetched",
+          "paywall": "not_paywalled",
+          "wordCount": 1712,
+          "disclosures": []
+        },
+        "judge": {
+          "scores": {
+            "significance": 4,
+            "substance": 4,
+            "insight": 3,
+            "writing": 4,
+            "independence": 4
+          },
+          "quality": 3.8,
+          "hiddenAd": false,
+          "why": "Shareholder opposition and a new CFO put governance and leadership in focus at a jewellery retailer operating across 50-plus countries.",
+          "mainCompany": "Lovisa"
+        },
+        "picked": {
+          "rank": 5,
+          "tier": "lead",
+          "editorWhy": "Shareholder opposition raises governance questions at a jewellery retailer with a substantial international footprint."
+        }
+      },
+      {
+        "title": "Hong Kong jewellery retailers accelerate Australian retail expansion",
+        "source": "Jeweller - Business News",
+        "url": "https://www.jewellermagazine.com/Article/15690/Hong-Kong-jewellery-retailers-accelerate-Australian-retail-expansion",
+        "clusterId": "c1626",
+        "coverage": 2,
+        "shortlistScore": 35,
+        "triage": {
+          "type": "analysis",
+          "significance": 3,
+          "adRisk": "low",
+          "reason": "Hong Kong jewellery groups, including Lukfook, are expanding in Australia."
+        },
+        "fulltext": {
+          "status": "fetched",
+          "paywall": "not_paywalled",
+          "wordCount": 1634,
+          "disclosures": []
+        },
+        "judge": {
+          "scores": {
+            "significance": 3,
+            "substance": 3,
+            "insight": 2,
+            "writing": 3,
+            "independence": 3
+          },
+          "quality": 2.8,
+          "hiddenAd": false,
+          "why": "Lukfook's Australian store rollout signals growing competition from Hong Kong jewellery chains, but its immediate impact remains geographically narrow.",
+          "mainCompany": "Lukfook Group"
+        },
+        "dropReason": "not_selected"
+      },
+      {
+        "title": "British Fashion Council and Pandora launch fund for emerging jewellery designers",
+        "source": "The Industry.fashion",
+        "url": "https://www.theindustry.fashion/british-fashion-council-and-pandora-launch-fund-for-emerging-jewellery-designers/?utm_source=rss&utm_medium=rss&utm_campaign=british-fashion-council-and-pandora-launch-fund-for-emerging-jewellery-designers",
+        "clusterId": "c0100",
+        "coverage": 2,
+        "shortlistScore": 35,
+        "triage": {
+          "type": "hard_news",
+          "significance": 3,
+          "adRisk": "low",
+          "reason": "Pandora and the BFC launch a support fund for emerging jewellery designers."
+        },
+        "fulltext": {
+          "status": "fetched",
+          "paywall": "not_paywalled",
+          "wordCount": 733,
+          "disclosures": []
+        },
+        "judge": {
+          "scores": {
+            "significance": 3,
+            "substance": 3,
+            "insight": 2,
+            "writing": 4,
+            "independence": 3
+          },
+          "quality": 2.9,
+          "hiddenAd": false,
+          "why": "New support programme offers British jewellery designers commercial expertise and networks, but funding amounts and recipient numbers remain unspecified.",
+          "mainCompany": "Pandora"
+        },
+        "picked": {
+          "rank": 7,
+          "tier": "more",
+          "editorWhy": "New designer support could strengthen Britain’s emerging jewellery businesses and talent pipeline."
+        }
+      },
+      {
+        "title": "Boucheron expands US retail footprint with Costa Mesa boutique",
+        "source": "FashionUnited",
+        "url": "https://fashionunited.com/news/retail/boucheron-expands-us-retail-footprint-with-costa-mesa-boutique/2026121176269",
+        "clusterId": "c0181",
+        "coverage": 1,
+        "shortlistScore": 33,
+        "triage": {
+          "type": "hard_news",
+          "significance": 3,
+          "adRisk": "low",
+          "reason": "Boucheron's new US boutique expands a major jeweller's international retail presence."
+        },
+        "fulltext": {
+          "status": "fetched",
+          "paywall": "not_paywalled",
+          "wordCount": 368,
+          "disclosures": []
+        },
+        "judge": {
+          "scores": {
+            "significance": 2,
+            "substance": 2,
+            "insight": 2,
+            "writing": 3,
+            "independence": 2
+          },
+          "quality": 2.1,
+          "hiddenAd": true,
+          "why": "Adds a US boutique, but offers mostly brand-supplied interior details rather than evidence of demand or expansion strategy.",
+          "mainCompany": "Boucheron"
+        },
+        "dropReason": "hiddenAd"
+      },
+      {
+        "title": "‘Golden Canary’, Largest IF Ever Graded, Returns to Sotheby’s",
+        "source": "Instore Magazine",
+        "url": "https://instoremag.com/golden-canary-largest-if-ever-graded-returns-to-sothebys/",
+        "clusterId": "c0264",
+        "coverage": 1,
+        "shortlistScore": 33,
+        "triage": {
+          "type": "hard_news",
+          "significance": 3,
+          "adRisk": "low",
+          "reason": "A notable diamond returns to auction, with a substantial prior sale price."
+        },
+        "fulltext": {
+          "status": "fetched",
+          "paywall": "not_paywalled",
+          "wordCount": 640,
+          "disclosures": []
+        },
+        "judge": {
+          "scores": {
+            "significance": 3,
+            "substance": 3,
+            "insight": 2,
+            "writing": 4,
+            "independence": 3
+          },
+          "quality": 2.9,
+          "hiddenAd": false,
+          "why": "Exceptional diamond’s auction return interests high jewellery specialists, but offers little broader market context or new pricing evidence.",
+          "mainCompany": "Sotheby's"
+        },
+        "dropReason": "not_selected"
+      },
+      {
+        "title": "Sotheby’s New York Watch Auction Totals $34M",
+        "source": "National Jeweler (via Bing News)",
+        "url": "https://nationaljeweler.com/articles/15572-sotheby-s-new-york-watch-auction-totals-34m",
+        "clusterId": "c0410",
+        "coverage": 1,
+        "shortlistScore": 33,
+        "triage": {
+          "type": "hard_news",
+          "significance": 3,
+          "adRisk": "low",
+          "reason": "Major New York watch auction reported $33.5 million in sales."
+        },
+        "fulltext": {
+          "status": "fetched",
+          "paywall": "not_paywalled",
+          "wordCount": 1578,
+          "disclosures": []
+        },
+        "judge": {
+          "scores": {
+            "significance": 3,
+            "substance": 4,
+            "insight": 2,
+            "writing": 4,
+            "independence": 3
+          },
+          "quality": 3.1,
+          "hiddenAd": false,
+          "why": "Strong auction totals and reference records offer a useful, narrow signal of international demand for collectible watches.",
+          "mainCompany": "Sotheby's"
+        },
+        "dropReason": "not_selected"
+      },
+      {
+        "title": "Pauline Karpidas’ Jewelry Auction Soars to $25M at Sotheby's",
+        "source": "National Jeweler (via Bing News)",
+        "url": "https://nationaljeweler.com/articles/15575-pauline-karpidas-jewelry-auction-soars-to-25m-at-sotheby-s",
+        "clusterId": "c0413",
+        "coverage": 1,
+        "shortlistScore": 33,
+        "triage": {
+          "type": "hard_news",
+          "significance": 3,
+          "adRisk": "low",
+          "reason": "A $25 million jewelry auction is a notable luxury-market result."
+        },
+        "fulltext": {
+          "status": "fetched",
+          "paywall": "not_paywalled",
+          "wordCount": 1760,
+          "disclosures": []
+        },
+        "judge": {
+          "scores": {
+            "significance": 3,
+            "substance": 4,
+            "insight": 2,
+            "writing": 3,
+            "independence": 3
+          },
+          "quality": 3,
+          "hiddenAd": false,
+          "why": "Strong auction results and a colored-diamond record offer useful pricing signals for rare signed jewels, but limited broader-market insight.",
+          "mainCompany": "Sotheby's"
+        },
+        "dropReason": "not_selected"
+      },
+      {
+        "title": "An $8.8 Million F.P. Journe Leads Phillips to the Most Lucrative Watch Auction in U.S. History",
+        "source": "Robb Report",
+        "url": "https://robbreport.com/style/watch-collector/phillips-most-lucrative-watch-auction-in-us-history-1238896377/",
+        "clusterId": "c0469",
+        "coverage": 1,
+        "shortlistScore": 33,
+        "triage": {
+          "type": "analysis",
+          "significance": 3,
+          "adRisk": "low",
+          "reason": "Major watch-auction result offers a notable signal for the luxury watch market."
+        },
+        "fulltext": {
+          "status": "fetched",
+          "paywall": "not_paywalled",
+          "wordCount": 808,
+          "disclosures": []
+        },
+        "judge": {
+          "scores": {
+            "significance": 3,
+            "substance": 3,
+            "insight": 2,
+            "writing": 3,
+            "independence": 3
+          },
+          "quality": 2.8,
+          "hiddenAd": false,
+          "why": "Record US watch auction totals and exceptional independent-watchmaker prices signal strength at the high end of collecting.",
+          "mainCompany": "Phillips"
+        },
+        "sameEvent": "e2",
+        "dropReason": "not_selected"
+      },
+      {
+        "title": "TimeForArt Raises $4 Million for Swiss Institute, More Than Its First Two Editions Combined",
+        "source": "Time and Tide Watches",
+        "url": "https://timeandtidewatches.com/timeforart-2026-auctions/",
+        "clusterId": "c0601",
+        "coverage": 1,
+        "shortlistScore": 33,
+        "triage": {
+          "type": "analysis",
+          "significance": 3,
+          "adRisk": "low",
+          "reason": "Record fundraising and a major auction result offer useful watch-market context."
+        },
+        "fulltext": {
+          "status": "fetched",
+          "paywall": "not_paywalled",
+          "wordCount": 1786,
+          "disclosures": []
+        },
+        "judge": {
+          "scores": {
+            "significance": 3,
+            "substance": 4,
+            "insight": 3,
+            "writing": 3,
+            "independence": 3
+          },
+          "quality": 3.2,
+          "hiddenAd": false,
+          "why": "Record charity auction results highlight collector demand for independent watchmakers, though exceptional one-off prices offer limited broader market guidance.",
+          "mainCompany": null
+        },
+        "dropReason": "not_selected"
+      },
+      {
+        "title": "How Richard Mille built a CHF 1.75 billion watch business in 25 years",
+        "source": "WatchPro (via Bing News)",
+        "url": "https://usa.watchpro.com/how-richard-mille-built-a-chf-1-75bn-watch-brand/",
+        "clusterId": "c0613",
+        "coverage": 1,
+        "shortlistScore": 33,
+        "triage": {
+          "type": "analysis",
+          "significance": 3,
+          "adRisk": "low",
+          "reason": "Reported business scale and boutique strategy illuminate a major independent watchmaker."
+        },
+        "fulltext": {
+          "status": "snippet_only",
+          "paywall": "unknown",
+          "wordCount": 24,
+          "disclosures": []
+        },
+        "judge": {
+          "scores": {
+            "significance": 3,
+            "substance": 2,
+            "insight": 2,
+            "writing": 3,
+            "independence": 3
+          },
+          "quality": 2.6,
+          "hiddenAd": false,
+          "why": "Boutique expansion and restrained production offer a limited signal of Richard Mille’s long-term luxury watch strategy.",
+          "mainCompany": "Richard Mille"
+        },
+        "dropReason": "not_selected"
+      },
+      {
+        "title": "Hublot puts advanced movement manufacture at the heart of its revival plan",
+        "source": "WatchPro (via Bing News)",
+        "url": "https://usa.watchpro.com/hublot-will-drive-up-quality-without-hiking-price/",
+        "clusterId": "c0614",
+        "coverage": 1,
+        "shortlistScore": 33,
+        "triage": {
+          "type": "analysis",
+          "significance": 3,
+          "adRisk": "low",
+          "reason": "Hublot’s product-quality and growth strategy is relevant to watch-industry observers."
+        },
+        "fulltext": {
+          "status": "snippet_only",
+          "paywall": "unknown",
+          "wordCount": 18,
+          "disclosures": []
+        },
+        "judge": {
+          "scores": {
+            "significance": 3,
+            "substance": 2,
+            "insight": 2,
+            "writing": 3,
+            "independence": 3
+          },
+          "quality": 2.6,
+          "hiddenAd": false,
+          "why": "Hublot signals a product-quality-led turnaround without price increases, but the snippet offers little detail or evidence.",
+          "mainCompany": "Hublot"
+        },
+        "dropReason": "not_selected"
+      },
+      {
+        "title": "Universal Genève accelerates retail rollout with London Jewelers partnership",
+        "source": "WatchPro (via Bing News)",
+        "url": "https://usa.watchpro.com/london-jewelers-signs-with-universal-geneve/",
+        "clusterId": "c0616",
+        "coverage": 1,
+        "shortlistScore": 33,
+        "triage": {
+          "type": "hard_news",
+          "significance": 3,
+          "adRisk": "low",
+          "reason": "New US retail partnership supports Universal Genève’s commercial rollout."
+        },
+        "fulltext": {
+          "status": "snippet_only",
+          "paywall": "unknown",
+          "wordCount": 21,
+          "disclosures": []
+        },
+        "judge": {
+          "scores": {
+            "significance": 2,
+            "substance": 2,
+            "insight": 1,
+            "writing": 3,
+            "independence": 3
+          },
+          "quality": 2.05,
+          "hiddenAd": false,
+          "why": "Adds a US retail partner for Universal Genève, but the snippet offers little detail on the rollout's scale or implications.",
+          "mainCompany": "Universal Genève"
+        },
+        "dropReason": "not_selected"
+      },
+      {
+        "title": "Vacheron Constantin’s Evergreen Overseas Perpetual Calendar Opens Up",
+        "source": "SJX Watches",
+        "url": "https://watchesbysjx.com/2026/12/vacheron-constantin-overseas-perpetual-calendar-ultra-thin-skeleton.html",
+        "clusterId": "c0625",
+        "coverage": 1,
+        "shortlistScore": 33,
+        "triage": {
+          "type": "hard_news",
+          "significance": 3,
+          "adRisk": "low",
+          "reason": "Vacheron Constantin unveils a major new high-end Overseas model."
+        },
+        "fulltext": {
+          "status": "fetched",
+          "paywall": "not_paywalled",
+          "wordCount": 962,
+          "disclosures": []
+        },
+        "judge": {
+          "scores": {
+            "significance": 2,
+            "substance": 3,
+            "insight": 4,
+            "writing": 4,
+            "independence": 4
+          },
+          "quality": 3.1,
+          "hiddenAd": false,
+          "why": "A niche product launch with useful technical context on a potential movement transition, but limited broader jewellery-industry impact.",
+          "mainCompany": "Vacheron Constantin"
+        },
+        "dropReason": "not_selected"
+      },
+      {
+        "title": "Highlights from a Weekend of Auctions in New York: Christie’s and Phillips",
+        "source": "Worn & Wound",
+        "url": "https://wornandwound.com/highlights-from-a-weekend-of-auctions-in-new-york-christies-and-phillips/",
+        "clusterId": "c0630",
+        "coverage": 1,
+        "shortlistScore": 33,
+        "triage": {
+          "type": "analysis",
+          "significance": 3,
+          "adRisk": "low",
+          "reason": "Auction results provide useful signals about the watch market."
+        },
+        "fulltext": {
+          "status": "fetched",
+          "paywall": "not_paywalled",
+          "wordCount": 1114,
+          "disclosures": []
+        },
+        "judge": {
+          "scores": {
+            "significance": 3,
+            "substance": 4,
+            "insight": 4,
+            "writing": 4,
+            "independence": 5
+          },
+          "quality": 3.8,
+          "hiddenAd": false,
+          "why": "Auction results reveal concentrated demand for independent watchmakers and rare designs, with less exuberance for mainstream sports watches.",
+          "mainCompany": null
+        },
+        "sameEvent": "e2",
+        "dropReason": "not_selected"
+      }
+    ]
+  }
+}

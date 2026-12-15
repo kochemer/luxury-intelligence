@@ -1,0 +1,1633 @@
+{
+  "weekLabel": "2026-W50",
+  "tz": "Europe/Copenhagen",
+  "startISO": "2026-12-06T23:00:00.000Z",
+  "endISO": "2026-12-13T22:59:59.999Z",
+  "builtAtISO": "2026-12-15T02:26:04.856+01:00",
+  "builtAtLocal": "2026-12-15 02:26:04",
+  "totals": {
+    "total": 2130,
+    "byTopic": {
+      "AIStrategy": 341,
+      "EcommerceRetail": 191,
+      "LuxuryConsumer": 630,
+      "Jewellery": 293
+    }
+  },
+  "topics": {
+    "AI_and_Strategy": {
+      "total": 341,
+      "top": [
+        {
+          "id": "7gc1vi",
+          "title": "OpenAI launches GPT-6.3 Astra with direct audio-video processing and a day-long persistent mode",
+          "url": "https://the-decoder.com/openai-launches-gpt-6-3-astra-with-direct-audio-video-processing-and-a-day-long-persistent-mode/",
+          "source": "The Decoder",
+          "published_at": "2026-12-11T20:45:53.000Z",
+          "ingested_at": "2026-12-11T22:11:31.151Z",
+          "snippet": "OpenAI is releasing GPT-6.3 Astra less than a month after its predecessor. It processes audio and video directly without relying on transcripts, and a new persistent mode lets it work on its own for more than a day. According to Artificial Analysis, Astra has an edge on cost per task but still narrowly trails Anthropic's Claude Fable 5.2 overall.\nThe article OpenAI launches GPT-6.3 Astra with direct audio-video processing and a day-long persistent mode appeared first on The Decoder.",
+          "sourceType": "rss",
+          "relevance": {
+            "scoreTotal": 0,
+            "recencyScore": 0,
+            "sourceWeight": 0,
+            "keywordBoost": 0,
+            "insightSignalBoost": 0,
+            "penalty": 0,
+            "matchedKeywords": []
+          },
+          "selection": {
+            "funnelVersion": "v2",
+            "tier": "lead",
+            "rank": 1,
+            "clusterId": "c0579",
+            "coverage": 2,
+            "triage": {
+              "type": "hard_news",
+              "significance": 5,
+              "adRisk": "low",
+              "reason": "A major OpenAI model release adds direct audio-video processing and persistent operation."
+            },
+            "judge": {
+              "scores": {
+                "significance": 5,
+                "substance": 4,
+                "insight": 4,
+                "writing": 4,
+                "independence": 5
+              },
+              "quality": 4.5,
+              "why": "Frontier release advances multimodal processing and autonomous work, with independent tests revealing cost advantages, reliability risks and mixed persistence gains."
+            },
+            "editorWhy": "Major multimodal upgrade could expand creative production and automation, with independent testing highlighting reliability risks.",
+            "paywall": "not_paywalled"
+          },
+          "aiSummary": "OpenAI launched GPT-6.3 Astra, which processes audio and video directly and can work independently for more than a day.",
+          "translations": {
+            "da": {
+              "title": "OpenAI lancerer GPT-6.3 Astra med direkte lyd- og videobehandling samt en vedvarende tilstand, der varer en hel dag",
+              "summary": "OpenAI lancerede GPT-6.3 Astra, som behandler lyd og video direkte og kan arbejde selvstændigt i mere end et døgn."
+            },
+            "es": {
+              "title": "OpenAI lanza GPT-6.3 Astra con procesamiento directo de audio y vídeo y un modo persistente de un día entero",
+              "summary": "OpenAI lanzó GPT-6.3 Astra, que procesa audio y vídeo directamente y puede trabajar de forma independiente durante más de un día."
+            }
+          }
+        },
+        {
+          "id": "y0whme",
+          "title": "Takeaways from Nvidia's delayed quarterly filing and CEO Jensen Huang's pay cut ",
+          "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/takeaways-from-nvidias-delayed-quarterly-filing-and-ceo-jensen-huangs-pay-cut/articleshow/136609269.cms",
+          "source": "Economic Times - Technology",
+          "published_at": "2026-12-10T02:35:31.000Z",
+          "ingested_at": "2026-12-10T21:04:56.563Z",
+          "snippet": "Nvidia filed on Wednesday a delayed quarterly report and a notice that CEO Jensen Huang's pay had been slashed to $1, giving investors the fullest account yet of the fallout from the scandal involving Huang and Singapore-based customer Megaspeed.",
+          "sourceType": "rss",
+          "relevance": {
+            "scoreTotal": 0,
+            "recencyScore": 0,
+            "sourceWeight": 0,
+            "keywordBoost": 0,
+            "insightSignalBoost": 0,
+            "penalty": 0,
+            "matchedKeywords": []
+          },
+          "selection": {
+            "funnelVersion": "v2",
+            "tier": "lead",
+            "rank": 2,
+            "clusterId": "c0040",
+            "coverage": 3,
+            "triage": {
+              "type": "analysis",
+              "significance": 3,
+              "adRisk": "low",
+              "reason": "Nvidia filing and CEO pay news provide updates on a company scandal, not a major AI shift."
+            },
+            "judge": {
+              "scores": {
+                "significance": 5,
+                "substance": 4,
+                "insight": 3,
+                "writing": 4,
+                "independence": 4
+              },
+              "quality": 4.15,
+              "why": "Reports major governance, export-control and financing risks at the dominant AI chipmaker, with implications across AI infrastructure investment."
+            },
+            "editorWhy": "Nvidia’s filing exposes governance and financing risks across the AI infrastructure underpinning business adoption.",
+            "paywall": "not_paywalled"
+          },
+          "aiSummary": "Nvidia cut CEO Jensen Huang's pay to $1 amid a scandal involving him and Singapore-based customer Megaspeed.",
+          "translations": {
+            "da": {
+              "title": "Vigtigste pointer fra Nvidias forsinkede kvartalsregnskab og lønnedgangen for CEO Jensen Huang",
+              "summary": "Nvidia sænkede CEO Jensen Huangs løn til 1 dollar midt i en skandale, der involverer ham og den Singapore-baserede kunde Megaspeed."
+            },
+            "es": {
+              "title": "Conclusiones de la presentación trimestral retrasada de Nvidia y del recorte salarial de su CEO, Jensen Huang",
+              "summary": "Nvidia redujo el sueldo del CEO Jensen Huang a 1 dólar en medio de un escándalo que lo involucra a él y al cliente Megaspeed, con sede en Singapur."
+            }
+          }
+        },
+        {
+          "id": "amvdug",
+          "title": "Nvidia-backed Nscale signed $100 billion in AI deals. Now it’s scrambling for financing",
+          "url": "https://www.cnbc.com/2026/12/11/the-tech-download-nscale-financing.html",
+          "source": "CNBC Technology",
+          "published_at": "2026-12-11T12:42:27.000Z",
+          "ingested_at": "2026-12-11T22:11:31.151Z",
+          "snippet": "Nscale paused construction at its flagship West Virginia AI campus as it seeks financing.",
+          "sourceType": "rss",
+          "relevance": {
+            "scoreTotal": 0,
+            "recencyScore": 0,
+            "sourceWeight": 0,
+            "keywordBoost": 0,
+            "insightSignalBoost": 0,
+            "penalty": 0,
+            "matchedKeywords": []
+          },
+          "selection": {
+            "funnelVersion": "v2",
+            "tier": "lead",
+            "rank": 3,
+            "clusterId": "c1169",
+            "coverage": 1,
+            "triage": {
+              "type": "analysis",
+              "significance": 4,
+              "adRisk": "low",
+              "reason": "Financing trouble and paused construction at a major AI campus signal industry-scale infrastructure risk."
+            },
+            "judge": {
+              "scores": {
+                "significance": 4,
+                "substance": 5,
+                "insight": 4,
+                "writing": 4,
+                "independence": 5
+              },
+              "quality": 4.35,
+              "why": "Financing delays expose risks behind massive AI infrastructure commitments, with implications for compute supply and investment sustainability."
+            },
+            "editorWhy": "Financing gaps behind enormous compute commitments raise questions about AI capacity and investment sustainability.",
+            "paywall": "not_paywalled"
+          },
+          "aiSummary": "Nvidia-backed Nscale paused construction at its flagship West Virginia AI campus as it seeks financing after signing $100 billion in AI deals.",
+          "translations": {
+            "da": {
+              "title": "Nvidia-støttede Nscale har indgået AI-aftaler for 100 milliarder dollar. Nu kæmper virksomheden for at finde finansiering",
+              "summary": "Nvidia-støttede Nscale har sat byggeriet på pause på sit flagskibscampus for AI i West Virginia, mens virksomheden søger finansiering efter at have indgået AI-aftaler for 100 milliarder dollar."
+            },
+            "es": {
+              "title": "Nscale, respaldada por Nvidia, firmó acuerdos de IA por 100.000 millones de dólares. Ahora busca financiación a contrarreloj",
+              "summary": "Nscale, respaldada por Nvidia, ha paralizado las obras de su campus insignia de IA en Virginia Occidental mientras busca financiación, tras firmar acuerdos de IA por 100.000 millones de dólares."
+            }
+          }
+        },
+        {
+          "id": "tvmf2i",
+          "title": "Google takes aim at Photoshop with its new Nano Banana 3 image model",
+          "url": "https://the-decoder.com/google-takes-aim-at-photoshop-with-its-new-nano-banana-3-image-model/",
+          "source": "The Decoder",
+          "published_at": "2026-12-08T19:18:26.000Z",
+          "ingested_at": "2026-12-09T19:11:04.348Z",
+          "snippet": "Google is releasing Nano Banana 3, an image model that splits finished images into as many as six layers and exports editable SVG files. It supports native transparency and resolutions up to 8K. The model is rolling out worldwide across all Google services, as well as in Adobe Firefly, Figma Weave, and other image tools. Prices are unchanged, and Google appears to have room to improve the model further.\nThe article Google takes aim at Photoshop with its new Nano Banana 3 image model appeared fir...",
+          "sourceType": "rss",
+          "relevance": {
+            "scoreTotal": 0,
+            "recencyScore": 0,
+            "sourceWeight": 0,
+            "keywordBoost": 0,
+            "insightSignalBoost": 0,
+            "penalty": 0,
+            "matchedKeywords": []
+          },
+          "selection": {
+            "funnelVersion": "v2",
+            "tier": "lead",
+            "rank": 4,
+            "clusterId": "c0494",
+            "coverage": 2,
+            "triage": {
+              "type": "hard_news",
+              "significance": 4,
+              "adRisk": "low",
+              "reason": "Google’s broadly distributed image-model release brings notable editing capabilities and integrations."
+            },
+            "judge": {
+              "scores": {
+                "significance": 4,
+                "substance": 4,
+                "insight": 4,
+                "writing": 3,
+                "independence": 4
+              },
+              "quality": 3.9,
+              "why": "New image editing capabilities could reshape ecommerce creative workflows, with editable layers, product consistency and transparent API pricing."
+            },
+            "editorWhy": "Layered editing and product consistency could materially improve ecommerce imagery and campaign production.",
+            "paywall": "not_paywalled"
+          },
+          "aiSummary": "Google is releasing Nano Banana 3, an image model that splits finished images into up to six editable layers, with prices unchanged.",
+          "translations": {
+            "da": {
+              "title": "Google går efter Photoshop med sin nye billedmodel Nano Banana 3",
+              "summary": "Google lancerer Nano Banana 3, en billedmodel, der opdeler færdige billeder i op til seks redigerbare lag, uden at priserne ændres."
+            },
+            "es": {
+              "title": "Google apunta a Photoshop con su nuevo modelo de imágenes Nano Banana 3",
+              "summary": "Google lanza Nano Banana 3, un modelo de imágenes que divide las imágenes terminadas en hasta seis capas editables, sin cambios en los precios."
+            }
+          }
+        },
+        {
+          "id": "eln8p0",
+          "title": "DeepSeek weighs $250 billion IPO valuation, filing by early February ",
+          "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february/articleshow/136620905.cms",
+          "source": "Economic Times - Technology",
+          "published_at": "2026-12-10T11:10:39.000Z",
+          "ingested_at": "2026-12-10T21:04:56.563Z",
+          "snippet": "DeepSeek, which is backed by a clutch of state and private investors, was valued at over 600 billion yuan ($90 billion) after raising over 100 billion yuan in a funding round that concluded in October, said one of the people and two separate people with knowledge of the matter.",
+          "sourceType": "rss",
+          "relevance": {
+            "scoreTotal": 0,
+            "recencyScore": 0,
+            "sourceWeight": 0,
+            "keywordBoost": 0,
+            "insightSignalBoost": 0,
+            "penalty": 0,
+            "matchedKeywords": []
+          },
+          "selection": {
+            "funnelVersion": "v2",
+            "tier": "lead",
+            "rank": 5,
+            "clusterId": "c0028",
+            "coverage": 1,
+            "triage": {
+              "type": "analysis",
+              "significance": 4,
+              "adRisk": "low",
+              "reason": "A possible $250 billion DeepSeek IPO would be a major AI-industry financing development."
+            },
+            "judge": {
+              "scores": {
+                "significance": 4,
+                "substance": 4,
+                "insight": 3,
+                "writing": 4,
+                "independence": 5
+              },
+              "quality": 3.95,
+              "why": "A potential $250 billion listing signals major AI capital-market ambitions, despite chip restrictions and uncertain financial fundamentals."
+            },
+            "editorWhy": "Potential blockbuster listing signals shifting AI competition and capital needs despite chip constraints.",
+            "paywall": "not_paywalled"
+          },
+          "aiSummary": "DeepSeek is weighing a $250 billion IPO valuation after being valued at over $90 billion in October.",
+          "translations": {
+            "da": {
+              "title": "DeepSeek overvejer en børsnoteringsværdiansættelse på 250 mia. dollar med indsendelse af ansøgning inden begyndelsen af februar",
+              "summary": "DeepSeek overvejer en børsnoteringsværdiansættelse på 250 mia. dollar efter at være blevet værdiansat til over 90 mia. dollar i oktober."
+            },
+            "es": {
+              "title": "DeepSeek sopesa una valoración de 250.000 millones de dólares para su salida a bolsa, con la presentación prevista para principios de febrero",
+              "summary": "DeepSeek sopesa una valoración de 250.000 millones de dólares para su salida a bolsa, tras haber sido valorada en más de 90.000 millones de dólares en octubre."
+            }
+          }
+        },
+        {
+          "id": "n9h83y",
+          "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
+          "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+          "source": "TechCrunch - AI",
+          "published_at": "2026-12-08T19:45:07.000Z",
+          "ingested_at": "2026-12-09T19:11:04.348Z",
+          "snippet": "Anthropic has introduced guardrails designed to stop Claude users from researching ways to try to break widely used encryption algorithms.",
+          "sourceType": "rss",
+          "relevance": {
+            "scoreTotal": 0,
+            "recencyScore": 0,
+            "sourceWeight": 0,
+            "keywordBoost": 0,
+            "insightSignalBoost": 0,
+            "penalty": 0,
+            "matchedKeywords": []
+          },
+          "selection": {
+            "funnelVersion": "v2",
+            "tier": "more",
+            "rank": 6,
+            "clusterId": "c0490",
+            "coverage": 1,
+            "triage": {
+              "type": "hard_news",
+              "significance": 3,
+              "adRisk": "low",
+              "reason": "Anthropic adds safeguards on cryptography research, a relevant AI safety policy change."
+            },
+            "judge": {
+              "scores": {
+                "significance": 4,
+                "substance": 3,
+                "insight": 3,
+                "writing": 4,
+                "independence": 4
+              },
+              "quality": 3.6,
+              "why": "Claude’s cryptography restrictions signal emerging AI security risks, with implications for ecommerce encryption and legitimate cybersecurity research."
+            },
+            "editorWhy": "Cryptography restrictions highlight emerging security risks and limits on legitimate AI-assisted vulnerability research.",
+            "paywall": "not_paywalled"
+          },
+          "aiSummary": "Anthropic has introduced restrictions to stop Claude users from researching ways to break widely used encryption algorithms.",
+          "translations": {
+            "da": {
+              "title": "Anthropic forbyder brug af Claude til at undersøge sårbarheder i udbredt kryptering",
+              "summary": "Anthropic har indført begrænsninger for at forhindre Claude-brugere i at undersøge metoder til at bryde udbredte krypteringsalgoritmer."
+            },
+            "es": {
+              "title": "Anthropic prohíbe usar Claude para investigar vulnerabilidades en sistemas de cifrado ampliamente utilizados",
+              "summary": "Anthropic ha establecido restricciones para impedir que los usuarios de Claude investiguen formas de vulnerar algoritmos de cifrado ampliamente utilizados."
+            }
+          }
+        },
+        {
+          "id": "dqzhxv",
+          "title": "AMD is under scrutiny over China, but analysts say it’s not another Nvidia",
+          "url": "https://www.cnbc.com/2026/12/07/amd-china-export-controls-nvidia.html",
+          "source": "CNBC Technology",
+          "published_at": "2026-12-07T18:00:00.000Z",
+          "ingested_at": "2026-12-07T18:52:16.176Z",
+          "snippet": "AMD faces questions over revenue from China, as Nvidia CEO Jensen Huang's testimony shines light on the complicated chip supply chain.",
+          "sourceType": "rss",
+          "relevance": {
+            "scoreTotal": 0,
+            "recencyScore": 0,
+            "sourceWeight": 0,
+            "keywordBoost": 0,
+            "insightSignalBoost": 0,
+            "penalty": 0,
+            "matchedKeywords": []
+          },
+          "selection": {
+            "funnelVersion": "v2",
+            "tier": "more",
+            "rank": 7,
+            "clusterId": "c1112",
+            "coverage": 1,
+            "triage": {
+              "type": "analysis",
+              "significance": 3,
+              "adRisk": "low",
+              "reason": "AMD’s China exposure and chip supply-chain scrutiny matter to the AI hardware industry."
+            },
+            "judge": {
+              "scores": {
+                "significance": 4,
+                "substance": 5,
+                "insight": 4,
+                "writing": 4,
+                "independence": 5
+              },
+              "quality": 4.35,
+              "why": "Distinguishes AMD’s actual AI export-control exposure from broader China sales, clarifying risks to a major AI infrastructure supplier."
+            },
+            "editorWhy": "Detailed analysis clarifies AMD’s export-control exposure and risks to alternative AI chip supplies.",
+            "paywall": "not_paywalled"
+          },
+          "aiSummary": "AMD faces questions over revenue from China as Nvidia CEO Jensen Huang’s testimony draws attention to the chip supply chain.",
+          "translations": {
+            "da": {
+              "title": "AMD er under lup for sin forbindelse til Kina, men analytikere siger, at det ikke er endnu en Nvidia",
+              "summary": "AMD bliver mødt med spørgsmål om indtægter fra Kina, mens Nvidia-chef Jensen Huangs vidneudsagn retter opmærksomheden mod forsyningskæden for chips."
+            },
+            "es": {
+              "title": "AMD está bajo escrutinio por China, pero los analistas dicen que no es otro Nvidia",
+              "summary": "AMD afronta preguntas sobre sus ingresos procedentes de China, mientras que el testimonio del CEO de Nvidia, Jensen Huang, centra la atención en la cadena de suministro de chips."
+            }
+          }
+        }
+      ]
+    },
+    "Ecommerce_Retail_Tech": {
+      "total": 191,
+      "top": [
+        {
+          "id": "uzofoa",
+          "title": "Affirm wins FDIC approval to establish its own bank as Fed raises interest rates",
+          "url": "https://www.cnbc.com/2026/12/10/affirm-fdic-bank-approval.html",
+          "source": "CNBC Technology",
+          "published_at": "2026-12-10T18:22:39.000Z",
+          "ingested_at": "2026-12-10T21:04:56.563Z",
+          "snippet": "Affirm receives FDIC approval to establish its own bank, giving the BNPL lender a potentially cheaper source of funding as interest rates rise.",
+          "sourceType": "rss",
+          "relevance": {
+            "scoreTotal": 0,
+            "recencyScore": 0,
+            "sourceWeight": 0,
+            "keywordBoost": 0,
+            "insightSignalBoost": 0,
+            "penalty": 0,
+            "matchedKeywords": []
+          },
+          "selection": {
+            "funnelVersion": "v2",
+            "tier": "lead",
+            "rank": 1,
+            "clusterId": "c1146",
+            "coverage": 1,
+            "triage": {
+              "type": "hard_news",
+              "significance": 3,
+              "adRisk": "low",
+              "reason": "Affirm's bank approval is a notable development in payments and buy-now-pay-later."
+            },
+            "judge": {
+              "scores": {
+                "significance": 4,
+                "substance": 4,
+                "insight": 4,
+                "writing": 4,
+                "independence": 4
+              },
+              "quality": 4,
+              "why": "Bank approval could lower Affirm’s funding costs and reshape BNPL competition, with implications for merchant financing and checkout offers."
+            },
+            "editorWhy": "Bank approval could reshape BNPL economics, merchant financing and competition at checkout.",
+            "paywall": "not_paywalled"
+          },
+          "aiSummary": "Affirm won FDIC approval to open its own bank, potentially lowering its funding costs as interest rates rise.",
+          "translations": {
+            "da": {
+              "title": "Affirm får FDIC-godkendelse til at etablere sin egen bank, mens Fed hæver renten",
+              "summary": "Affirm har fået FDIC-godkendelse til at åbne sin egen bank, hvilket potentielt kan sænke virksomhedens finansieringsomkostninger, mens renten stiger."
+            },
+            "es": {
+              "title": "Affirm obtiene la aprobación de la FDIC para crear su propio banco mientras la Fed sube los tipos de interés",
+              "summary": "Affirm obtuvo la aprobación de la FDIC para abrir su propio banco, lo que podría reducir sus costes de financiación mientras suben los tipos de interés."
+            }
+          }
+        },
+        {
+          "id": "kqtvje",
+          "title": "DoorDash data breach leaks over 273M users’ addresses",
+          "url": "https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses/",
+          "source": "TechCrunch - Commerce",
+          "published_at": "2026-12-07T14:33:53.000Z",
+          "ingested_at": "2026-12-07T17:20:15.232Z",
+          "snippet": "Data breach notification service Have I Been Pwned received a copy of the stolen data, which contained names, home and email addresses, and phone numbers.",
+          "sourceType": "rss",
+          "relevance": {
+            "scoreTotal": 0,
+            "recencyScore": 0,
+            "sourceWeight": 0,
+            "keywordBoost": 0,
+            "insightSignalBoost": 0,
+            "penalty": 0,
+            "matchedKeywords": []
+          },
+          "selection": {
+            "funnelVersion": "v2",
+            "tier": "lead",
+            "rank": 2,
+            "clusterId": "c0484",
+            "coverage": 2,
+            "triage": {
+              "type": "hard_news",
+              "significance": 4,
+              "adRisk": "low",
+              "reason": "A major DoorDash data breach exposes extensive customer information, with serious consumer and platform implications."
+            },
+            "judge": {
+              "scores": {
+                "significance": 4,
+                "substance": 4,
+                "insight": 3,
+                "writing": 4,
+                "independence": 5
+              },
+              "quality": 3.95,
+              "why": "Reported exposure of 273 million customers’ addresses highlights major data-security and trust risks for ecommerce platforms."
+            },
+            "editorWhy": "Massive address exposure highlights the security and customer-trust risks facing commerce platforms.",
+            "paywall": "not_paywalled"
+          },
+          "aiSummary": "A DoorDash data breach exposed home and email addresses for more than 273 million users.",
+          "translations": {
+            "da": {
+              "title": "Databrud hos DoorDash afslører adresser på over 273 millioner brugere",
+              "summary": "Et databrud hos DoorDash afslørede hjemme- og e-mailadresser på mere end 273 millioner brugere."
+            },
+            "es": {
+              "title": "Una filtración de datos de DoorDash expone las direcciones de más de 273 millones de usuarios",
+              "summary": "Una filtración de datos de DoorDash expuso las direcciones particulares y de correo electrónico de más de 273 millones de usuarios."
+            }
+          }
+        },
+        {
+          "id": "wr9mmh",
+          "title": "M&S and Ocado end £190m dispute as partners reset relationship for growth",
+          "url": "https://internetretailing.net/ms-and-ocado-end-190m-dispute-as-partners-reset-relationship-for-growth/",
+          "source": "Internet Retailing",
+          "published_at": "2026-12-10T12:30:22.000Z",
+          "ingested_at": "2026-12-10T21:04:56.563Z",
+          "snippet": "Marks & Spencer and Ocado Group have finally settled their long-running £190m dispute and agreed a new multi-year deal.\nThe post M&S and Ocado end £190m dispute as partners reset relationship for growth appeared first on InternetRetailing.",
+          "sourceType": "rss",
+          "relevance": {
+            "scoreTotal": 0,
+            "recencyScore": 0,
+            "sourceWeight": 0,
+            "keywordBoost": 0,
+            "insightSignalBoost": 0,
+            "penalty": 0,
+            "matchedKeywords": []
+          },
+          "selection": {
+            "funnelVersion": "v2",
+            "tier": "lead",
+            "rank": 3,
+            "clusterId": "c0292",
+            "coverage": 1,
+            "triage": {
+              "type": "hard_news",
+              "significance": 3,
+              "adRisk": "low",
+              "reason": "M&S and Ocado settle a substantial dispute and renew their commercial partnership."
+            },
+            "judge": {
+              "scores": {
+                "significance": 4,
+                "substance": 4,
+                "insight": 3,
+                "writing": 4,
+                "independence": 3
+              },
+              "quality": 3.65,
+              "why": "Settlement removes a major obstacle to M&S and Ocado’s online grocery expansion, unlocking fulfilment investment and potential store-based rapid delivery."
+            },
+            "editorWhy": "£190 million dispute settlement clears a major obstacle to online grocery investment and expansion.",
+            "paywall": "not_paywalled"
+          },
+          "aiSummary": "Marks & Spencer and Ocado settled their £190m dispute and agreed a new multi-year deal.",
+          "translations": {
+            "da": {
+              "title": "M&S og Ocado afslutter strid om 190 mio. pund, mens partnerne gentænker samarbejdet med vækst for øje",
+              "summary": "Marks & Spencer og Ocado bilagde deres strid om 190 mio. pund og indgik en ny flerårig aftale."
+            },
+            "es": {
+              "title": "M&S y Ocado ponen fin a una disputa de 190 millones de libras y reorientan su relación para crecer",
+              "summary": "Marks & Spencer y Ocado resolvieron su disputa de 190 millones de libras y acordaron un nuevo acuerdo plurianual."
+            }
+          }
+        },
+        {
+          "id": "frdmt5",
+          "title": "Google updates its shopping protocol to let users buy directly from YouTube ads",
+          "url": "https://techcrunch.com/2026/12/10/google-updates-its-shopping-protocol-to-let-users-buy-directly-from-youtube-ads/",
+          "source": "TechCrunch - Commerce",
+          "published_at": "2026-12-10T17:00:00.000Z",
+          "ingested_at": "2026-12-10T21:04:56.563Z",
+          "snippet": "Users will be able to check out from YouTube mobile and TV in the U.S. in a few steps.",
+          "sourceType": "rss",
+          "relevance": {
+            "scoreTotal": 0,
+            "recencyScore": 0,
+            "sourceWeight": 0,
+            "keywordBoost": 0,
+            "insightSignalBoost": 0,
+            "penalty": 0,
+            "matchedKeywords": []
+          },
+          "selection": {
+            "funnelVersion": "v2",
+            "tier": "lead",
+            "rank": 4,
+            "clusterId": "c0525",
+            "coverage": 1,
+            "triage": {
+              "type": "hard_news",
+              "significance": 3,
+              "adRisk": "low",
+              "reason": "Google enables direct checkout from YouTube ads, a concrete commerce-platform development."
+            },
+            "judge": {
+              "scores": {
+                "significance": 4,
+                "substance": 4,
+                "insight": 3,
+                "writing": 4,
+                "independence": 4
+              },
+              "quality": 3.8,
+              "why": "YouTube checkout and wider merchant integrations expand Google's commerce reach, although agent-led payments remain a tiny share of transactions."
+            },
+            "editorWhy": "Direct purchasing through YouTube ads expands Google's influence over product discovery and checkout.",
+            "paywall": "not_paywalled"
+          },
+          "aiSummary": "Google will let U.S. users buy directly from YouTube ads on mobile and TV in a few steps.",
+          "translations": {
+            "da": {
+              "title": "Google opdaterer sin shoppingprotokol, så brugere kan købe direkte fra YouTube-annoncer",
+              "summary": "Google gør det muligt for brugere i USA at købe direkte fra YouTube-annoncer på mobil og tv med få trin."
+            },
+            "es": {
+              "title": "Google actualiza su protocolo de compras para que los usuarios puedan comprar directamente desde los anuncios de YouTube",
+              "summary": "Google permitirá a los usuarios de EE. UU. comprar directamente desde los anuncios de YouTube en móviles y televisores con unos pocos pasos."
+            }
+          }
+        },
+        {
+          "id": "ieqvww",
+          "title": "Depop CEO Peter Semple steps down as eBay expands UK leadership role",
+          "url": "https://fashionunited.com/news/people/depop-ceo-peter-semple-steps-down-as-ebay-expands-uk-leadership-role/2026120976236",
+          "source": "FashionUnited",
+          "published_at": "2026-12-09T13:42:08.000Z",
+          "ingested_at": "2026-12-10T21:04:56.563Z",
+          "snippet": "Credits: Depop\n\nPeter Semple, the chief executive officer of Depop, is leaving the resale platform after eight years, with eBay UK boss Eve Williams taking on additional responsibility for its UK business as the owner moves to integrate the businesses more closely.\nSemple announced his departure in a LinkedIn post, saying his time at Depop had included “two acquisitions, an extraordinary amount of growth and change” and helped bring secondhand fashion to audiences beyond the Gen Z consumers who ...",
+          "sourceType": "rss",
+          "categoryHint": "Fashion & Luxury",
+          "relevance": {
+            "scoreTotal": 0,
+            "recencyScore": 0,
+            "sourceWeight": 0,
+            "keywordBoost": 0,
+            "insightSignalBoost": 0,
+            "penalty": 0,
+            "matchedKeywords": []
+          },
+          "selection": {
+            "funnelVersion": "v2",
+            "tier": "lead",
+            "rank": 5,
+            "clusterId": "c0172",
+            "coverage": 4,
+            "triage": {
+              "type": "hard_news",
+              "significance": 3,
+              "adRisk": "low",
+              "reason": "CEO departure and closer eBay integration are meaningful developments for a major resale platform."
+            },
+            "judge": {
+              "scores": {
+                "significance": 4,
+                "substance": 3,
+                "insight": 3,
+                "writing": 4,
+                "independence": 3
+              },
+              "quality": 3.45,
+              "why": "Depop’s CEO departure and shared eBay leadership signal closer integration, with implications for fashion resale competition and platform strategy."
+            },
+            "editorWhy": "Leadership changes signal closer eBay integration, with implications for fashion resale competition.",
+            "paywall": "not_paywalled"
+          },
+          "aiSummary": "Depop CEO Peter Semple is leaving after eight years, with eBay UK boss Eve Williams taking on responsibility for Depop’s UK business.",
+          "translations": {
+            "da": {
+              "title": "Depop-topchef Peter Semple træder tilbage, mens eBay udvider sin lederrolle i Storbritannien",
+              "summary": "Depop-topchef Peter Semple forlader virksomheden efter otte år, og eBays britiske chef Eve Williams overtager ansvaret for Depops forretning i Storbritannien."
+            },
+            "es": {
+              "title": "El CEO de Depop, Peter Semple, deja el cargo mientras eBay amplía su liderazgo en Reino Unido",
+              "summary": "El CEO de Depop, Peter Semple, se marcha tras ocho años, y Eve Williams, directora de eBay en Reino Unido, asumirá la responsabilidad del negocio de Depop en el país."
+            }
+          }
+        },
+        {
+          "id": "mq0oyj",
+          "title": "Mamdani-backed Amazon delivery bill faces vote next week, targeting tech giant’s NYC network",
+          "url": "https://www.cnbc.com/2026/12/10/amazon-nyc-delivery-protection-act-vote.html",
+          "source": "CNBC Technology",
+          "published_at": "2026-12-10T13:26:08.000Z",
+          "ingested_at": "2026-12-10T21:04:56.563Z",
+          "snippet": "Amazon said NYC customers may be hit with a $5 surcharge, or it may move its operations out of the city if the Zohran Mamdani-backed bill passes.",
+          "sourceType": "rss",
+          "relevance": {
+            "scoreTotal": 0,
+            "recencyScore": 0,
+            "sourceWeight": 0,
+            "keywordBoost": 0,
+            "insightSignalBoost": 0,
+            "penalty": 0,
+            "matchedKeywords": []
+          },
+          "selection": {
+            "funnelVersion": "v2",
+            "tier": "more",
+            "rank": 6,
+            "clusterId": "c1147",
+            "coverage": 1,
+            "triage": {
+              "type": "hard_news",
+              "significance": 3,
+              "adRisk": "low",
+              "reason": "Proposed New York delivery rules could materially affect Amazon's urban operations."
+            },
+            "judge": {
+              "scores": {
+                "significance": 4,
+                "substance": 5,
+                "insight": 4,
+                "writing": 4,
+                "independence": 5
+              },
+              "quality": 4.35,
+              "why": "NYC’s proposed delivery rules challenge Amazon’s subcontractor model, potentially raising fulfillment costs and inspiring similar regulation elsewhere."
+            },
+            "editorWhy": "Proposed delivery rules challenge Amazon's subcontractor model and could influence fulfillment regulation elsewhere.",
+            "paywall": "not_paywalled"
+          },
+          "aiSummary": "Amazon said NYC customers could face a $5 surcharge if a Mamdani-backed delivery bill passes a vote next week.",
+          "translations": {
+            "da": {
+              "title": "Lovforslag om Amazons leveringstjeneste, støttet af Mamdani, skal til afstemning i næste uge og retter sig mod techgigantens netværk i NYC",
+              "summary": "Amazon sagde, at kunder i NYC kan blive pålagt et tillæg på 5 dollar, hvis et leveringslovforslag støttet af Mamdani vedtages ved en afstemning i næste uge."
+            },
+            "es": {
+              "title": "El proyecto de ley sobre entregas de Amazon, respaldado por Mamdani, se someterá a votación la próxima semana y apunta a la red de la tecnológica en NYC",
+              "summary": "Amazon dijo que los clientes de NYC podrían tener que pagar un recargo de 5 dólares si se aprueba en una votación la próxima semana un proyecto de ley sobre entregas respaldado por Mamdani."
+            }
+          }
+        },
+        {
+          "id": "rnytms",
+          "title": "Amazon Expands Same-Day Grocery Delivery to More Than 3,000 US Cities",
+          "url": "https://www.mytotalretail.com/article/amazon-expands-same-day-grocery-delivery-to-more-than-3000-us-cities/",
+          "source": "Total Retail",
+          "published_at": "2026-12-08T18:22:53.000Z",
+          "ingested_at": "2026-12-09T19:11:04.348Z",
+          "snippet": "Amazon.com has expanded same-day delivery for fresh groceries to more than 3,000 cities and towns nationwide. The expansion comes as Amazon continues to grow its grocery business and introduce new tools designed to simplify online grocery shopping. The company also introduced several new and enhanced features for same-day grocery shoppers, including expanded delivery window options, […]",
+          "sourceType": "rss",
+          "relevance": {
+            "scoreTotal": 0,
+            "recencyScore": 0,
+            "sourceWeight": 0,
+            "keywordBoost": 0,
+            "insightSignalBoost": 0,
+            "penalty": 0,
+            "matchedKeywords": []
+          },
+          "selection": {
+            "funnelVersion": "v2",
+            "tier": "more",
+            "rank": 7,
+            "clusterId": "c1656",
+            "coverage": 2,
+            "triage": {
+              "type": "hard_news",
+              "significance": 3,
+              "adRisk": "low",
+              "reason": "Amazon expands grocery delivery across thousands of US locations, a substantial fulfillment move."
+            },
+            "judge": {
+              "scores": {
+                "significance": 4,
+                "substance": 3,
+                "insight": 3,
+                "writing": 4,
+                "independence": 3
+              },
+              "quality": 3.45,
+              "why": "Amazon’s grocery delivery expansion raises competitive pressure on US retailers and expectations for low-cost, same-day fulfillment."
+            },
+            "editorWhy": "Same-day grocery expansion raises competitive pressure on retailers and shoppers' delivery expectations.",
+            "paywall": "not_paywalled"
+          },
+          "aiSummary": "Amazon expanded same-day fresh grocery delivery to more than 3,000 US cities and towns, adding more delivery window options.",
+          "translations": {
+            "da": {
+              "title": "Amazon udvider levering af dagligvarer samme dag til mere end 3.000 amerikanske byer",
+              "summary": "Amazon har udvidet levering af friske dagligvarer samme dag til mere end 3.000 amerikanske byer og lokalsamfund og tilbyder flere leveringstidspunkter."
+            },
+            "es": {
+              "title": "Amazon amplía la entrega de comestibles en el mismo día a más de 3.000 ciudades de EE. UU.",
+              "summary": "Amazon amplió la entrega de comestibles frescos en el mismo día a más de 3.000 ciudades y localidades de EE. UU., con más opciones de franjas horarias de entrega."
+            }
+          }
+        }
+      ]
+    },
+    "Luxury_and_Consumer": {
+      "total": 630,
+      "top": [
+        {
+          "id": "hcun25",
+          "title": "Lululemon CEO outlines ‘reset year’",
+          "url": "https://www.retaildive.com/news/lululemon-ceo-outlines-strategy-reset-year/876823/",
+          "source": "Retail Dive",
+          "published_at": "2026-12-09T17:25:00.000Z",
+          "ingested_at": "2026-12-09T19:11:04.348Z",
+          "snippet": "In her first earnings call at the helm, Heidi O’Neill called for a SKU reduction and said the brand’s product issues are “structural and systemic.”",
+          "sourceType": "rss",
+          "relevance": {
+            "scoreTotal": 0,
+            "recencyScore": 0,
+            "sourceWeight": 0,
+            "keywordBoost": 0,
+            "insightSignalBoost": 0,
+            "penalty": 0,
+            "matchedKeywords": []
+          },
+          "selection": {
+            "funnelVersion": "v2",
+            "tier": "lead",
+            "rank": 1,
+            "clusterId": "c1809",
+            "coverage": 1,
+            "triage": {
+              "type": "hard_news",
+              "significance": 4,
+              "adRisk": "low",
+              "reason": "Lululemon CEO outlines a reset, SKU cuts and structural product issues."
+            },
+            "judge": {
+              "scores": {
+                "significance": 4,
+                "substance": 4,
+                "insight": 4,
+                "writing": 4,
+                "independence": 5
+              },
+              "quality": 4.15,
+              "why": "Falling sales, reduced guidance and a footwear exit signal a multiyear reset for a major global activewear brand."
+            },
+            "editorWhy": "Lululemon’s footwear exit and guidance cuts reveal a major activewear reset with competitive implications.",
+            "paywall": "not_paywalled"
+          },
+          "aiSummary": "Lululemon CEO Heidi O’Neill called for fewer product variants and said the brand’s product problems were “structural and systemic.”",
+          "translations": {
+            "da": {
+              "title": "Lululemon-chefen skitserer et »år med nulstilling«",
+              "summary": "Lululemon-chefen Heidi O’Neill efterlyste færre produktvarianter og sagde, at brandets produktproblemer var »strukturelle og systemiske«."
+            },
+            "es": {
+              "title": "La CEO de Lululemon presenta un «año de reajuste»",
+              "summary": "La CEO de Lululemon, Heidi O’Neill, pidió menos variantes de productos y dijo que los problemas de productos de la marca eran «estructurales y sistémicos»."
+            }
+          }
+        },
+        {
+          "id": "sptu23",
+          "title": "Frasers Group profits jump as it reinstates guidance",
+          "url": "https://www.drapersonline.com/news/frasers-group-profits-jump-as-it-reinstates-guidance",
+          "source": "Drapers",
+          "published_at": "2026-12-10T07:41:14.000Z",
+          "ingested_at": "2026-12-10T21:04:56.563Z",
+          "snippet": "Drapers\nFrasers Group profits jump as it reinstates guidance\nOperating profit jumped 25.9% to £268.1m at Frasers Group in the 26 weeks to 25 October, as the retailer reinstated its full-year profit guidance.\nThe post Frasers Group profits jump as it reinstates guidance appeared first on Drapers.",
+          "sourceType": "rss",
+          "categoryHint": "Fashion & Luxury",
+          "relevance": {
+            "scoreTotal": 0,
+            "recencyScore": 0,
+            "sourceWeight": 0,
+            "keywordBoost": 0,
+            "insightSignalBoost": 0,
+            "penalty": 0,
+            "matchedKeywords": []
+          },
+          "selection": {
+            "funnelVersion": "v2",
+            "tier": "lead",
+            "rank": 2,
+            "clusterId": "c0113",
+            "coverage": 2,
+            "triage": {
+              "type": "hard_news",
+              "significance": 4,
+              "adRisk": "low",
+              "reason": "Frasers reports strong interim profit growth and restores full-year guidance."
+            },
+            "judge": {
+              "scores": {
+                "significance": 4,
+                "substance": 4,
+                "insight": 3,
+                "writing": 4,
+                "independence": 4
+              },
+              "quality": 3.8,
+              "why": "Results reveal acquisition-led international growth, weaker underlying retail profit and rising debt as Frasers reinstates guidance."
+            },
+            "editorWhy": "Frasers’ results expose acquisition-led growth, weaker underlying profitability and rising debt behind its international expansion.",
+            "paywall": "not_paywalled"
+          },
+          "aiSummary": "Frasers Group’s operating profit rose 25.9% to £268.1m in the 26 weeks to 25 October as it reinstated full-year profit guidance.",
+          "translations": {
+            "da": {
+              "title": "Frasers Groups overskud stiger, da selskabet genindfører sin prognose",
+              "summary": "Frasers Groups driftsoverskud steg 25,9 % til 268,1 mio. pund i de 26 uger frem til 25. oktober, da selskabet genindførte sin overskudsprognose for hele året."
+            },
+            "es": {
+              "title": "El beneficio de Frasers Group se dispara al restablecer sus previsiones",
+              "summary": "El beneficio operativo de Frasers Group aumentó un 25,9 % hasta los 268,1 millones de libras en las 26 semanas hasta el 25 de octubre, al restablecer sus previsiones de beneficios para todo el año."
+            }
+          }
+        },
+        {
+          "id": "9zu91p",
+          "title": "Birkenstock shares plunge 23% as boss admits bestseller ‘became too popular’",
+          "url": "https://www.retailgazette.co.uk/blog/2026/12/birkenstock-shares-plunge-23-as-boss-admits-bestseller-became-too-popular/",
+          "source": "Retail Gazette",
+          "published_at": "2026-12-11T08:14:05.000Z",
+          "ingested_at": "2026-12-11T22:11:31.151Z",
+          "snippet": "Birkenstock shares plunged 23 per cent on Thursday after its chief executive admitted the footwear brand had allowed its bestselling Boston clogs to become too widely available, threatening its ability to command premium prices. The German footwear giant suffered its worst day on the stock market since listing in New York in 2023, as it...",
+          "sourceType": "rss",
+          "categoryHint": "Fashion & Luxury",
+          "relevance": {
+            "scoreTotal": 0,
+            "recencyScore": 0,
+            "sourceWeight": 0,
+            "keywordBoost": 0,
+            "insightSignalBoost": 0,
+            "penalty": 0,
+            "matchedKeywords": []
+          },
+          "selection": {
+            "funnelVersion": "v2",
+            "tier": "lead",
+            "rank": 3,
+            "clusterId": "c1818",
+            "coverage": 1,
+            "triage": {
+              "type": "analysis",
+              "significance": 4,
+              "adRisk": "low",
+              "reason": "Birkenstock shares plunged after the CEO linked overdistribution to weakened premium positioning."
+            },
+            "judge": {
+              "scores": {
+                "significance": 4,
+                "substance": 4,
+                "insight": 4,
+                "writing": 4,
+                "independence": 4
+              },
+              "quality": 4,
+              "why": "Sharp growth slowdown and share slump highlight overdistribution risks, pricing pressure and the trade-off between scarcity and retail expansion."
+            },
+            "editorWhy": "Birkenstock’s slowdown highlights overdistribution risks and the commercial limits of bestseller-driven growth.",
+            "paywall": "not_paywalled"
+          },
+          "aiSummary": "Birkenstock shares plunged 23% after its chief executive admitted Boston clogs had become too widely available, threatening premium prices.",
+          "translations": {
+            "da": {
+              "title": "Birkenstock-aktier falder 23 %, efter chefen indrømmer, at bestseller blev «for populær»",
+              "summary": "Birkenstock-aktierne faldt 23 %, efter at topchefen indrømmede, at Boston-clogs var blevet for bredt tilgængelige, hvilket truede premiumpriserne."
+            },
+            "es": {
+              "title": "Las acciones de Birkenstock se desploman un 23 % y el jefe admite que su superventas «se volvió demasiado popular»",
+              "summary": "Las acciones de Birkenstock cayeron un 23 % después de que su director ejecutivo admitiera que los zuecos Boston se habían vuelto demasiado accesibles, lo que amenazaba los precios prémium."
+            }
+          }
+        },
+        {
+          "id": "pty5w0",
+          "title": "Kering buys minority stake in Willy Chavarria",
+          "url": "https://fashionunited.com/news/business/kering-buys-minority-stake-in-willy-chavarria/2026120776168",
+          "source": "FashionUnited",
+          "published_at": "2026-12-07T08:23:23.000Z",
+          "ingested_at": "2026-12-07T17:20:15.232Z",
+          "snippet": "Willy Chavarria at Willy Chavarria FW26 - Menswear Credits: ©Launchmetrics/spotlight\n\nKering has acquired a minority stake in Willy Chavarria, the namesake label of Mexican-American designer Willy Chavarria, the group confirmed to Vogue Business on Monday. The investment was made earlier this year. Financial terms were not disclosed.",
+          "sourceType": "rss",
+          "categoryHint": "Fashion & Luxury",
+          "relevance": {
+            "scoreTotal": 0,
+            "recencyScore": 0,
+            "sourceWeight": 0,
+            "keywordBoost": 0,
+            "insightSignalBoost": 0,
+            "penalty": 0,
+            "matchedKeywords": []
+          },
+          "selection": {
+            "funnelVersion": "v2",
+            "tier": "lead",
+            "rank": 4,
+            "clusterId": "c0122",
+            "coverage": 3,
+            "triage": {
+              "type": "hard_news",
+              "significance": 4,
+              "adRisk": "low",
+              "reason": "Kering’s investment in a rising designer label is a notable strategic move."
+            },
+            "judge": {
+              "scores": {
+                "significance": 4,
+                "substance": 3,
+                "insight": 3,
+                "writing": 3,
+                "independence": 4
+              },
+              "quality": 3.5,
+              "why": "Kering’s minority investment signals selective support for emerging labels despite its stated focus on developing existing houses."
+            },
+            "editorWhy": "Kering’s emerging-label investment signals selective dealmaking despite its focus on existing luxury houses.",
+            "paywall": "not_paywalled"
+          },
+          "aiSummary": "Kering acquired a minority stake in Willy Chavarria’s namesake label earlier this year; financial terms were not disclosed.",
+          "translations": {
+            "da": {
+              "title": "Kering køber minoritetsandel i Willy Chavarria",
+              "summary": "Kering erhvervede tidligere i år en minoritetsandel i Willy Chavarrias eponyme mærke; de økonomiske vilkår blev ikke offentliggjort."
+            },
+            "es": {
+              "title": "Kering adquiere una participación minoritaria en Willy Chavarria",
+              "summary": "Kering adquirió a principios de este año una participación minoritaria en la marca homónima de Willy Chavarria; no se revelaron los términos financieros."
+            }
+          }
+        },
+        {
+          "id": "16s9xp",
+          "title": "EU forces retailers to reveal scale of unsold stock waste as first figures expose 1,480 tonnes discarded",
+          "url": "https://www.retailgazette.co.uk/blog/2026/12/eu-unsold-stock-1480-tonnes/",
+          "source": "Retail Gazette",
+          "published_at": "2026-12-10T08:32:50.000Z",
+          "ingested_at": "2026-12-10T21:04:56.563Z",
+          "snippet": "The first disclosures under the EU’s new rules on unsold stock have revealed the scale of discarded fashion inventory. The findings put renewed pressure on retailers to improve forecasting, stock management and reverse logistics as the EU tightens its approach to waste. Retailers selling across the European Union are facing greater scrutiny over what happens...",
+          "sourceType": "rss",
+          "categoryHint": "Fashion & Luxury",
+          "relevance": {
+            "scoreTotal": 0,
+            "recencyScore": 0,
+            "sourceWeight": 0,
+            "keywordBoost": 0,
+            "insightSignalBoost": 0,
+            "penalty": 0,
+            "matchedKeywords": []
+          },
+          "selection": {
+            "funnelVersion": "v2",
+            "tier": "lead",
+            "rank": 5,
+            "clusterId": "c1823",
+            "coverage": 1,
+            "triage": {
+              "type": "hard_news",
+              "significance": 4,
+              "adRisk": "low",
+              "reason": "EU disclosures reveal unsold-stock waste, directly affecting fashion retailers."
+            },
+            "judge": {
+              "scores": {
+                "significance": 4,
+                "substance": 4,
+                "insight": 4,
+                "writing": 4,
+                "independence": 4
+              },
+              "quality": 4,
+              "why": "First EU stock-waste disclosures expose reporting gaps and operational risks for international fashion brands managing surplus inventory."
+            },
+            "editorWhy": "EU waste disclosures create reporting and inventory-management implications for fashion retailers and brands.",
+            "paywall": "not_paywalled"
+          },
+          "aiSummary": "Retailers disclosed 1,480 tonnes of discarded fashion stock in the first reports required under new EU rules.",
+          "translations": {
+            "da": {
+              "title": "EU tvinger detailhandlen til at afsløre omfanget af spild fra usolgte varer, da de første tal viser, at 1.480 ton er kasseret",
+              "summary": "Detailhandlere oplyste, at 1.480 ton kasseret modevarer indgik i de første rapporter, som de nye EU-regler kræver."
+            },
+            "es": {
+              "title": "La UE obliga a los minoristas a revelar la magnitud del desperdicio de existencias no vendidas: las primeras cifras muestran que se desecharon 1.480 toneladas",
+              "summary": "Los minoristas declararon 1.480 toneladas de existencias de moda desechadas en los primeros informes exigidos por las nuevas normas de la UE."
+            }
+          }
+        },
+        {
+          "id": "icf3hp",
+          "title": "Kering Struggles to Gain Traction With Gucci",
+          "url": "https://www.businessoffashion.com/articles/luxury/kering-gucci-luca-de-meo/",
+          "source": "Business of Fashion (via Bing News)",
+          "published_at": "2026-12-11T07:56:00.000Z",
+          "ingested_at": "2026-12-11T22:11:31.151Z",
+          "snippet": "More than a year into the tenure of corporate turnaround specialist CEO Luca de Meo, a Gucci revival is still not in sight while global luxury demand remains weak.",
+          "sourceType": "rss",
+          "categoryHint": "Fashion & Luxury",
+          "relevance": {
+            "scoreTotal": 0,
+            "recencyScore": 0,
+            "sourceWeight": 0,
+            "keywordBoost": 0,
+            "insightSignalBoost": 0,
+            "penalty": 0,
+            "matchedKeywords": []
+          },
+          "selection": {
+            "funnelVersion": "v2",
+            "tier": "more",
+            "rank": 6,
+            "clusterId": "c1076",
+            "coverage": 1,
+            "triage": {
+              "type": "analysis",
+              "significance": 4,
+              "adRisk": "low",
+              "reason": "Reports on Kering's ongoing difficulty reviving Gucci amid weak luxury demand."
+            },
+            "judge": {
+              "scores": {
+                "significance": 4,
+                "substance": 2,
+                "insight": 2,
+                "writing": 4,
+                "independence": 4
+              },
+              "quality": 3.2,
+              "why": "Gucci’s stalled turnaround remains important for Kering and the wider luxury sector, but the snippet provides little supporting evidence."
+            },
+            "editorWhy": "Gucci’s stalled turnaround remains important for Kering and the wider luxury sector, but the snippet provides little supporting evidence.",
+            "paywall": "unknown"
+          },
+          "aiSummary": "Kering has yet to revive Gucci more than a year into CEO Luca de Meo’s tenure as global luxury demand remains weak.",
+          "translations": {
+            "da": {
+              "title": "Kering har svært ved at få fremgang med Gucci",
+              "summary": "Kering har endnu ikke fået Gucci på fode igen, mere end et år efter at Luca de Meo tiltrådte som administrerende direktør, mens den globale efterspørgsel efter luksusvarer fortsat er svag."
+            },
+            "es": {
+              "title": "Kering tiene dificultades para impulsar Gucci",
+              "summary": "Kering aún no ha logrado revitalizar Gucci, más de un año después de que Luca de Meo asumiera el cargo de CEO, mientras la demanda mundial de artículos de lujo sigue siendo débil."
+            }
+          }
+        },
+        {
+          "id": "16apfp",
+          "title": "CHANEL-owning family appoints Arthur Heilbronn (40) to President",
+          "url": "https://cpp-luxury.com/chanel-owning-family-appoints-arthur-heilbronn-40-to-president/",
+          "source": "CPP-Luxury",
+          "published_at": "2026-12-11T16:07:26.000Z",
+          "ingested_at": "2026-12-11T22:11:31.151Z",
+          "snippet": "Arthur Heilbronn, the 40 year-old son of Mousse founder and longtime chairman Charles Heilbronn, took on the role of president earlier this year alongside his existing responsibilities as managing director and co-head of private direct investments, according to his LinkedIn […]",
+          "sourceType": "rss",
+          "categoryHint": "Fashion & Luxury",
+          "relevance": {
+            "scoreTotal": 0,
+            "recencyScore": 0,
+            "sourceWeight": 0,
+            "keywordBoost": 0,
+            "insightSignalBoost": 0,
+            "penalty": 0,
+            "matchedKeywords": []
+          },
+          "selection": {
+            "funnelVersion": "v2",
+            "tier": "more",
+            "rank": 7,
+            "clusterId": "c0003",
+            "coverage": 1,
+            "triage": {
+              "type": "hard_news",
+              "significance": 3,
+              "adRisk": "low",
+              "reason": "Leadership change at the family office that owns Chanel."
+            },
+            "judge": {
+              "scores": {
+                "significance": 3,
+                "substance": 3,
+                "insight": 2,
+                "writing": 3,
+                "independence": 4
+              },
+              "quality": 2.95,
+              "why": "Leadership succession at Chanel’s owners’ investment office matters for family governance, but does not change Chanel’s operational leadership."
+            },
+            "editorWhy": "Leadership succession at Chanel’s owners’ investment office matters for family governance, but does not change Chanel’s operational leadership.",
+            "paywall": "not_paywalled"
+          },
+          "aiSummary": "Chanel’s owning family appointed Arthur Heilbronn, 40, president of Mousse, where he remains managing director.",
+          "translations": {
+            "da": {
+              "title": "Familien bag CHANEL udnævner Arthur Heilbronn (40) til præsident",
+              "summary": "Familien bag Chanel har udnævnt den 40-årige Arthur Heilbronn til præsident for Mousse, hvor han fortsat er administrerende direktør."
+            },
+            "es": {
+              "title": "La familia propietaria de CHANEL nombra presidente a Arthur Heilbronn (40)",
+              "summary": "La familia propietaria de Chanel nombró presidente de Mousse a Arthur Heilbronn, de 40 años, quien continúa como director general."
+            }
+          }
+        }
+      ]
+    },
+    "Jewellery_Industry": {
+      "total": 293,
+      "top": [
+        {
+          "id": "wabym7",
+          "title": "Richemont Reportedly Drops Out of De Beers Acquisition Talks",
+          "url": "https://www.jckonline.com/editorial-article/richemont-drops-out-de-beers/",
+          "source": "JCK - Editorial",
+          "published_at": "2026-12-09T20:00:21.000Z",
+          "ingested_at": "2026-12-10T21:04:56.563Z",
+          "snippet": "Richemont, the luxury conglomerate that owns Cartier and Van Cleef & Arpels, has reportedly withdrawn from negotiations to acquire a stake in De Beers, potentially complicating efforts to sell the diamond company to a consortium of industry investors and African governments. Two sources familiar with the negotiations told Rapaport News Dec. 8 that Richemont reconsidered…",
+          "sourceType": "rss",
+          "categoryHint": "Jewellery Industry",
+          "relevance": {
+            "scoreTotal": 0,
+            "recencyScore": 0,
+            "sourceWeight": 0,
+            "keywordBoost": 0,
+            "insightSignalBoost": 0,
+            "penalty": 0,
+            "matchedKeywords": []
+          },
+          "selection": {
+            "funnelVersion": "v2",
+            "tier": "lead",
+            "rank": 1,
+            "clusterId": "c1608",
+            "coverage": 1,
+            "triage": {
+              "type": "hard_news",
+              "significance": 4,
+              "adRisk": "low",
+              "reason": "Richemont’s reported exit complicates the potential sale of major diamond producer De Beers."
+            },
+            "judge": {
+              "scores": {
+                "significance": 4,
+                "substance": 3,
+                "insight": 4,
+                "writing": 4,
+                "independence": 5
+              },
+              "quality": 3.95,
+              "why": "Richemont’s reported withdrawal complicates De Beers’ sale, with implications for diamond-sector ownership, financing and marketing."
+            },
+            "editorWhy": "Richemont’s reported withdrawal complicates De Beers’ sale and the diamond industry’s ownership outlook.",
+            "paywall": "not_paywalled"
+          },
+          "aiSummary": "Richemont has reportedly withdrawn from talks to buy a stake in De Beers.",
+          "translations": {
+            "da": {
+              "title": "Richemont trækker sig angiveligt fra forhandlinger om at købe De Beers",
+              "summary": "Richemont har angiveligt trukket sig fra forhandlingerne om at købe en andel i De Beers."
+            },
+            "es": {
+              "title": "Según informes, Richemont abandona las negociaciones para adquirir De Beers",
+              "summary": "Según informes, Richemont se ha retirado de las negociaciones para adquirir una participación en De Beers."
+            }
+          }
+        },
+        {
+          "id": "pc7xkr",
+          "title": "Jewelry Grows 20% in H1 at Watches of Switzerland, Fueled by U.S. Women Buying for Themselves",
+          "url": "https://wwd.com/accessories-news/jewelry/jewelry-grows-20-percent-first-half-watches-of-switzerland-1239489198/",
+          "source": "WWD - Women's Wear Daily",
+          "published_at": "2026-12-10T19:40:28.000Z",
+          "ingested_at": "2026-12-10T21:04:56.563Z",
+          "snippet": "Jewelry sales rose 20 percent to 123 million pounds, outpacing watch growth in the six months to Nov. 1.",
+          "sourceType": "rss",
+          "categoryHint": "Fashion & Luxury",
+          "relevance": {
+            "scoreTotal": 0,
+            "recencyScore": 0,
+            "sourceWeight": 0,
+            "keywordBoost": 0,
+            "insightSignalBoost": 0,
+            "penalty": 0,
+            "matchedKeywords": []
+          },
+          "selection": {
+            "funnelVersion": "v2",
+            "tier": "lead",
+            "rank": 2,
+            "clusterId": "c0637",
+            "coverage": 1,
+            "triage": {
+              "type": "analysis",
+              "significance": 4,
+              "adRisk": "low",
+              "reason": "Watches of Switzerland reports strong jewellery growth in its half-year results."
+            },
+            "judge": {
+              "scores": {
+                "significance": 4,
+                "substance": 4,
+                "insight": 3,
+                "writing": 4,
+                "independence": 3
+              },
+              "quality": 3.65,
+              "why": "Strong US sales and faster jewellery growth provide a useful luxury-demand signal, alongside increased profits and reaffirmed guidance."
+            },
+            "editorWhy": "Strong jewellery growth and female self-purchasing reveal important shifts in luxury retail demand.",
+            "paywall": "not_paywalled"
+          },
+          "aiSummary": "Watches of Switzerland’s jewellery sales rose 20% to £123 million in the six months to November 1, outpacing watch sales growth.",
+          "translations": {
+            "da": {
+              "title": "Smykker vokser 20 % i første halvår hos Watches of Switzerland, drevet af amerikanske kvinder, der køber til sig selv",
+              "summary": "Watches of Switzerlands smykkesalg steg 20 % til 123 millioner pund i de seks måneder frem til 1. november og voksede dermed hurtigere end ursalget."
+            },
+            "es": {
+              "title": "La joyería crece un 20 % en el primer semestre en Watches of Switzerland, impulsada por mujeres estadounidenses que compran para sí mismas",
+              "summary": "Las ventas de joyería de Watches of Switzerland aumentaron un 20 %, hasta los 123 millones de libras, en los seis meses hasta el 1 de noviembre, superando el crecimiento de las ventas de relojes."
+            }
+          }
+        },
+        {
+          "id": "mrus0a",
+          "title": "Jewellery sales decline for Signet in latest report",
+          "url": "https://www.jewellermagazine.com/Article/15680/Jewellery-sales-decline-for-Signet-in-latest-report",
+          "source": "Jeweller - Business News",
+          "published_at": "2026-12-07T13:00:00.000Z",
+          "ingested_at": "2026-12-08T16:57:32.745Z",
+          "snippet": "The world’s largest diamond jewellery retailer, Signet Jewelers, has reported a decline in sales across the third quarter, headlined by reduced spending in the bridal category.",
+          "sourceType": "rss",
+          "categoryHint": "Jewellery Industry",
+          "relevance": {
+            "scoreTotal": 0,
+            "recencyScore": 0,
+            "sourceWeight": 0,
+            "keywordBoost": 0,
+            "insightSignalBoost": 0,
+            "penalty": 0,
+            "matchedKeywords": []
+          },
+          "selection": {
+            "funnelVersion": "v2",
+            "tier": "lead",
+            "rank": 3,
+            "clusterId": "c1616",
+            "coverage": 1,
+            "triage": {
+              "type": "analysis",
+              "significance": 4,
+              "adRisk": "low",
+              "reason": "Signet’s quarterly sales decline and bridal weakness matter to a direct peer."
+            },
+            "judge": {
+              "scores": {
+                "significance": 4,
+                "substance": 4,
+                "insight": 3,
+                "writing": 4,
+                "independence": 3
+              },
+              "quality": 3.65,
+              "why": "Signet’s declining bridal sales and revised outlook signal pressure on jewellery demand heading into the critical holiday season."
+            },
+            "editorWhy": "Signet’s bridal weakness and revised outlook flag demand pressures ahead of holiday trading.",
+            "paywall": "not_paywalled"
+          },
+          "aiSummary": "Signet Jewelers reported lower third-quarter sales, led by reduced spending on bridal jewellery.",
+          "translations": {
+            "da": {
+              "title": "Smykkesalget falder hos Signet i den seneste rapport",
+              "summary": "Signet Jewelers rapporterede om lavere salg i tredje kvartal, især på grund af lavere forbrug på brudesmykker."
+            },
+            "es": {
+              "title": "Las ventas de joyería de Signet caen en el último informe",
+              "summary": "Signet Jewelers informó de menores ventas en el tercer trimestre, principalmente debido a una reducción del gasto en joyería nupcial."
+            }
+          }
+        },
+        {
+          "id": "tu0tpi",
+          "title": "Swarovski Ups Luxury Ambitions With Lab-Grown Diamonds, Immersive Champs-Élysées Store",
+          "url": "https://wwd.com/business-news/retail/swarovski-champs-elysees-flagship-lab-grown-diamonds-1239483151/",
+          "source": "WWD - Business News",
+          "published_at": "2026-12-07T13:16:00.000Z",
+          "ingested_at": "2026-12-07T17:20:15.232Z",
+          "snippet": "The Paris flagship opening is the latest move in the crystal-maker's push into luxury, as it expands its jewelry offer and courts younger consumers.",
+          "sourceType": "rss",
+          "categoryHint": "Fashion & Luxury",
+          "relevance": {
+            "scoreTotal": 0,
+            "recencyScore": 0,
+            "sourceWeight": 0,
+            "keywordBoost": 0,
+            "insightSignalBoost": 0,
+            "penalty": 0,
+            "matchedKeywords": []
+          },
+          "selection": {
+            "funnelVersion": "v2",
+            "tier": "lead",
+            "rank": 4,
+            "clusterId": "c0665",
+            "coverage": 1,
+            "triage": {
+              "type": "analysis",
+              "significance": 4,
+              "adRisk": "low",
+              "reason": "Swarovski’s luxury push combines lab-grown diamonds with a prominent Paris flagship."
+            },
+            "judge": {
+              "scores": {
+                "significance": 4,
+                "substance": 4,
+                "insight": 3,
+                "writing": 4,
+                "independence": 3
+              },
+              "quality": 3.65,
+              "why": "Swarovski reports strong lab-grown diamond growth and outlines its global retail expansion and luxury repositioning."
+            },
+            "editorWhy": "Lab-grown diamond growth and retail expansion illuminate Swarovski’s push into higher-end luxury.",
+            "paywall": "not_paywalled"
+          },
+          "aiSummary": "Swarovski opened a Champs-Élysées flagship as it expands its jewellery offer with lab-grown diamonds and courts younger shoppers.",
+          "translations": {
+            "da": {
+              "title": "Swarovski skruer op for luksusambitionerne med laboratoriedyrkede diamanter og en oplevelsesrig butik på Champs-Élysées",
+              "summary": "Swarovski har åbnet en flagskibsbutik på Champs-Élysées, samtidig med at virksomheden udvider sit smykkesortiment med laboratoriedyrkede diamanter og går efter yngre kunder."
+            },
+            "es": {
+              "title": "Swarovski eleva sus ambiciones de lujo con diamantes cultivados en laboratorio y una tienda inmersiva en los Campos Elíseos",
+              "summary": "Swarovski ha abierto una tienda insignia en los Campos Elíseos mientras amplía su oferta de joyería con diamantes cultivados en laboratorio y busca atraer a compradores más jóvenes."
+            }
+          }
+        },
+        {
+          "id": "x20id8",
+          "title": "Lovisa faces second shareholder strike over executive remuneration",
+          "url": "https://www.jewellermagazine.com/Article/15688/Lovisa-faces-second-shareholder-strike-over-executive-remuneration",
+          "source": "Jeweller - Business News",
+          "published_at": "2026-12-07T13:00:00.000Z",
+          "ingested_at": "2026-12-08T16:57:32.745Z",
+          "snippet": "Lovisa is navigating shareholder scrutiny over executive remuneration after investors delivered a strike against its pay report, intensifying pressure on the Australian fashion jewellery retailer's board.",
+          "sourceType": "rss",
+          "categoryHint": "Jewellery Industry",
+          "relevance": {
+            "scoreTotal": 0,
+            "recencyScore": 0,
+            "sourceWeight": 0,
+            "keywordBoost": 0,
+            "insightSignalBoost": 0,
+            "penalty": 0,
+            "matchedKeywords": []
+          },
+          "selection": {
+            "funnelVersion": "v2",
+            "tier": "lead",
+            "rank": 5,
+            "clusterId": "c1624",
+            "coverage": 2,
+            "triage": {
+              "type": "hard_news",
+              "significance": 3,
+              "adRisk": "low",
+              "reason": "Lovisa faces renewed investor dissent over executive pay and board accountability."
+            },
+            "judge": {
+              "scores": {
+                "significance": 4,
+                "substance": 4,
+                "insight": 3,
+                "writing": 4,
+                "independence": 4
+              },
+              "quality": 3.8,
+              "why": "Shareholder opposition and a new CFO put governance and leadership in focus at a jewellery retailer operating across 50-plus countries."
+            },
+            "editorWhy": "Shareholder opposition raises governance questions at a jewellery retailer with a substantial international footprint.",
+            "paywall": "not_paywalled"
+          },
+          "aiSummary": "Lovisa faces a second shareholder strike over executive pay, increasing pressure on the Australian jewellery retailer’s board.",
+          "translations": {
+            "da": {
+              "title": "Lovisa står over for endnu et aktionæroprør over ledelsens aflønning",
+              "summary": "Lovisa står over for endnu et aktionæroprør over lederlønninger, hvilket øger presset på den australske smykkeforhandlers bestyrelse."
+            },
+            "es": {
+              "title": "Lovisa afronta una segunda protesta de accionistas por la remuneración de sus directivos",
+              "summary": "Lovisa afronta una segunda protesta de accionistas por los salarios de sus directivos, lo que aumenta la presión sobre la junta directiva del minorista australiano de joyería."
+            }
+          }
+        },
+        {
+          "id": "wwab5a",
+          "title": "Phillips Sets U.S. Watch Auction Record With $110 Million Sale",
+          "url": "https://www.jckonline.com/editorial-article/phillips-us-watch-auction-record/",
+          "source": "JCK - Editorial",
+          "published_at": "2026-12-07T18:00:46.000Z",
+          "ingested_at": "2026-12-08T16:57:32.745Z",
+          "snippet": "Phillips set a new record for the most valuable watch auction ever held in the United States, bringing in $110.1 million at its Dec. 5–6 sale in New York. It was the third time this year that Phillips broke the U.S. watch auction record and only the second watch auction worldwide to surpass $100 million,…",
+          "sourceType": "rss",
+          "categoryHint": "Jewellery Industry",
+          "relevance": {
+            "scoreTotal": 0,
+            "recencyScore": 0,
+            "sourceWeight": 0,
+            "keywordBoost": 0,
+            "insightSignalBoost": 0,
+            "penalty": 0,
+            "matchedKeywords": []
+          },
+          "selection": {
+            "funnelVersion": "v2",
+            "tier": "more",
+            "rank": 6,
+            "clusterId": "c1605",
+            "coverage": 1,
+            "triage": {
+              "type": "hard_news",
+              "significance": 4,
+              "adRisk": "low",
+              "reason": "Record-setting $110 million U.S. watch auction is an important market signal."
+            },
+            "judge": {
+              "scores": {
+                "significance": 3,
+                "substance": 3,
+                "insight": 2,
+                "writing": 4,
+                "independence": 3
+              },
+              "quality": 2.9,
+              "why": "Record auction totals and strong independent-watchmaker prices offer a notable signal for the high-end watch resale market."
+            },
+            "editorWhy": "Record auction proceeds offer a useful benchmark for high-end watch resale demand.",
+            "paywall": "not_paywalled"
+          },
+          "aiSummary": "Phillips set its third U.S. watch auction record this year with a $110.1 million sale in New York.",
+          "translations": {
+            "da": {
+              "title": "Phillips sætter amerikansk auktionsrekord for ure med et salg på 110 millioner dollar",
+              "summary": "Phillips satte sin tredje amerikanske auktionsrekord for ure i år med et salg på 110,1 millioner dollar i New York."
+            },
+            "es": {
+              "title": "Phillips bate el récord estadounidense de subastas de relojes con una venta de 110 millones de dólares",
+              "summary": "Phillips estableció este año su tercer récord estadounidense de subastas de relojes con una venta de 110,1 millones de dólares en Nueva York."
+            }
+          }
+        },
+        {
+          "id": "8y4ei5",
+          "title": "British Fashion Council and Pandora launch fund for emerging jewellery designers",
+          "url": "https://www.theindustry.fashion/british-fashion-council-and-pandora-launch-fund-for-emerging-jewellery-designers/?utm_source=rss&utm_medium=rss&utm_campaign=british-fashion-council-and-pandora-launch-fund-for-emerging-jewellery-designers",
+          "source": "The Industry.fashion",
+          "published_at": "2026-12-10T09:00:42.000Z",
+          "ingested_at": "2026-12-10T21:04:56.563Z",
+          "snippet": "The British Fashion Council (BFC) and Pandora have launched the BFC Jewellery Fund, a new initiative offering emerging British jewellery designers mentoring, business support and access to the Danish jewellery brand’s international network.",
+          "sourceType": "rss",
+          "categoryHint": "Fashion & Luxury",
+          "relevance": {
+            "scoreTotal": 0,
+            "recencyScore": 0,
+            "sourceWeight": 0,
+            "keywordBoost": 0,
+            "insightSignalBoost": 0,
+            "penalty": 0,
+            "matchedKeywords": []
+          },
+          "selection": {
+            "funnelVersion": "v2",
+            "tier": "more",
+            "rank": 7,
+            "clusterId": "c0100",
+            "coverage": 2,
+            "triage": {
+              "type": "hard_news",
+              "significance": 3,
+              "adRisk": "low",
+              "reason": "Pandora and the BFC launch a support fund for emerging jewellery designers."
+            },
+            "judge": {
+              "scores": {
+                "significance": 3,
+                "substance": 3,
+                "insight": 2,
+                "writing": 4,
+                "independence": 3
+              },
+              "quality": 2.9,
+              "why": "New support programme offers British jewellery designers commercial expertise and networks, but funding amounts and recipient numbers remain unspecified."
+            },
+            "editorWhy": "New designer support could strengthen Britain’s emerging jewellery businesses and talent pipeline.",
+            "paywall": "not_paywalled"
+          },
+          "aiSummary": "Pandora and the British Fashion Council launched the BFC Jewellery Fund, offering emerging British jewellery designers mentoring and business support.",
+          "translations": {
+            "da": {
+              "title": "British Fashion Council og Pandora lancerer en fond for nye smykkedesignere",
+              "summary": "Pandora og British Fashion Council har lanceret BFC Jewellery Fund, der tilbyder nye britiske smykkedesignere mentorordninger og forretningsstøtte."
+            },
+            "es": {
+              "title": "British Fashion Council y Pandora lanzan un fondo para diseñadores emergentes de joyería",
+              "summary": "Pandora y British Fashion Council han lanzado el BFC Jewellery Fund, que ofrece mentoría y apoyo empresarial a diseñadores británicos emergentes de joyería."
+            }
+          }
+        }
+      ]
+    }
+  },
+  "oneSentenceSummary": "Women buying their own jewellery drove 20% growth at Watches of Switzerland. Waiting for husbands means losing sales.",
+  "keyThemes": [
+    "GPT-6.3 Astra",
+    "Amazon same-day grocery delivery",
+    "Gucci revival",
+    "Watches of Switzerland jewelry sales",
+    "unsold fashion stock waste"
+  ],
+  "editorialTake": "Watches of Switzerland recorded £123 million in jewellery sales, up 20%. Purchases by women buying for themselves helped fuel growth as bridal spending weakened at Signet.\n\nThe increase covered the six months to November 1. Jewellery sales grew faster than watch sales at Watches of Switzerland. Signet reported lower third-quarter sales, led by reduced spending on bridal jewellery.\n\nA jeweller dependent on engagement and wedding purchases has less exposure to the spending that supported Watches of Switzerland’s growth.",
+  "editorialTakeFormat": "number",
+  "coverImageUrl": "/weekly-images/2026-W50.png",
+  "coverImageAlt": "Weekly cover illustration for 2026-W50"
+}

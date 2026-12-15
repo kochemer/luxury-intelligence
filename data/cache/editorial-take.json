@@ -308,5 +308,12 @@
     "cached_at": "2026-12-07T19:16:18.955Z",
     "model": "gpt-6.1-sol",
     "version": "4.0"
+  },
+  "2026-W50:b7a9cac61d82": {
+    "editorialTake": "Watches of Switzerland recorded £123 million in jewellery sales, up 20%. Purchases by women buying for themselves helped fuel growth as bridal spending weakened at Signet.\n\nThe increase covered the six months to November 1. Jewellery sales grew faster than watch sales at Watches of Switzerland. Signet reported lower third-quarter sales, led by reduced spending on bridal jewellery.\n\nA jeweller dependent on engagement and wedding purchases has less exposure to the spending that supported Watches of Switzerland’s growth.",
+    "format": "number",
+    "cached_at": "2026-12-15T01:29:17.344Z",
+    "model": "gpt-6.1-sol",
+    "version": "4.0"
   }
 }
